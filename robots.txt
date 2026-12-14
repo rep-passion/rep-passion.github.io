@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rep-passion.github.io/sitemap.xml
