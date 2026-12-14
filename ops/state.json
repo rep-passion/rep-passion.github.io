@@ -1,0 +1,25 @@
+{
+  "project": "民代熱忱榜",
+  "site": "https://rep-passion.github.io/",
+  "repo": "rep-passion/rep-passion.github.io",
+  "api": "https://script.google.com/macros/s/AKfycbw1vwH_02MUnQAX7TIh5yglW3KlBkIB1qyecS-2zpXSnZK1368W_avfwTUl28jX4J3seg/exec",
+  "sheet": "1Y9E4cDQ5PhJbTRBJxJJkmFjdUHco6GXbPon5xe4PVaY",
+  "channel_id": "",
+  "goal": {
+    "traffic_gate": "2027-01-13 前：累計 20 題問題、100 個「我也是」",
+    "money": "第一筆收入（小額贊助或補選資料報告），再到每月穩定收入"
+  },
+  "ladder": 0,
+  "ladder_guess": ["1 名單：LINE 官方帳號（補選日期公告通知）", "3 收入：小額贊助、各選區補選資料報告"],
+  "metrics_sources": {
+    "issues_votes": "瀏覽器 fetch api（GET）數 issues 與 votes",
+    "sheet_dashboard": "Google Sheet Dashboard 分頁（燈號）",
+    "search_console": "search.google.com/search-console（bin@）",
+    "youtube": "studio.youtube.com 數據頁"
+  },
+  "metrics": [],
+  "topics": ["2027 立委補選 8 個選區總覽"],
+  "queue": [],
+  "blocked_on_user": ["註冊收款平台（贊助用），帳號由本人註冊"],
+  "log": [{"d": "2026-12-14", "t": "上線：首頁＋追蹤頁＋Sheet 後端；第一支 Shorts 補選 8 選區"}]
+}
