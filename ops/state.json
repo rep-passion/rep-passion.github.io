@@ -24,19 +24,19 @@
  "metrics": [
   {
    "d": "2026-12-15",
-   "as_of": "2026-12-15 22:45（網站、題數、脆；YouTube 與 Search Console 是 12:30）",
+   "as_of": "2026-12-15 23:20（網站、題數、脆、YouTube 公開觀看與訂閱）；Search Console 是 12:30",
    "site_visits": 12,
    "site_note": "12/15 到 22:45；12/14 沒有計數",
    "issues": 0,
    "me_too": 0,
    "claimed": 0,
-   "yt_subs": 0,
-   "yt_views_total": 30,
+   "yt_subs": 1,
+   "yt_views_total": 1562,
    "yt_retention_stayed": "40.7%",
    "yt_from_threads": "讀不到（Studio 沒有列出外部來源）",
    "top_video": {
-    "id": "vLlVYyzOZxg",
-    "views": 30
+    "id": "JJmv0hn3u94",
+    "views": 1504
    },
    "gsc": {
     "impressions": "資料處理中",
@@ -47,6 +47,11 @@
     "followers": 0,
     "insights": "粉絲滿 100 人才開放",
     "profile_link_clicks": "讀不到"
+   },
+   "yt_note": "公開頁讀到的累計觀看，不是 Studio 的單日數字",
+   "yt_videos": {
+    "JJmv0hn3u94": 1504,
+    "vLlVYyzOZxg": 58
    }
   }
  ],
@@ -100,7 +105,8 @@
     "首頁支援 ?c=縣市&t=區 直接帶到選區",
     "新頭像與橫幅放進 brand/",
     "兩支 Shorts 音訊軌已確認",
-    "22:00 脆下半天：按讚 3、留言 1，沒有被限制"
+    "22:00 脆下半天：按讚 3、留言 1，沒有被限制",
+    "23:14 手動觸發：今天已成功，只核對文章、影片在線與數字，不補跑；臺中第 7 那支 1,504 次觀看"
    ],
    "stuck": [
     "內建瀏覽器切頻道：頁面在背景時要先截圖才會載入，約 20 秒後才出現頻道清單，再點頻道名稱",
@@ -108,7 +114,8 @@
    ],
    "next": [
     "明天：彰化第 4 選區文章＋Shorts",
-    "看 bearcat711 那則留言有沒有回覆"
+    "看 bearcat711 那則留言有沒有回覆",
+    "看 Studio：JJmv0hn3u94 的流量來源與留存，比對第一支（58 次），開頭「你住太平、大里？」的寫法沿用到彰化第 4"
    ],
    "fix": "脆貼文第一句由「明年初」改成「最晚 2027 年 3 月下旬前」；遷戶籍補上算法（12/15 遷入，4 月中才滿 4 個月）",
    "q": "脆帳號的通知裡有 7 則 iPAS AI 每日一題的排程發文紀錄，請確認其他排程工具沒有再發到這個帳號"
@@ -127,24 +134,25 @@
    "video": "vLlVYyzOZxg",
    "song": "Event Departure",
    "style": "氛圍・沉穩",
-   "views": 30
+   "views": 58
   },
   {
    "d": "2026-12-15",
    "video": "JJmv0hn3u94",
    "song": "Away",
    "style": "氛圍・沉穩",
-   "views": 0
+   "views": 1504
   }
  ],
  "gate": {
   "d": "2026-12-15",
   "site_day": 12,
-  "yt_day": 30,
+  "yt_day": 1562,
   "days_met": 0,
-  "top_video_views": 30,
+  "top_video_views": 1504,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
-  "first_step": "0/20 題、0/100 我也是"
+  "first_step": "0/20 題、0/100 我也是",
+  "yt_day_note": "頻道累計；實際單日數字待 Studio 確認"
  },
  "channel": "@rep-passion",
  "shorts": [
