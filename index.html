@@ -129,7 +129,7 @@ footer a{text-decoration:none;border-bottom:1px solid var(--ln)}
    </aside>
   </section>
  </div>
- <footer><span>民代名單來源：<a href="https://db.cec.gov.tw/" rel="noopener">中選會選舉資料庫</a>、<a href="https://data.ly.gov.tw/" rel="noopener">立法院資料開放平台</a>（2026-12-14 擷取）</span><a href="track.html#p4-1">公平規則</a><a href="track.html#p5-2">沒當選也在地方服務？申請上榜</a><a href="https://www.youtube.com/@rep-passion" rel="noopener">YouTube</a><a href="privacy.html">隱私說明</a><span>全部免費・不分政黨</span></footer>
+ <footer><span>民代名單來源：<a href="https://db.cec.gov.tw/" rel="noopener">中選會選舉資料庫</a>、<a href="https://data.ly.gov.tw/" rel="noopener">立法院資料開放平台</a>（2026-12-14 擷取）</span><a href="track.html#p4-1">公平規則</a><a href="track.html#p5-2">沒當選也在地方服務？申請上榜</a><a href="https://www.youtube.com/@rep-passion" rel="noopener">YouTube</a><a href="learn/">常見問題文章</a><a href="privacy.html">隱私說明</a><span>全部免費・不分政黨</span></footer>
 </div>
 <script src="officials.js"></script>
 <script src="mapdata.js"></script>
@@ -141,6 +141,7 @@ footer a{text-decoration:none;border-bottom:1px solid var(--ln)}
 const M=window.MY,esc=M.esc,$=s=>document.querySelector(s);
 let D=M.load(),role=M.dev(),tab='who',sel=null,reg='',person=null;
 let st=(()=>{try{return JSON.parse(localStorage.getItem('mytz_where'))||{c:'',t:''}}catch(e){return {c:'',t:''}}})();
+{const u=new URLSearchParams(location.search),c=u.get('c'),t=u.get('t');if(c&&M.COUNTIES.includes(c))st={c,t:t&&M.towns(c).includes(t)?t:''}}
 const keep=()=>{try{localStorage.setItem('mytz_where',JSON.stringify(st))}catch(e){}};
 const toast=m=>{document.querySelectorAll('.toast').forEach(x=>x.remove());const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),2200)};
 const regOf=c=>Object.keys(M.REG).find(k=>M.REG[k].includes(c));

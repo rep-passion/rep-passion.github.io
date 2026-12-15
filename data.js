@@ -14,14 +14,14 @@ const towns=c=>O.towns[c]||[];
 const BY=[
  {c:'臺中市',d:'7',was:'何欣純',p:'民',to:'臺中市長'},
  {c:'彰化縣',d:'4',was:'陳素月',p:'民',to:'彰化縣長'},
- {c:'雲林縣',d:'2',was:'劉建國',p:'民',to:'雲林縣長',note:'縣長選舉法院重新計票中，結果可能影響這席是否補選'},
+ {c:'雲林縣',d:'2',was:'劉建國',p:'民',to:'雲林縣長',note:'縣長選舉重新計票 12/12 完成，劉建國維持當選；正式票數待中選會公布'},
  {c:'嘉義縣',d:'1',was:'蔡易餘',p:'民',to:'嘉義縣長'},
  {c:'嘉義市',d:'1',was:'王美惠',p:'民',to:'嘉義市長'},
  {c:'臺南市',d:'3',was:'陳亭妃',p:'民',to:'臺南市長'},
  {c:'高雄市',d:'8',was:'賴瑞隆',p:'民',to:'高雄市長'},
  {c:'金門縣',d:'1',was:'陳玉珍',p:'國',to:'金門縣長'}
 ].map(b=>({...b,towns:(O.lmap[b.c]||{})[b.d]||[]}));
-const BYSRC=[['中選會：補選日期研議中（公視 2026/11/30）','https://news.pts.org.tw/article/838023'],['8 個補選選區一覽（遠見城市學）','https://city.gvm.com.tw/article/134949'],['補選法源與期限（TVBS）','https://news.tvbs.com.tw/politics/4058618']];
+const BYSRC=[['雲林縣長重新計票完成（Yahoo 新聞 2026/12/14）','https://tw.news.yahoo.com/%E9%9B%B2%E6%9E%97%E9%A9%97%E7%A5%A8%E8%90%BD%E5%B9%95-%E5%BC%B5%E5%98%89%E9%83%A1%E4%B8%8D%E6%8F%90%E9%81%B8%E8%88%89%E7%84%A1%E6%95%88-131000126.html'],['中選會：補選日期研議中（公視 2026/11/30）','https://news.pts.org.tw/article/838023'],['8 個補選選區一覽（遠見城市學）','https://city.gvm.com.tw/article/134949'],['補選法源與期限（TVBS）','https://news.tvbs.com.tw/politics/4058618']];
 
 /* 住在 c 縣市 t 區 → 你的民代 */
 function who(c,t,dd){
