@@ -1,0 +1,135 @@
+{
+ "account": "@rep.passion",
+ "watch": [
+  {
+   "id": "chiaohsinhsu",
+   "name": "徐巧芯"
+  },
+  {
+   "id": "wang_hungwei",
+   "name": "王鴻薇"
+  },
+  {
+   "id": "pumashen",
+   "name": "沈伯洋"
+  },
+  {
+   "id": "wusuyao541",
+   "name": "吳思瑤"
+  },
+  {
+   "id": "huang.guochang",
+   "name": "黃國昌"
+  },
+  {
+   "id": "jimmychen12",
+   "name": "陳世軒"
+  },
+  {
+   "id": "cheng_you_chen",
+   "name": "陳宥丞"
+  },
+  {
+   "id": "cchiu0822",
+   "name": "邱文威"
+  },
+  {
+   "id": "chang_phenyu",
+   "name": "張芬郁"
+  },
+  {
+   "id": "rr_uu066",
+   "name": "張雪如"
+  },
+  {
+   "id": "mymytsou",
+   "name": "鄒明諺"
+  }
+ ],
+ "posts": [
+  {
+   "d": "2026-12-15",
+   "url": "https://www.threads.com/@rep.passion/post/Dg9K2kln3JS",
+   "topic": "臺中第 7 選區：誰能投、最晚何時投",
+   "views": 3,
+   "replies": 0
+  }
+ ],
+ "actions": [
+  {
+   "d": "2026-12-15",
+   "slot": "早上（排程前）",
+   "type": "like",
+   "to": "初始 7 個帳號各 1 則"
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "早上（排程前）",
+   "type": "comment",
+   "to": "cheng_you_chen",
+   "text": "謝謝議員把處理進度一步步公開，家長看得到學校、警方做到哪裡就安心很多。想請問上下學時段加強巡守，預計會持續多久？",
+   "replies": 0
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "12:00",
+   "type": "like",
+   "to": "pcshuanglienli",
+   "url": "https://www.threads.com/@pcshuanglienli/post/Dg9JGlwke50"
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "12:00",
+   "type": "comment",
+   "to": "pcshuanglienli",
+   "url": "https://www.threads.com/@pcshuanglienli/post/Dg9JGlwke50",
+   "text": "把會勘和經費進度寫出來很實用。想請問寵物公園重鋪地面大概什麼時候會開工？施工期間公園還能進去嗎？",
+   "replies": 0
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "12:00",
+   "type": "like",
+   "to": "changyu_2026",
+   "url": "https://www.threads.com/@changyu_2026/post/Dg4Vq7VGH5B"
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "12:00",
+   "type": "like",
+   "to": "cchiu0822",
+   "url": "https://www.threads.com/@cchiu0822/post/Dd-eyL-DY-h"
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "12:00",
+   "type": "like",
+   "to": "chang_phenyu",
+   "url": "https://www.threads.com/@chang_phenyu/post/DaK9NfUE_L4"
+  }
+ ],
+ "collected": [
+  {
+   "d": "2026-12-15",
+   "who": "鄒明諺",
+   "url": "https://www.threads.com/@mymytsou/post/Dge4u77mfI_"
+  },
+  {
+   "d": "2026-12-15",
+   "who": "張雪如",
+   "url": "https://www.threads.com/@rr_uu066/post/DglxoSmj0N_"
+  }
+ ],
+ "metrics": [
+  {
+   "d": "2026-12-15",
+   "followers": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "limited": false
+  }
+ ],
+ "notes": [
+  "沒有對拉票、募票或互相攻擊的貼文互動",
+  "今天可再做：留言 1 則（新帳號每趟不超過 2 則）、按讚不超過 9 則，22:00 那趟優先國民黨、民眾黨籍的在地進度貼文"
+ ]
+}

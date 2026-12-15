@@ -21,39 +21,143 @@
   "search_console": "search.google.com/search-console（bin@）",
   "youtube": "studio.youtube.com 數據頁"
  },
- "metrics": [],
+ "metrics": [
+  {
+   "d": "2026-12-15",
+   "as_of": "2026-12-15 12:30",
+   "site_visits": 7,
+   "site_note": "12/15 到中午；12/14 沒有計數",
+   "issues": 0,
+   "me_too": 0,
+   "claimed": 0,
+   "yt_subs": 0,
+   "yt_views_total": 30,
+   "yt_retention_stayed": "40.7%",
+   "yt_from_threads": "讀不到（Studio 沒有列出外部來源）",
+   "top_video": {
+    "id": "vLlVYyzOZxg",
+    "views": 30
+   },
+   "gsc": {
+    "impressions": "資料處理中",
+    "clicks": "資料處理中",
+    "sitemap": "無法擷取（12/14 提交）"
+   },
+   "threads": {
+    "followers": 0,
+    "insights": "粉絲滿 100 人才開放",
+    "profile_link_clicks": "讀不到"
+   }
+  }
+ ],
  "topics": [
-  "2027 立委補選 8 個選區總覽"
+  "2027 立委補選 8 個選區總覽",
+  "臺中第 7 選區立委補選（文章＋Shorts）",
+  "脆收錄：鄒明諺 12/3 https://www.threads.com/@mymytsou/post/Dge4u77mfI_",
+  "脆收錄：張雪如 12/6 https://www.threads.com/@rr_uu066/post/DglxoSmj0N_"
  ],
  "queue": [
   {
-   "todo": "第一支 Shorts 在 Studio 編輯器加背景音樂",
-   "video": "vLlVYyzOZxg"
+   "todo": "下一篇：彰化第 4 選區補選 哪些區要投（文章＋Shorts）"
+  },
+  {
+   "todo": "Search Console 的 sitemap 若仍顯示無法擷取，重新提交一次"
+  },
+  {
+   "todo": "下次脆海巡輪到國民黨與民眾黨籍的在地進度貼文；補選收錄輪到國民黨、民進黨、無黨籍"
   }
  ],
- "blocked_on_user": [],
+ "blocked_on_user": [
+  {
+   "what": "YouTube 說明欄連結不能點，Studio 提示要先完成一次性驗證",
+   "do": "在 Studio 說明欄下方點「驗證」完成手機驗證",
+   "next": "每支影片的說明連到當天文章"
+  }
+ ],
  "log": [
   {
    "d": "2026-12-14",
    "t": "上線：首頁＋追蹤頁＋Sheet 後端；第一支 Shorts 補選 8 選區"
+  },
+  {
+   "d": "2026-12-15",
+   "done": [
+    "文章：臺中第 7 選區",
+    "文章目錄 learn/",
+    "Shorts JJmv0hn3u94 公開＋音樂 Away",
+    "Shorts vLlVYyzOZxg 補音樂 Event Departure",
+    "補選時間軸加 12/9、12/12、12/14",
+    "脆收錄 2 則",
+    "首頁支援 ?c=縣市&t=區 直接帶到選區",
+    "新頭像與橫幅放進 brand/",
+    "兩支 Shorts 音訊軌已確認"
+   ],
+   "stuck": [
+    "內建瀏覽器切頻道：頁面在背景時要先截圖才會載入，約 20 秒後才出現頻道清單，再點頻道名稱",
+    "Chrome 同時操作 GitHub 與 YouTube 兩個分頁會被擋，一次只動一個分頁"
+   ],
+   "next": [
+    "22:00 只做脆下半天",
+    "明天：彰化第 4 選區文章＋Shorts"
+   ],
+   "fix": "脆貼文第一句由「明年初」改成「最晚 2027 年 3 月下旬前」；遷戶籍補上算法（12/15 遷入，4 月中才滿 4 個月）",
+   "q": "脆帳號的通知裡有 7 則 iPAS AI 每日一題的排程發文紀錄，請確認其他排程工具沒有再發到這個帳號"
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-14",
-  "status": "partial",
-  "why": "上線日：Shorts 已發布；第一篇 SEO 文章從 12/15 排程開始"
+  "d": "2026-12-15",
+  "slot": "12:00",
+  "status": "success",
+  "why": "文章、Shorts、背景音樂三件都完成，兩支音訊軌已重新打開編輯器確認"
  },
- "music_used": [],
- "gate": {},
+ "music_used": [
+  {
+   "d": "2026-12-15",
+   "video": "vLlVYyzOZxg",
+   "song": "Event Departure",
+   "style": "氛圍・沉穩",
+   "views": 30
+  },
+  {
+   "d": "2026-12-15",
+   "video": "JJmv0hn3u94",
+   "song": "Away",
+   "style": "氛圍・沉穩",
+   "views": 0
+  }
+ ],
+ "gate": {
+  "d": "2026-12-15",
+  "site_day": 7,
+  "yt_day": 30,
+  "days_met": 0,
+  "top_video_views": 30,
+  "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
+  "first_step": "0/20 題、0/100 我也是"
+ },
  "channel": "@rep-passion",
  "shorts": [
   {
    "d": "2026-12-14",
    "url": "https://youtube.com/shorts/vLlVYyzOZxg",
    "topic": "2027 立委補選 8 個選區總覽",
-   "music": null
+   "music": "Event Departure"
+  },
+  {
+   "d": "2026-12-15",
+   "url": "https://youtube.com/shorts/JJmv0hn3u94",
+   "topic": "臺中第 7 選區：太平、大里",
+   "music": "Away"
   }
  ],
- "articles": []
+ "articles": [
+  {
+   "d": "2026-12-15",
+   "url": "https://rep-passion.github.io/learn/taichung-7-by-election.html",
+   "topic": "臺中第 7 選區立委補選 哪些區要投"
+  }
+ ],
+ "music_missing": 0,
+ "threads_watch": "ops/threads-watch.json"
 }
