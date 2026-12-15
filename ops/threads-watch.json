@@ -51,8 +51,9 @@
    "d": "2026-12-15",
    "url": "https://www.threads.com/@rep.passion/post/Dg9K2kln3JS",
    "topic": "臺中第 7 選區：誰能投、最晚何時投",
-   "views": 3,
-   "replies": 0
+   "views": 30,
+   "replies": 0,
+   "checked": "2026-12-15 22:45"
   }
  ],
  "actions": [
@@ -106,6 +107,36 @@
    "type": "like",
    "to": "chang_phenyu",
    "url": "https://www.threads.com/@chang_phenyu/post/DaK9NfUE_L4"
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "22:00",
+   "type": "like",
+   "to": "bearcat711",
+   "url": "https://www.threads.com/@bearcat711/post/DgwoYCgH1H8"
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "22:00",
+   "type": "comment",
+   "to": "bearcat711",
+   "url": "https://www.threads.com/@bearcat711/post/DgwoYCgH1H8",
+   "text": "謝謝你把電話和時間都寫清楚，太平、大里的人看了就能直接問。想請問登記的時候，區公所有問以前做過選務嗎？第一次做的人也可以登記嗎？",
+   "replies": 0
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "22:00",
+   "type": "like",
+   "to": "v._.465",
+   "url": "https://www.threads.com/@v._.465/post/Dg7qL1bE6Hb"
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "22:00",
+   "type": "like",
+   "to": "tomica.plarail.tw",
+   "url": "https://www.threads.com/@tomica.plarail.tw/post/DgwbSW_H801"
   }
  ],
  "collected": [
@@ -126,10 +157,19 @@
    "followers": 0,
    "link_clicks": "讀不到（滿 100 粉絲才開放）",
    "limited": false
+  },
+  {
+   "d": "2026-12-15",
+   "slot": "22:00",
+   "followers": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "replies_to_us": 0,
+   "limited": false
   }
  ],
  "notes": [
   "沒有對拉票、募票或互相攻擊的貼文互動",
-  "今天可再做：留言 1 則（新帳號每趟不超過 2 則）、按讚不超過 9 則，22:00 那趟優先國民黨、民眾黨籍的在地進度貼文"
+  "12/15 22:00：國民黨籍追蹤帳號近期多為全國性爭論，沒有合適的在地進度貼文，改互動民眾貼文；下次再找國民黨籍議員的會勘或完工貼文",
+  "脆上熱門線索：臺中第 7 補選「選務人員報名」貼文 5.5 萬次瀏覽、2.5 萬次瀏覽；「在地問題先找誰（1999、里長、議員）」貼文 43 萬次瀏覽"
  ]
 }
