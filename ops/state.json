@@ -53,20 +53,62 @@
     "JJmv0hn3u94": 1504,
     "vLlVYyzOZxg": 58
    }
+  },
+  {
+   "d": "2026-12-16",
+   "as_of": "2026-12-16 12:20（YouTube 公開頁與 Studio、網站、題數、脆）；Search Console 資料到 12/14",
+   "site_visits": 0,
+   "site_note": "中午讀取時今天還沒有計數；12/15 全天 12",
+   "issues": 0,
+   "me_too": 0,
+   "claimed": 0,
+   "yt_subs": 1,
+   "subs": 1,
+   "subs_change": 0,
+   "yt_views_total": 1914,
+   "yt_views_delta": 352,
+   "yt_retention_stayed": "64.8%（JJmv0hn3u94 續看觀眾比率）",
+   "yt_from_threads": "資料不足（Studio 外部來源沒有列）",
+   "top_video": {
+    "id": "JJmv0hn3u94",
+    "views": 1775
+   },
+   "yt_videos": {
+    "JJmv0hn3u94": 1775,
+    "vLlVYyzOZxg": 139
+   },
+   "yt_source": "JJmv0hn3u94：Shorts 推薦 99.4%、頻道頁 0.3%、搜尋 0.2%；平均觀看 0:20、喜歡 11",
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "data_to": "2026-12-14",
+    "sitemap": "原為無法擷取，12/16 12:17 重新提交成功"
+   },
+   "threads": {
+    "followers": 0,
+    "insights": "粉絲滿 100 人才開放",
+    "profile_link_clicks": "讀不到"
+   }
   }
  ],
  "topics": [
   "2027 立委補選 8 個選區總覽",
   "臺中第 7 選區立委補選（文章＋Shorts）",
   "脆收錄：鄒明諺 12/3 https://www.threads.com/@mymytsou/post/Dge4u77mfI_",
-  "脆收錄：張雪如 12/6 https://www.threads.com/@rr_uu066/post/DglxoSmj0N_"
+  "脆收錄：張雪如 12/6 https://www.threads.com/@rr_uu066/post/DglxoSmj0N_",
+  "彰化第 4 選區立委補選（文章＋Shorts A/B）",
+  "脆收錄：張靜 12/16 https://www.threads.com/@changching.jrp/post/Dg_pNjAk_3v"
  ],
  "queue": [
   {
-   "todo": "下一篇：彰化第 4 選區補選 哪些區要投（文章＋Shorts）"
+   "todo": "上傳 Shorts B（影片已做好：repo ops/changhua4_B.mp4，style B＝數字開頭＋10 人圖）。標題「上次補選 10 人不到 4 人投票｜彰化第 4 選區 2027 立委補選」，說明照 A 版並加 2015/2/7 投票率 37.56%；上傳後加氛圍類音樂《Feels》（沒用過）",
+   "block": "YouTube 每日上傳上限；12/16 22:00 先試一次，仍被擋就 12/17 中午先補這支"
   },
   {
-   "todo": "Search Console 的 sitemap 若仍顯示無法擷取，重新提交一次"
+   "todo": "確認 Search Console 的 sitemap（12/16 已重新提交）是否改成「成功」"
+  },
+  {
+   "todo": "下一篇：雲林第 2 選區補選 哪些鄉鎮市要投（文章＋Shorts A/B）"
   },
   {
    "todo": "下次脆海巡輪到國民黨與民眾黨籍的在地進度貼文；補選收錄輪到國民黨、民進黨、無黨籍"
@@ -76,16 +118,13 @@
   },
   {
    "todo": "文章「怎麼跟議員反映問題」往前排：1999、里長、議員服務處各處理什麼"
-  },
-  {
-   "todo": "新 Shorts 片尾改「點頭像，首頁有連結」，並確認頻道首頁有官網連結（總則第十三節）"
   }
  ],
  "blocked_on_user": [
   {
-   "what": "YouTube 說明欄連結不能點，Studio 提示要先完成一次性驗證",
-   "do": "在 Studio 說明欄下方點「驗證」完成手機驗證",
-   "next": "每支影片的說明連到當天文章"
+   "what": "YouTube 每天能上傳的數量被擋，第二支 Shorts 上不去；說明欄連結也不能點，兩件都要同一個一次性驗證",
+   "do": "用內建瀏覽器或 Chrome 開民代熱忱榜的 Studio，到上傳視窗或說明欄下方點「驗證」，完成手機驗證",
+   "next": "立刻補上 Shorts B 並加音樂，之後每天 2 支照跑"
   }
  ],
  "log": [
@@ -119,14 +158,40 @@
    ],
    "fix": "脆貼文第一句由「明年初」改成「最晚 2027 年 3 月下旬前」；遷戶籍補上算法（12/15 遷入，4 月中才滿 4 個月）",
    "q": "脆帳號的通知裡有 7 則 iPAS AI 每日一題的排程發文紀錄，請確認其他排程工具沒有再發到這個帳號"
+  },
+  {
+   "d": "2026-12-16",
+   "done": [
+    "文章：彰化第 4 選區（上線並比對 SHA-256）",
+    "Shorts A XVMIUHoOV6I 12:16 公開，加《Strange Stuff》，重新打開編輯器確認音訊軌在",
+    "補選時間軸加 12/15 彰化第 4、12/15 與 12/16 高雄第 8",
+    "脆收錄張靜 1 則",
+    "脆貼文 1 則、讚 1、留言 1，沒有被限制",
+    "sitemap 重新提交成功",
+    "Shorts B 已做好，等上傳名額"
+   ],
+   "stuck": [
+    "Shorts B：YouTube「已達每日上傳數量上限」，驗證要創辦人本人做",
+    "多個項目排程同時共用內建瀏覽器，YouTube 頻道會被互相切走；這次改用自己的 Chrome 分頁切頻道，等頻道清單出現後再點，接著從 Studio 影片清單點進編輯器"
+   ],
+   "next": [
+    "補 Shorts B",
+    "12/17 比 A 的 24 小時觀看與臺中第 7 那支（1,775）"
+   ],
+   "fix": "地名問句開頭（1,775 次）明顯高於總覽問句（139 次），A 沿用；B 改用數字開頭。看的人提醒後：影片「又要補選」改「再補選一次」，「都要投」改「都算在內」，脆的問句改成「平常都從哪裡知道要投票」。",
+   "q": "脆帳號通知裡舊的 iPAS 每日一題排程紀錄，最近一則是 6 天前，之後沒有新的"
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-15",
+  "d": "2026-12-16",
   "slot": "12:00",
-  "status": "success",
-  "why": "文章、Shorts、背景音樂三件都完成，兩支音訊軌已重新打開編輯器確認"
+  "status": "incomplete",
+  "why": "文章與 Shorts A（含音樂）完成；Shorts B 沒上傳：YouTube 顯示「已達每日上傳數量上限」，需要頻道一次性驗證或過 24 小時",
+  "missing": [
+   "Shorts B 上傳",
+   "Shorts B 背景音樂"
+  ]
  },
  "music_used": [
   {
@@ -134,25 +199,33 @@
    "video": "vLlVYyzOZxg",
    "song": "Event Departure",
    "style": "氛圍・沉穩",
-   "views": 58
+   "views": 139
   },
   {
    "d": "2026-12-15",
    "video": "JJmv0hn3u94",
    "song": "Away",
    "style": "氛圍・沉穩",
-   "views": 1504
+   "views": 1775
+  },
+  {
+   "d": "2026-12-16",
+   "video": "XVMIUHoOV6I",
+   "song": "Strange Stuff",
+   "style": "氛圍・沉穩",
+   "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-15",
+  "d": "2026-12-16",
   "site_day": 12,
-  "yt_day": 1562,
+  "yt_day": 352,
   "days_met": 0,
-  "top_video_views": 1504,
+  "top_video_views": 1775,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "0/20 題、0/100 我也是",
-  "yt_day_note": "頻道累計；實際單日數字待 Studio 確認"
+  "yt_day_note": "頻道累計 1,914，比 12/15 23:20 多 352；不是完整一天",
+  "site_day_note": "12/15 全天"
  },
  "channel": "@rep-passion",
  "shorts": [
@@ -160,22 +233,82 @@
    "d": "2026-12-14",
    "url": "https://youtube.com/shorts/vLlVYyzOZxg",
    "topic": "2027 立委補選 8 個選區總覽",
-   "music": "Event Departure"
+   "music": "Event Departure",
+   "id": "vLlVYyzOZxg",
+   "views_24h": "讀不到（當時未記）",
+   "views_7d": null,
+   "views_latest": 139
   },
   {
    "d": "2026-12-15",
    "url": "https://youtube.com/shorts/JJmv0hn3u94",
    "topic": "臺中第 7 選區：太平、大里",
-   "music": "Away"
+   "music": "Away",
+   "id": "JJmv0hn3u94",
+   "views_24h": 1775,
+   "views_7d": null,
+   "views_latest": 1775
+  },
+  {
+   "d": "2026-12-16",
+   "id": "XVMIUHoOV6I",
+   "url": "https://youtube.com/shorts/XVMIUHoOV6I",
+   "topic": "彰化第 4 選區：員林、田中等 7 個鄉鎮市",
+   "title": "你住員林、田中？立委要再投一次｜彰化第 4 選區補選",
+   "style": "A",
+   "style_note": "地名問句開頭＋地圖逐一亮起",
+   "music": "Strange Stuff",
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "articles": [
   {
    "d": "2026-12-15",
    "url": "https://rep-passion.github.io/learn/taichung-7-by-election.html",
-   "topic": "臺中第 7 選區立委補選 哪些區要投"
+   "topic": "臺中第 7 選區立委補選 哪些區要投",
+   "keyword": "臺中第 7 選區 立委補選",
+   "short": "JJmv0hn3u94",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16（資料到 12/14，文章 12/15 才發布）"
+  },
+  {
+   "d": "2026-12-16",
+   "url": "https://rep-passion.github.io/learn/changhua-4-by-election.html",
+   "topic": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
+   "keyword": "彰化第 4 選區 立委補選",
+   "short": "XVMIUHoOV6I",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16（當天發布）"
   }
  ],
  "music_missing": 0,
- "threads_watch": "ops/threads-watch.json"
+ "threads_watch": "ops/threads-watch.json",
+ "seo_list": [
+  {
+   "title": "臺中第 7 選區立委補選 哪些區要投",
+   "url": "https://rep-passion.github.io/learn/taichung-7-by-election.html",
+   "d": "2026-12-15",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
+  },
+  {
+   "title": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
+   "url": "https://rep-passion.github.io/learn/changhua-4-by-election.html",
+   "d": "2026-12-16",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
+  }
+ ],
+ "updated": "2026-12-16 12:32"
 }

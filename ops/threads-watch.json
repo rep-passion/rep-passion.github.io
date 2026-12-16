@@ -44,6 +44,10 @@
   {
    "id": "mymytsou",
    "name": "鄒明諺"
+  },
+  {
+   "id": "changching.jrp",
+   "name": "張靜（司法改革黨）"
   }
  ],
  "posts": [
@@ -53,7 +57,14 @@
    "topic": "臺中第 7 選區：誰能投、最晚何時投",
    "views": 30,
    "replies": 0,
-   "checked": "2026-12-15 22:45"
+   "checked": "2026-12-16 12:15"
+  },
+  {
+   "d": "2026-12-16",
+   "url": "https://www.threads.com/@rep.passion/post/Dg_u_C0H3dX",
+   "topic": "彰化第 4 選區：2015 年補選投票率 37.56%、2027 再補選",
+   "views": null,
+   "replies": null
   }
  ],
  "actions": [
@@ -137,6 +148,22 @@
    "type": "like",
    "to": "tomica.plarail.tw",
    "url": "https://www.threads.com/@tomica.plarail.tw/post/DgwbSW_H801"
+  },
+  {
+   "d": "2026-12-16",
+   "slot": "12:00",
+   "type": "like",
+   "to": "pcshuanglienli",
+   "url": "https://www.threads.com/@pcshuanglienli/post/Dg_tzqzFsVU"
+  },
+  {
+   "d": "2026-12-16",
+   "slot": "12:00",
+   "type": "comment",
+   "to": "pcshuanglienli",
+   "url": "https://www.threads.com/@pcshuanglienli/post/Dg_tzqzFsVU",
+   "text": "想請問雙榮路的停車格，從住戶反映到劃好大概花了多久？其他里的人想申請，是先找里辦，還是直接跟交通局反映比較快？",
+   "replies": null
   }
  ],
  "collected": [
@@ -149,6 +176,11 @@
    "d": "2026-12-15",
    "who": "張雪如",
    "url": "https://www.threads.com/@rr_uu066/post/DglxoSmj0N_"
+  },
+  {
+   "d": "2026-12-16",
+   "who": "張靜",
+   "url": "https://www.threads.com/@changching.jrp/post/Dg_pNjAk_3v"
   }
  ],
  "metrics": [
@@ -165,11 +197,20 @@
    "link_clicks": "讀不到（滿 100 粉絲才開放）",
    "replies_to_us": 0,
    "limited": false
+  },
+  {
+   "d": "2026-12-16",
+   "slot": "12:00",
+   "followers": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "replies_to_us": 0,
+   "limited": false
   }
  ],
  "notes": [
   "沒有對拉票、募票或互相攻擊的貼文互動",
   "12/15 22:00：國民黨籍追蹤帳號近期多為全國性爭論，沒有合適的在地進度貼文，改互動民眾貼文；下次再找國民黨籍議員的會勘或完工貼文",
-  "脆上熱門線索：臺中第 7 補選「選務人員報名」貼文 5.5 萬次瀏覽、2.5 萬次瀏覽；「在地問題先找誰（1999、里長、議員）」貼文 43 萬次瀏覽"
+  "脆上熱門線索：臺中第 7 補選「選務人員報名」貼文 5.5 萬次瀏覽、2.5 萬次瀏覽；「在地問題先找誰（1999、里長、議員）」貼文 43 萬次瀏覽",
+  "12/16 12:00：搜尋補選與會勘貼文，多為互相攻擊或全國爭論，只互動 1 則在地進度貼文；彰化第 4 各黨人選在脆上還沒有談補選的本人貼文"
  ]
 }
