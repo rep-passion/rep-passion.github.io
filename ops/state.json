@@ -89,6 +89,49 @@
     "insights": "粉絲滿 100 人才開放",
     "profile_link_clicks": "讀不到"
    }
+  },
+  {
+   "d": "2026-12-17",
+   "as_of": "2026-12-17 09:30（原訂 12/16 22:00 那趟，延到 12/17 09:10 才跑）；Search Console 資料到 12/14",
+   "site_visits": 0,
+   "site_note": "12/16 全天 4；12/17 早上還沒有計數",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4
+   },
+   "issues": 0,
+   "me_too": 0,
+   "claimed": 0,
+   "yt_subs": 6,
+   "subs": 6,
+   "subs_change": 5,
+   "yt_views_total": 6453,
+   "yt_views_delta": 4539,
+   "yt_note": "A 4,315、臺中第 7 1,883（Studio 即時），總覽片 255（影片清單）；B 剛發布未計。比 12/16 12:20 多 4,539，不是完整一天",
+   "yt_48h": 6426,
+   "yt_from_threads": "資料不足（Studio 外部來源沒有列）",
+   "yt_source": "XVMIUHoOV6I：Shorts 推薦 99.7%、搜尋 0.1%",
+   "top_video": {
+    "id": "XVMIUHoOV6I",
+    "views": 4315
+   },
+   "yt_videos": {
+    "XVMIUHoOV6I": 4315,
+    "JJmv0hn3u94": 1883,
+    "vLlVYyzOZxg": 255
+   },
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "data_to": "2026-12-14",
+    "sitemap": "無法擷取（12/16 送出；檔案格式檢查正常）",
+    "inspect": "兩篇文章都是「Google 無法辨識的網址」，12/17 09:21 都已要求建立索引"
+   },
+   "threads": {
+    "followers": 0,
+    "insights": "粉絲滿 100 人才開放",
+    "profile_link_clicks": "讀不到"
+   }
   }
  ],
  "topics": [
@@ -101,11 +144,7 @@
  ],
  "queue": [
   {
-   "todo": "上傳 Shorts B（影片已做好：repo ops/changhua4_B.mp4，style B＝數字開頭＋10 人圖）。標題「上次補選 10 人不到 4 人投票｜彰化第 4 選區 2027 立委補選」，說明照 A 版並加 2015/2/7 投票率 37.56%；上傳後加氛圍類音樂《Feels》（沒用過）",
-   "block": "YouTube 每日上傳上限；12/16 22:00 先試一次，仍被擋就 12/17 中午先補這支"
-  },
-  {
-   "todo": "確認 Search Console 的 sitemap（12/16 已重新提交）是否改成「成功」"
+   "todo": "12/17 中午：做 12/17 當天的新文章＋2 支新 Shorts（uSvuSMDTFY4 是補 12/16 的，不能算當天）"
   },
   {
    "todo": "下一篇：雲林第 2 選區補選 哪些鄉鎮市要投（文章＋Shorts A/B）"
@@ -118,13 +157,16 @@
   },
   {
    "todo": "文章「怎麼跟議員反映問題」往前排：1999、里長、議員服務處各處理什麼"
+  },
+  {
+   "todo": "看兩篇文章是否已收錄（12/17 要求建立索引）；sitemap 仍「無法擷取」，12/18 再看，不重複提交"
   }
  ],
  "blocked_on_user": [
   {
-   "what": "YouTube 每天能上傳的數量被擋，第二支 Shorts 上不去；說明欄連結也不能點，兩件都要同一個一次性驗證",
-   "do": "用內建瀏覽器或 Chrome 開民代熱忱榜的 Studio，到上傳視窗或說明欄下方點「驗證」，完成手機驗證",
-   "next": "立刻補上 Shorts B 並加音樂，之後每天 2 支照跑"
+   "what": "YouTube 手機驗證（每日上傳數量與說明欄連結）",
+   "do": "照總則第十八節，12/20 回台灣後做；在那之前回報不用提",
+   "next": "完成後每天 2 支不會再被上傳上限擋"
   }
  ],
  "log": [
@@ -180,18 +222,36 @@
    ],
    "fix": "地名問句開頭（1,775 次）明顯高於總覽問句（139 次），A 沿用；B 改用數字開頭。看的人提醒後：影片「又要補選」改「再補選一次」，「都要投」改「都算在內」，脆的問句改成「平常都從哪裡知道要投票」。",
    "q": "脆帳號通知裡舊的 iPAS 每日一題排程紀錄，最近一則是 6 天前，之後沒有新的"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12/16 22:00 的補跑",
+   "done": [
+    "Shorts B uSvuSMDTFY4 公開＋《Feels》，音訊軌已確認",
+    "臺中第 7、彰化第 4 兩篇文章要求建立索引",
+    "脆下半天：讚 3、留言 1，沒有被限制",
+    "補選追蹤：搜尋中選會與新聞，今日無新進度（投票日仍未公告）"
+   ],
+   "stuck": [
+    "Chrome 與內建瀏覽器的 YouTube 身分都會被其他人或排程切走，確認音軌前要重新切一次頻道；切換頁在背景約 30 秒才載入",
+    "sitemap 狀態又變回「無法擷取」"
+   ],
+   "next": [
+    "12/17 中午做當天 2 支新 Shorts",
+    "12/18 比 B 的 24 小時觀看和 A 的 4,315"
+   ],
+   "fix": "A（地名問句開頭＋地圖）約 21 小時 4,315 次，是臺中第 7（1,883）的 2.3 倍；問句開頭點名在地鄉鎮的寫法沿用為下一題的 A。B 的結果要等 12/18 才知道，而且發布時段不同（上午對中午），比較時要註明。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
   "d": "2026-12-16",
-  "slot": "12:00",
-  "status": "incomplete",
-  "why": "文章與 Shorts A（含音樂）完成；Shorts B 沒上傳：YouTube 顯示「已達每日上傳數量上限」，需要頻道一次性驗證或過 24 小時",
-  "missing": [
-   "Shorts B 上傳",
-   "Shorts B 背景音樂"
-  ]
+  "slot": "22:00（實際 12/17 09:10 才執行）",
+  "status": "made_up",
+  "why": "中午缺 Shorts B：YouTube 每日上傳上限。上限解除後 12/17 上午補上傳並加《Feels》，重新打開編輯器確認音訊軌在",
+  "missing": [],
+  "note": "B 的發布日是 12/17，所以 12/16 當天實際只發了 1 支"
  },
  "music_used": [
   {
@@ -199,33 +259,40 @@
    "video": "vLlVYyzOZxg",
    "song": "Event Departure",
    "style": "氛圍・沉穩",
-   "views": 139
+   "views": 255
   },
   {
    "d": "2026-12-15",
    "video": "JJmv0hn3u94",
    "song": "Away",
    "style": "氛圍・沉穩",
-   "views": 1775
+   "views": 1883
   },
   {
    "d": "2026-12-16",
    "video": "XVMIUHoOV6I",
    "song": "Strange Stuff",
    "style": "氛圍・沉穩",
+   "views": 4315
+  },
+  {
+   "d": "2026-12-17",
+   "video": "uSvuSMDTFY4",
+   "song": "Feels",
+   "style": "氛圍・沉穩",
    "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-16",
-  "site_day": 12,
-  "yt_day": 352,
+  "d": "2026-12-17",
+  "site_day": 4,
+  "yt_day": 4539,
   "days_met": 0,
-  "top_video_views": 1775,
+  "top_video_views": 4315,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "0/20 題、0/100 我也是",
-  "yt_day_note": "頻道累計 1,914，比 12/15 23:20 多 352；不是完整一天",
-  "site_day_note": "12/15 全天"
+  "yt_day_note": "12/16 12:20 到 12/17 09:20 的增加量，約 21 小時",
+  "site_day_note": "12/16 全天"
  },
  "channel": "@rep-passion",
  "shorts": [
@@ -237,7 +304,7 @@
    "id": "vLlVYyzOZxg",
    "views_24h": "讀不到（當時未記）",
    "views_7d": null,
-   "views_latest": 139
+   "views_latest": 255
   },
   {
    "d": "2026-12-15",
@@ -247,7 +314,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 1775
+   "views_latest": 1883
   },
   {
    "d": "2026-12-16",
@@ -258,6 +325,21 @@
    "style": "A",
    "style_note": "地名問句開頭＋地圖逐一亮起",
    "music": "Strange Stuff",
+   "views_24h": 4315,
+   "views_7d": null,
+   "views_24h_note": "發布後約 21 小時讀的",
+   "views_latest": 4315
+  },
+  {
+   "d": "2026-12-17",
+   "for_d": "2026-12-16",
+   "id": "uSvuSMDTFY4",
+   "url": "https://youtube.com/shorts/uSvuSMDTFY4",
+   "topic": "彰化第 4 選區：2015 補選投票率 37.56%",
+   "title": "上次補選 10 人不到 4 人投票｜彰化第 4 選區 2027 立委補選",
+   "style": "B",
+   "style_note": "數字開頭＋10 人圖；比 A 晚約 21 小時發布",
+   "music": "Feels",
    "views_24h": null,
    "views_7d": null
   }
@@ -273,7 +355,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-16（資料到 12/14，文章 12/15 才發布）"
+   "read": "2026-12-17（資料到 12/14）；Google 還不認得網址，12/17 已要求建立索引"
   },
   {
    "d": "2026-12-16",
@@ -285,7 +367,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-16（當天發布）"
+   "read": "2026-12-17（資料到 12/14）；Google 還不認得網址，12/17 已要求建立索引"
   }
  ],
  "music_missing": 0,
@@ -310,5 +392,5 @@
    "tag": "⚪"
   }
  ],
- "updated": "2026-12-16 12:32"
+ "updated": "2026-12-17 09:35"
 }

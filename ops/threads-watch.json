@@ -63,8 +63,10 @@
    "d": "2026-12-16",
    "url": "https://www.threads.com/@rep.passion/post/Dg_u_C0H3dX",
    "topic": "彰化第 4 選區：2015 年補選投票率 37.56%、2027 再補選",
-   "views": null,
-   "replies": null
+   "views": 108,
+   "replies": 0,
+   "likes": 1,
+   "checked": "2026-12-17 09:15"
   }
  ],
  "actions": [
@@ -163,7 +165,39 @@
    "to": "pcshuanglienli",
    "url": "https://www.threads.com/@pcshuanglienli/post/Dg_tzqzFsVU",
    "text": "想請問雙榮路的停車格，從住戶反映到劃好大概花了多久？其他里的人想申請，是先找里辦，還是直接跟交通局反映比較快？",
+   "replies": 0,
+   "checked_note": "動態頁沒有回覆通知"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12/16 22:00（實際 12/17 09:15）",
+   "type": "like",
+   "to": "gf29021133（林秉宥服務團隊）",
+   "url": "https://www.threads.com/@gf29021133/post/DhAEeXiGQTD"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12/16 22:00（實際 12/17 09:15）",
+   "type": "comment",
+   "to": "gf29021133（林秉宥服務團隊）",
+   "url": "https://www.threads.com/@gf29021133/post/DhAEeXiGQTD",
+   "our_url": "https://www.threads.com/@rep.passion/post/DhB-Wr1n8LM",
+   "text": "想請問分隔島圍籬大概什麼時候會拆？動線調整好之前，從中環路要左轉幸福路的人，有沒有建議先改走哪一段比較安全？",
    "replies": null
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12/16 22:00（實際 12/17 09:15）",
+   "type": "like",
+   "to": "juilinwu（吳睿霖、吳嘉和服務團隊）",
+   "url": "https://www.threads.com/@juilinwu/post/DhAD5JvGOIt"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12/16 22:00（實際 12/17 09:15）",
+   "type": "like",
+   "to": "tf_kuanyi（菜福里里長朱冠奕）",
+   "url": "https://www.threads.com/@tf_kuanyi/post/Dg15EUuElPS"
   }
  ],
  "collected": [
@@ -205,12 +239,22 @@
    "link_clicks": "讀不到（滿 100 粉絲才開放）",
    "replies_to_us": 0,
    "limited": false
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12/16 22:00（實際 12/17 09:15）",
+   "followers": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "replies_to_us": 0,
+   "likes_to_us": 1,
+   "limited": false
   }
  ],
  "notes": [
   "沒有對拉票、募票或互相攻擊的貼文互動",
   "12/15 22:00：國民黨籍追蹤帳號近期多為全國性爭論，沒有合適的在地進度貼文，改互動民眾貼文；下次再找國民黨籍議員的會勘或完工貼文",
   "脆上熱門線索：臺中第 7 補選「選務人員報名」貼文 5.5 萬次瀏覽、2.5 萬次瀏覽；「在地問題先找誰（1999、里長、議員）」貼文 43 萬次瀏覽",
-  "12/16 12:00：搜尋補選與會勘貼文，多為互相攻擊或全國爭論，只互動 1 則在地進度貼文；彰化第 4 各黨人選在脆上還沒有談補選的本人貼文"
+  "12/16 12:00：搜尋補選與會勘貼文，多為互相攻擊或全國爭論，只互動 1 則在地進度貼文；彰化第 4 各黨人選在脆上還沒有談補選的本人貼文",
+  "12/17 早上：會勘進度貼文（路口、水溝蓋、步道）比補選貼文好找又不吵，搜尋「會勘 改善 市議員」可用；juilinwu 幾乎每天發會勘進度"
  ]
 }
