@@ -63,10 +63,17 @@
    "d": "2026-12-16",
    "url": "https://www.threads.com/@rep.passion/post/Dg_u_C0H3dX",
    "topic": "彰化第 4 選區：2015 年補選投票率 37.56%、2027 再補選",
-   "views": 108,
+   "views": 109,
    "replies": 0,
    "likes": 1,
-   "checked": "2026-12-17 09:15"
+   "checked": "2026-12-17 12:06"
+  },
+  {
+   "d": "2026-12-17",
+   "url": "https://www.threads.com/@rep.passion/post/DhCTpLbHxox",
+   "topic": "雲林第 2 選區：9 個要投、縣內搬家設籍怎麼算",
+   "views": null,
+   "replies": null
   }
  ],
  "actions": [
@@ -209,6 +216,37 @@
    "url": "https://www.threads.com/@rep.passion/post/DhB_nzBnwZm",
    "text": "謝謝說明，知道大概 7 天就比較好安排路線了。完工後如果方便，再貼一張新動線的照片，對常走這個路口的人會很有幫助。",
    "replies": null
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12:00",
+   "type": "like",
+   "to": "jinchang792（市議員吳進昌）",
+   "url": "https://www.threads.com/@jinchang792/post/DhCQgWjk_fU"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12:00",
+   "type": "comment",
+   "to": "jinchang792（市議員吳進昌）",
+   "url": "https://www.threads.com/@jinchang792/post/DhCQgWjk_fU",
+   "our_url": "https://www.threads.com/@rep.passion/post/DhCTHNXHzMh",
+   "text": "想請問今晚開始的 8K+800 到 9K+250 夜間修護，大概是幾點到幾點？晚上騎機車下班的人，那段時間有沒有建議改走哪條路？",
+   "replies": null
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12:00",
+   "type": "like",
+   "to": "jeffrey881202（市議員黃崇真服務處助理）",
+   "url": "https://www.threads.com/@jeffrey881202/post/DhCK3lAEpCD"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12:00",
+   "type": "like",
+   "to": "lily_chou_2638598（市議員周麗津）",
+   "url": "https://www.threads.com/@lily_chou_2638598/post/DhCN8H8k6DI"
   }
  ],
  "collected": [
@@ -259,6 +297,14 @@
    "replies_to_us": 1,
    "likes_to_us": 1,
    "limited": false
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12:00",
+   "followers": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "replies_to_us": 0,
+   "limited": false
   }
  ],
  "notes": [
@@ -267,6 +313,7 @@
   "脆上熱門線索：臺中第 7 補選「選務人員報名」貼文 5.5 萬次瀏覽、2.5 萬次瀏覽；「在地問題先找誰（1999、里長、議員）」貼文 43 萬次瀏覽",
   "12/16 12:00：搜尋補選與會勘貼文，多為互相攻擊或全國爭論，只互動 1 則在地進度貼文；彰化第 4 各黨人選在脆上還沒有談補選的本人貼文",
   "12/17 早上：會勘進度貼文（路口、水溝蓋、步道）比補選貼文好找又不吵，搜尋「會勘 改善 市議員」可用；juilinwu 幾乎每天發會勘進度",
-  "12/17：第一次有服務處回我們（約 3 分鐘內回）。問「什麼時候完工、這段期間怎麼走」這種用路人會想知道的具體問題有效；12/24 左右看他們有沒有貼完工"
+  "12/17：第一次有服務處回我們（約 3 分鐘內回）。問「什麼時候完工、這段期間怎麼走」這種用路人會想知道的具體問題有效；12/24 左右看他們有沒有貼完工",
+  "12/17 12:00：搜尋「立委補選」多是支持者口號與轉貼新聞，沒有候選人本人貼文可收錄"
  ]
 }

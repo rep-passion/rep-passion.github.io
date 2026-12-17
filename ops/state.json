@@ -132,6 +132,54 @@
     "insights": "粉絲滿 100 人才開放",
     "profile_link_clicks": "讀不到"
    }
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12:00",
+   "as_of": "2026-12-17 12:08（Studio 即時、網站、題數、脆）；Search Console 資料到 12/15",
+   "site_visits": 5,
+   "site_note": "12/17 到中午 5；12/16 全天 4",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 5
+   },
+   "issues": 0,
+   "me_too": 0,
+   "claimed": 0,
+   "yt_subs": 6,
+   "subs": 6,
+   "subs_change": 0,
+   "yt_views_total": 7467,
+   "yt_views_delta": 1014,
+   "yt_note": "各支相加：4,614＋1,899＋699＋255；比今天 09:20 多 1,014（約 3 小時）",
+   "yt_48h": 7433,
+   "yt_from_threads": "資料不足（Studio 沒有列）",
+   "top_video": {
+    "id": "XVMIUHoOV6I",
+    "views": 4614
+   },
+   "yt_videos": {
+    "XVMIUHoOV6I": 4614,
+    "JJmv0hn3u94": 1899,
+    "uSvuSMDTFY4": 699,
+    "vLlVYyzOZxg": 255
+   },
+   "audience": "最近 28 天主要觀眾：男性、65 歲以上；新觀眾 99%",
+   "gsc": {
+    "impressions": 1,
+    "clicks": 0,
+    "pos": 5,
+    "data_to": "2026-12-15",
+    "page": "首頁",
+    "sitemap": "仍無法擷取（12/16 送出）",
+    "inspect": "雲林文章要求建立索引時當日配額已滿，12/18 再送"
+   },
+   "threads": {
+    "followers": 0,
+    "insights": "粉絲滿 100 人才開放",
+    "profile_link_clicks": "讀不到"
+   }
   }
  ],
  "topics": [
@@ -140,26 +188,27 @@
   "脆收錄：鄒明諺 12/3 https://www.threads.com/@mymytsou/post/Dge4u77mfI_",
   "脆收錄：張雪如 12/6 https://www.threads.com/@rr_uu066/post/DglxoSmj0N_",
   "彰化第 4 選區立委補選（文章＋Shorts A/B）",
-  "脆收錄：張靜 12/16 https://www.threads.com/@changching.jrp/post/Dg_pNjAk_3v"
+  "脆收錄：張靜 12/16 https://www.threads.com/@changching.jrp/post/Dg_pNjAk_3v",
+  "雲林第 2 選區立委補選（文章＋Shorts A/B）"
  ],
  "queue": [
   {
-   "todo": "12/17 中午：做 12/17 當天的新文章＋2 支新 Shorts（uSvuSMDTFY4 是補 12/16 的，不能算當天）"
+   "todo": "12/17 22:00：確認 PEEXuSm7_O0 19:00 已自動公開、音訊軌在；沒公開就手動公開"
   },
   {
-   "todo": "下一篇：雲林第 2 選區補選 哪些鄉鎮市要投（文章＋Shorts A/B）"
+   "todo": "12/18：雲林文章送「要求建立索引」（12/17 配額已滿）；看 sitemap，不重複提交"
   },
   {
-   "todo": "下次脆海巡輪到國民黨與民眾黨籍的在地進度貼文；補選收錄輪到國民黨、民進黨、無黨籍"
+   "todo": "下一篇：嘉義縣第 1 選區補選 哪些鄉鎮市要投（文章＋Shorts A/B），接著嘉義市、臺南第 3、高雄第 8、金門"
   },
   {
-   "todo": "脆貼文或文章題目：立委補選選務人員怎麼報名（脆上詢問熱烈；各區公所狀況要以公所或選委會公告查證，網友整理的清單不能直接引用）"
+   "todo": "脆貼文或文章題目：立委補選選務人員怎麼報名（以公所或選委會公告查證）"
   },
   {
    "todo": "文章「怎麼跟議員反映問題」往前排：1999、里長、議員服務處各處理什麼"
   },
   {
-   "todo": "看兩篇文章是否已收錄（12/17 要求建立索引）；sitemap 仍「無法擷取」，12/18 再看，不重複提交"
+   "todo": "補選收錄：候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍"
   }
  ],
  "blocked_on_user": [
@@ -244,16 +293,40 @@
    ],
    "fix": "A（地名問句開頭＋地圖）約 21 小時 4,315 次，是臺中第 7（1,883）的 2.3 倍；問句開頭點名在地鄉鎮的寫法沿用為下一題的 A。B 的結果要等 12/18 才知道，而且發布時段不同（上午對中午），比較時要註明。",
    "q": ""
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12:00",
+   "done": [
+    "文章：雲林第 2 選區（上線並比對 SHA-256）",
+    "更正臺中第 7、彰化第 4 兩篇：設籍 4 個月以整個縣市計算（選罷法第 15 條第 2 項），縣市內搬家在選舉公告前遷入也能投",
+    "補選時間軸加 12/16 金門國民黨徵召楊鎮浯、民眾黨啟動 8 區提名；補 12/14 江和樹說法",
+    "追蹤頁選區說明連到彰化、雲林文章",
+    "Shorts A cwjl6Xsfwj0 公開＋《Space Walk》，重新打開編輯器確認音訊軌在",
+    "Shorts B PEEXuSm7_O0 排定 19:00＋《Under Water》",
+    "脆貼文 1、讚 3、留言 1，沒有被限制"
+   ],
+   "stuck": [
+    "Search Console 要求建立索引：當日配額已滿",
+    "今天脆上沒有找到候選人本人談補選的貼文，收錄 0 則"
+   ],
+   "next": [
+    "12/18 比雲林 A／B 的 24 小時觀看",
+    "12/18 看彰化 B 的 24 小時觀看（3 小時 699，A 第一天 4,614）"
+   ],
+   "fix": "前三名都是或接近地名問句，A 沿用；B 改成「斗六要投、虎尾不用」對比句＋兩欄清單，讓不用投的人也會停下來看。看的人提醒：「你家在哪一邊」像選邊站，改成「你住的地方在哪一欄」；設籍 4 個月的算法重新對照條文與中選會答覆後才上線。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-16",
-  "slot": "22:00（實際 12/17 09:10 才執行）",
-  "status": "made_up",
-  "why": "中午缺 Shorts B：YouTube 每日上傳上限。上限解除後 12/17 上午補上傳並加《Feels》，重新打開編輯器確認音訊軌在",
-  "missing": [],
-  "note": "B 的發布日是 12/17，所以 12/16 當天實際只發了 1 支"
+  "d": "2026-12-17",
+  "slot": "12:00",
+  "status": "waiting_B",
+  "why": "文章與 Shorts A（加音樂）已上線；Shorts B 已上傳、加音樂，排定 19:00 自動公開（兩支要隔 1 小時以上）",
+  "missing": [
+   "Shorts B 19:00 公開後確認"
+  ]
  },
  "music_used": [
   {
@@ -268,33 +341,47 @@
    "video": "JJmv0hn3u94",
    "song": "Away",
    "style": "氛圍・沉穩",
-   "views": 1883
+   "views": 1899
   },
   {
    "d": "2026-12-16",
    "video": "XVMIUHoOV6I",
    "song": "Strange Stuff",
    "style": "氛圍・沉穩",
-   "views": 4315
+   "views": 4614
   },
   {
    "d": "2026-12-17",
    "video": "uSvuSMDTFY4",
    "song": "Feels",
    "style": "氛圍・沉穩",
+   "views": 699
+  },
+  {
+   "d": "2026-12-17",
+   "video": "cwjl6Xsfwj0",
+   "song": "Space Walk",
+   "style": "氛圍・沉穩",
+   "views": null
+  },
+  {
+   "d": "2026-12-17",
+   "video": "PEEXuSm7_O0",
+   "song": "Under Water",
+   "style": "氛圍・沉穩",
    "views": null
   }
  ],
  "gate": {
   "d": "2026-12-17",
-  "site_day": 4,
-  "yt_day": 4539,
+  "site_day": 5,
+  "yt_day": 1014,
   "days_met": 0,
-  "top_video_views": 4315,
+  "top_video_views": 4614,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "0/20 題、0/100 我也是",
-  "yt_day_note": "12/16 12:20 到 12/17 09:20 的增加量，約 21 小時",
-  "site_day_note": "12/16 全天"
+  "yt_day_note": "12/17 09:20 到 12:08 的增加量；前一段 12/16 12:20 到 12/17 09:20 是 4,539",
+  "site_day_note": "12/17 到中午"
  },
  "channel": "@rep-passion",
  "shorts": [
@@ -316,7 +403,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 1883
+   "views_latest": 1899
   },
   {
    "d": "2026-12-16",
@@ -327,10 +414,10 @@
    "style": "A",
    "style_note": "地名問句開頭＋地圖逐一亮起",
    "music": "Strange Stuff",
-   "views_24h": 4315,
+   "views_24h": 4614,
    "views_7d": null,
-   "views_24h_note": "發布後約 21 小時讀的",
-   "views_latest": 4315
+   "views_24h_note": "發布後約 24 小時（12/17 12:08）",
+   "views_latest": 4614
   },
   {
    "d": "2026-12-17",
@@ -342,6 +429,34 @@
    "style": "B",
    "style_note": "數字開頭＋10 人圖；比 A 晚約 21 小時發布",
    "music": "Feels",
+   "views_24h": null,
+   "views_7d": null,
+   "views_latest": 699,
+   "views_3h": 699
+  },
+  {
+   "d": "2026-12-17",
+   "id": "cwjl6Xsfwj0",
+   "url": "https://youtube.com/shorts/cwjl6Xsfwj0",
+   "topic": "雲林第 2 選區：斗六、斗南等 9 個鄉鎮市",
+   "title": "你住斗六、斗南？立委要再投一次｜雲林第 2 選區補選",
+   "style": "A",
+   "style_note": "沿用贏的寫法：地名問句開頭＋地圖逐一亮起",
+   "music": "Space Walk",
+   "published": "約 12:19",
+   "views_24h": null,
+   "views_7d": null
+  },
+  {
+   "d": "2026-12-17",
+   "id": "PEEXuSm7_O0",
+   "url": "https://youtube.com/shorts/PEEXuSm7_O0",
+   "topic": "雲林第 2 選區：9 個要投、11 個不用",
+   "title": "斗六要投、虎尾不用｜雲林立委補選 哪 9 個鄉鎮市要投？",
+   "style": "B",
+   "style_note": "對比句開頭＋兩欄清單（不用地圖）",
+   "music": "Under Water",
+   "published": "排定 12/17 19:00 自動公開",
    "views_24h": null,
    "views_7d": null
   }
@@ -357,7 +472,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-17（資料到 12/14）；Google 還不認得網址，12/17 已要求建立索引"
+   "read": "2026-12-17 12:08（資料到 12/15）；12/17 上午已要求建立索引"
   },
   {
    "d": "2026-12-16",
@@ -369,7 +484,19 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-17（資料到 12/14）；Google 還不認得網址，12/17 已要求建立索引"
+   "read": "2026-12-17 12:08（資料到 12/15）；12/17 上午已要求建立索引"
+  },
+  {
+   "d": "2026-12-17",
+   "url": "https://rep-passion.github.io/learn/yunlin-2-by-election.html",
+   "topic": "雲林第 2 選區立委補選 哪些鄉鎮市要投",
+   "keyword": "雲林第 2 選區 立委補選",
+   "short": "cwjl6Xsfwj0",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-17 發布；索引要求待 12/18 送"
   }
  ],
  "music_missing": 0,
@@ -392,7 +519,16 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪"
+  },
+  {
+   "title": "雲林第 2 選區立委補選 哪些鄉鎮市要投",
+   "url": "https://rep-passion.github.io/learn/yunlin-2-by-election.html",
+   "d": "2026-12-17",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
   }
  ],
- "updated": "2026-12-17 09:35"
+ "updated": "2026-12-17 12:30"
 }
