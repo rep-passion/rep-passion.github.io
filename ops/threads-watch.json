@@ -55,9 +55,10 @@
    "d": "2026-12-15",
    "url": "https://www.threads.com/@rep.passion/post/Dg9K2kln3JS",
    "topic": "臺中第 7 選區：誰能投、最晚何時投",
-   "views": 30,
+   "views": 31,
    "replies": 0,
-   "checked": "2026-12-16 12:15"
+   "checked": "2026-12-17 22:15",
+   "correction": "https://www.threads.com/@rep.passion/post/DhDXEvHH39K"
   },
   {
    "d": "2026-12-16",
@@ -72,8 +73,9 @@
    "d": "2026-12-17",
    "url": "https://www.threads.com/@rep.passion/post/DhCTpLbHxox",
    "topic": "雲林第 2 選區：9 個要投、縣內搬家設籍怎麼算",
-   "views": null,
-   "replies": null
+   "views": 152,
+   "replies": 0,
+   "checked": "2026-12-17 22:12"
   }
  ],
  "actions": [
@@ -247,6 +249,39 @@
    "type": "like",
    "to": "lily_chou_2638598（市議員周麗津）",
    "url": "https://www.threads.com/@lily_chou_2638598/post/DhCN8H8k6DI"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "22:00",
+   "type": "like",
+   "to": "yuencheng1986（市議員鄭宇恩）",
+   "url": "https://www.threads.com/@yuencheng1986/post/DhDNMvTkldu"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "22:00",
+   "type": "comment",
+   "to": "yuencheng1986（市議員鄭宇恩）",
+   "url": "https://www.threads.com/@yuencheng1986/post/DhDNMvTkldu",
+   "our_url": "https://www.threads.com/@rep.passion/post/DhDWuwaH4Ru",
+   "text": "想請問民權路的標線型人行道，大概什麼時候會開始劃？187 巷口改成分時通行以後，行人過馬路的秒數會跟著調整嗎？",
+   "replies": null
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "22:00",
+   "type": "like",
+   "to": "chen.fang.yun（鎮民代表）",
+   "url": "https://www.threads.com/@chen.fang.yun/post/DhDTVBTH4qD"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "22:00",
+   "type": "reply",
+   "to": "rep.passion（自己 12/15 的貼文）",
+   "url": "https://www.threads.com/@rep.passion/post/DhDXEvHH39K",
+   "text": "更正：設籍 4 個月是用整個臺中市算的。從臺中其他區搬到太平、大里，在選舉公告前把戶籍遷進來就能投；從外縣市遷來的才會來不及。（選罷法第 15 條）正式資格以中選會公告為準。",
+   "replies": null
   }
  ],
  "collected": [
@@ -305,6 +340,14 @@
    "link_clicks": "讀不到（滿 100 粉絲才開放）",
    "replies_to_us": 0,
    "limited": false
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "22:00",
+   "followers": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "replies_to_us": 0,
+   "limited": false
   }
  ],
  "notes": [
@@ -314,6 +357,7 @@
   "12/16 12:00：搜尋補選與會勘貼文，多為互相攻擊或全國爭論，只互動 1 則在地進度貼文；彰化第 4 各黨人選在脆上還沒有談補選的本人貼文",
   "12/17 早上：會勘進度貼文（路口、水溝蓋、步道）比補選貼文好找又不吵，搜尋「會勘 改善 市議員」可用；juilinwu 幾乎每天發會勘進度",
   "12/17：第一次有服務處回我們（約 3 分鐘內回）。問「什麼時候完工、這段期間怎麼走」這種用路人會想知道的具體問題有效；12/24 左右看他們有沒有貼完工",
-  "12/17 12:00：搜尋「立委補選」多是支持者口號與轉貼新聞，沒有候選人本人貼文可收錄"
+  "12/17 12:00：搜尋「立委補選」多是支持者口號與轉貼新聞，沒有候選人本人貼文可收錄",
+  "12/17 22:00：這趟留言對象是民進黨籍議員，下一趟先找國民黨、民眾黨或無黨籍的會勘進度貼文"
  ]
 }

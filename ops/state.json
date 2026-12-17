@@ -180,6 +180,44 @@
     "insights": "粉絲滿 100 人才開放",
     "profile_link_clicks": "讀不到"
    }
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "22:00",
+   "as_of": "2026-12-17 22:15（YouTube 公開頁、網站、題數、脆）；Search Console 這趟沒讀",
+   "site_visits": 9,
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9
+   },
+   "issues": 0,
+   "me_too": 0,
+   "claimed": 0,
+   "yt_subs": 9,
+   "subs": 9,
+   "subs_change": 3,
+   "yt_views_total": 10952,
+   "yt_views_delta": 3485,
+   "yt_note": "公開頁各支相加；比 12/17 12:08 多 3485（約 10 小時）",
+   "yt_from_threads": "讀不到（這趟沒開 Studio）",
+   "top_video": {
+    "id": "XVMIUHoOV6I",
+    "views": 5169
+   },
+   "yt_videos": {
+    "XVMIUHoOV6I": 5169,
+    "JJmv0hn3u94": 1928,
+    "cwjl6Xsfwj0": 1885,
+    "uSvuSMDTFY4": 1491,
+    "vLlVYyzOZxg": 257,
+    "PEEXuSm7_O0": 222
+   },
+   "threads": {
+    "followers": 0,
+    "insights": "粉絲滿 100 人才開放",
+    "profile_link_clicks": "讀不到"
+   }
   }
  ],
  "topics": [
@@ -193,7 +231,7 @@
  ],
  "queue": [
   {
-   "todo": "12/17 22:00：確認 PEEXuSm7_O0 19:00 已自動公開、音訊軌在；沒公開就手動公開"
+   "todo": "12/18 中午：在 Studio 編輯器看一眼 PEEXuSm7_O0 的音訊軌（12/17 晚上只從公開頁確認有聲音）"
   },
   {
    "todo": "12/18：雲林文章送「要求建立索引」（12/17 配額已滿）；看 sitemap，不重複提交"
@@ -316,17 +354,33 @@
    ],
    "fix": "前三名都是或接近地名問句，A 沿用；B 改成「斗六要投、虎尾不用」對比句＋兩欄清單，讓不用投的人也會停下來看。看的人提醒：「你家在哪一邊」像選邊站，改成「你住的地方在哪一欄」；設籍 4 個月的算法重新對照條文與中選會答覆後才上線。",
    "q": ""
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "22:00",
+   "done": [
+    "確認 Shorts B PEEXuSm7_O0 19:00 已自動公開、有聲音",
+    "脆下半天：讚 2、留言 1、自己貼文更正 1，沒有被限制",
+    "12/15 脆貼文補更正：設籍 4 個月以整個臺中市計算"
+   ],
+   "stuck": [
+    "Studio 編輯器沒開成：內建瀏覽器當時停在 Voice Beast 頻道，避免影響其他排程沒有切換，音訊軌改用公開頁的音量資料確認"
+   ],
+   "next": [
+    "12/18 比雲林 A／B 的 24 小時觀看（19:00 才滿 24 小時的是 B）",
+    "看鄭宇恩那則留言有沒有回覆"
+   ],
+   "fix": "雲林 A 10 小時 1,885 次，B 3 小時 222 次；B 在彰化同樣 3 小時是 699，對比句開頭目前較慢，等滿 24 小時再下結論。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
   "d": "2026-12-17",
-  "slot": "12:00",
-  "status": "waiting_B",
-  "why": "文章與 Shorts A（加音樂）已上線；Shorts B 已上傳、加音樂，排定 19:00 自動公開（兩支要隔 1 小時以上）",
-  "missing": [
-   "Shorts B 19:00 公開後確認"
-  ]
+  "slot": "22:00",
+  "status": "success",
+  "why": "文章、Shorts A、Shorts B（19:00 自動公開）都已上線並有背景音樂；22:00 只做脆下半天",
+  "missing": []
  },
  "music_used": [
   {
@@ -334,54 +388,54 @@
    "video": "vLlVYyzOZxg",
    "song": "Event Departure",
    "style": "氛圍・沉穩",
-   "views": 255
+   "views": 257
   },
   {
    "d": "2026-12-15",
    "video": "JJmv0hn3u94",
    "song": "Away",
    "style": "氛圍・沉穩",
-   "views": 1899
+   "views": 1928
   },
   {
    "d": "2026-12-16",
    "video": "XVMIUHoOV6I",
    "song": "Strange Stuff",
    "style": "氛圍・沉穩",
-   "views": 4614
+   "views": 5169
   },
   {
    "d": "2026-12-17",
    "video": "uSvuSMDTFY4",
    "song": "Feels",
    "style": "氛圍・沉穩",
-   "views": 699
+   "views": 1491
   },
   {
    "d": "2026-12-17",
    "video": "cwjl6Xsfwj0",
    "song": "Space Walk",
    "style": "氛圍・沉穩",
-   "views": null
+   "views": 1885
   },
   {
    "d": "2026-12-17",
    "video": "PEEXuSm7_O0",
    "song": "Under Water",
    "style": "氛圍・沉穩",
-   "views": null
+   "views": 222
   }
  ],
  "gate": {
   "d": "2026-12-17",
-  "site_day": 5,
-  "yt_day": 1014,
+  "site_day": 9,
+  "yt_day": 4499,
   "days_met": 0,
-  "top_video_views": 4614,
+  "top_video_views": 5169,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "0/20 題、0/100 我也是",
-  "yt_day_note": "12/17 09:20 到 12:08 的增加量；前一段 12/16 12:20 到 12/17 09:20 是 4,539",
-  "site_day_note": "12/17 到中午"
+  "yt_day_note": "12/17 09:20 到 22:15 的增加量",
+  "site_day_note": "12/17 到 22:10"
  },
  "channel": "@rep-passion",
  "shorts": [
@@ -393,7 +447,7 @@
    "id": "vLlVYyzOZxg",
    "views_24h": "讀不到（當時未記）",
    "views_7d": null,
-   "views_latest": 255
+   "views_latest": 257
   },
   {
    "d": "2026-12-15",
@@ -403,7 +457,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 1899
+   "views_latest": 1928
   },
   {
    "d": "2026-12-16",
@@ -417,7 +471,7 @@
    "views_24h": 4614,
    "views_7d": null,
    "views_24h_note": "發布後約 24 小時（12/17 12:08）",
-   "views_latest": 4614
+   "views_latest": 5169
   },
   {
    "d": "2026-12-17",
@@ -431,7 +485,7 @@
    "music": "Feels",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 699,
+   "views_latest": 1491,
    "views_3h": 699
   },
   {
@@ -445,7 +499,9 @@
    "music": "Space Walk",
    "published": "約 12:19",
    "views_24h": null,
-   "views_7d": null
+   "views_7d": null,
+   "views_latest": 1885,
+   "views_10h": 1885
   },
   {
    "d": "2026-12-17",
@@ -456,9 +512,11 @@
    "style": "B",
    "style_note": "對比句開頭＋兩欄清單（不用地圖）",
    "music": "Under Water",
-   "published": "排定 12/17 19:00 自動公開",
+   "published": "12/17 19:00 已自動公開",
    "views_24h": null,
-   "views_7d": null
+   "views_7d": null,
+   "views_latest": 222,
+   "views_3h": 222
   }
  ],
  "articles": [
@@ -530,5 +588,5 @@
    "tag": "⚪"
   }
  ],
- "updated": "2026-12-17 12:30"
+ "updated": "2026-12-17 22:20"
 }
