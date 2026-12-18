@@ -297,6 +297,32 @@
    "url": "https://www.threads.com/@benjamin_zaniyah/post/DhEYJ4akwD6",
    "who": "benjamin_zaniyah",
    "note": "星安街路燈白天亮、函文送市公所，追蹤處理進度"
+  },
+  {
+   "d": "2026-12-18",
+   "slot": "22:00",
+   "type": "like",
+   "url": "https://www.threads.com/@yu__ling790/post/DhF_JPeH22D",
+   "who": "yu__ling790（南投縣議員，玉鈴）",
+   "note": "縣道 151 線會勘"
+  },
+  {
+   "d": "2026-12-18",
+   "slot": "22:00",
+   "type": "comment",
+   "to": "yu__ling790",
+   "url": "https://www.threads.com/@yu__ling790/post/DhF_JPeH22D",
+   "our_url": "https://www.threads.com/@rep.passion/post/DhGFBlGH_zV",
+   "text": "請問警示標誌和反光條大概什麼時候會開始施工？完工後如果方便再貼一次進度，常走 151 線的人會比較好安排。",
+   "replies": null
+  },
+  {
+   "d": "2026-12-18",
+   "slot": "22:00",
+   "type": "like",
+   "url": "https://www.threads.com/@6643._.88/post/DhGAnFbI900",
+   "who": "6643._.88（民眾）",
+   "note": "新莊復興路兩個紅綠燈距離近常回堵"
   }
  ],
  "collected": [
@@ -368,6 +394,15 @@
    "d": "2026-12-18",
    "followers": 0,
    "insights": "粉絲滿 100 才開放",
+   "limited": false
+  },
+  {
+   "d": "2026-12-18",
+   "slot": "22:00",
+   "followers": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "replies_to_us": 0,
+   "post_views": "讀不到",
    "limited": false
   }
  ],
