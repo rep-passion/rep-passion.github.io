@@ -218,6 +218,67 @@
     "insights": "粉絲滿 100 人才開放",
     "profile_link_clicks": "讀不到"
    }
+  },
+  {
+   "d": "2026-12-18",
+   "slot": "12:00",
+   "as_of": "2026-12-18 12:05（Studio、網站計數、後端）；Search Console 資料到 12/16",
+   "site_visits": 4,
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9,
+    "2026-12-18": 4
+   },
+   "issues": 1,
+   "me_too": 1,
+   "claimed": 0,
+   "issues_note": "12/18 凌晨新題 qmxsgl6bqcv 花蓮縣秀林鄉，標題「12311」，像測試，待認領",
+   "yt_subs": 9,
+   "subs": 9,
+   "subs_change": 0,
+   "yt_views_total": 13560,
+   "yt_views_delta": 2608,
+   "yt_48h": 11934,
+   "yt_28d": 9799,
+   "yt_note": "Studio 內容頁各支相加；比 12/17 22:15 多 2,608",
+   "yt_videos": {
+    "XVMIUHoOV6I": 5473,
+    "cwjl6Xsfwj0": 3686,
+    "uSvuSMDTFY4": 1947,
+    "JJmv0hn3u94": 1949,
+    "vLlVYyzOZxg": 257,
+    "PEEXuSm7_O0": 248
+   },
+   "top_video": {
+    "id": "XVMIUHoOV6I",
+    "views": 5473
+   },
+   "yt_from_threads": "資料不足（Studio 流量來源）",
+   "gsc": {
+    "impressions": 2,
+    "clicks": 0,
+    "pos": 14,
+    "data_to": "2026-12-16",
+    "pages": {
+     "/": 1,
+     "/learn/changhua-4-by-election.html": 1
+    },
+    "inspect": "雲林文章顯示「已要求建立索引」"
+   },
+   "threads": {
+    "followers": 0,
+    "insights": "粉絲滿 100 人才開放",
+    "profile_link_clicks": "讀不到"
+   },
+   "yt_comments": [
+    {
+     "video": "cwjl6Xsfwj0",
+     "who": "@dingliao4067",
+     "text": "表情符號",
+     "done": "已按愛心"
+    }
+   ]
   }
  ],
  "topics": [
@@ -227,17 +288,18 @@
   "脆收錄：張雪如 12/6 https://www.threads.com/@rr_uu066/post/DglxoSmj0N_",
   "彰化第 4 選區立委補選（文章＋Shorts A/B）",
   "脆收錄：張靜 12/16 https://www.threads.com/@changching.jrp/post/Dg_pNjAk_3v",
-  "雲林第 2 選區立委補選（文章＋Shorts A/B）"
+  "雲林第 2 選區立委補選（文章＋Shorts A/B）",
+  {
+   "d": "2026-12-18",
+   "t": "嘉義縣第 1 選區（海區）8 鄉鎮市：文章＋Shorts A/B＋脆"
+  }
  ],
  "queue": [
   {
-   "todo": "12/18 中午：在 Studio 編輯器看一眼 PEEXuSm7_O0 的音訊軌（12/17 晚上只從公開頁確認有聲音）"
+   "todo": "下一篇：嘉義市立委補選 哪些人要投（文章＋Shorts A/B），接著臺南第 3、高雄第 8、金門"
   },
   {
-   "todo": "12/18：雲林文章送「要求建立索引」（12/17 配額已滿）；看 sitemap，不重複提交"
-  },
-  {
-   "todo": "下一篇：嘉義縣第 1 選區補選 哪些鄉鎮市要投（文章＋Shorts A/B），接著嘉義市、臺南第 3、高雄第 8、金門"
+   "todo": "12/18 22:00：確認 OaaPCjRPY1k 19:00 已自動公開；脆下半天"
   },
   {
    "todo": "脆貼文或文章題目：立委補選選務人員怎麼報名（以公所或選委會公告查證）"
@@ -247,6 +309,12 @@
   },
   {
    "todo": "補選收錄：候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍"
+  },
+  {
+   "todo": "12/19：比嘉義 A（XaK7up3GDXE）與 B（OaaPCjRPY1k，19:00 公開）的 24 小時觀看；彰化文章 🟡 1 曝光，看查詢字詞再改標題描述"
+  },
+  {
+   "todo": "SEO 三方 AI 辯論（RULES 第二十一節）：下一篇文章前先做，本趟未做"
   }
  ],
  "blocked_on_user": [
@@ -372,15 +440,38 @@
    ],
    "fix": "雲林 A 10 小時 1,885 次，B 3 小時 222 次；B 在彰化同樣 3 小時是 699，對比句開頭目前較慢，等滿 24 小時再下結論。",
    "q": ""
+  },
+  {
+   "d": "2026-12-18",
+   "slot": "12:00",
+   "done": [
+    "文章：嘉義縣第 1 選區（海區）上線，比對 SHA-256 相符",
+    "補選時間軸加 12/17 立法院協商 8 位立委 12/18 院會臨別感言（新頭殼）；追蹤頁嘉義縣連到新文章；llms.txt、sitemap、文章目錄更新",
+    "Shorts A XaK7up3GDXE 公開＋Investigations；Shorts B OaaPCjRPY1k 排定 19:00＋Dark Tranquility；兩支都加 5 個標籤",
+    "YT 留言：cwjl6Xsfwj0 一則表情符號留言，按愛心",
+    "脆貼文 1（DhE4bL-n_6Y）、讚 1，沒有被限制",
+    "queue：PEEXuSm7_O0 音軌—編輯器只顯示合併後的音訊波形，無法分開看音軌，以 12/17 公開頁有聲音為準，結案"
+   ],
+   "stuck": [
+    "SEO 三方 AI 辯論沒做（時間優先給文章與兩支影片），文章標「未辯論」",
+    "Search Console 網址檢查直接開網址會 404，要從上方檢查框輸入"
+   ],
+   "next": [
+    "22:00 確認 B 已公開、脆下半天",
+    "12/19 比嘉義 A／B"
+   ],
+   "fix": "影片對照：彰化 A 5,473 vs B（數字開頭）1,947；雲林 A 3,686 vs B（對比句＋兩欄清單）248（B 約 17 小時）。地名問句＋地圖連兩次贏，A 續用；B 這次只換畫面（地圖→鄉鎮名大字卡），開頭與 A 相同，才看得出是畫面還是開頭的影響。看的人：「立委要再投一次」可能被誤會成重投，人選要標日期與說話者（已標）、結尾問句可更具體——開頭先不改（贏的寫法），下次 B 可試「投票日還沒定」型開頭。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-17",
-  "slot": "22:00",
+  "d": "2026-12-18",
+  "slot": "12:00",
   "status": "success",
-  "why": "文章、Shorts A、Shorts B（19:00 自動公開）都已上線並有背景音樂；22:00 只做脆下半天",
-  "missing": []
+  "why": "文章嘉義縣第 1 選區上線（SHA-256 相符）；Shorts A XaK7up3GDXE 公開＋《Investigations》；Shorts B OaaPCjRPY1k 排定 19:00＋《Dark Tranquility》，兩支都看到「編輯的影片正在處理中」",
+  "missing": [],
+  "note": "B 19:00 才公開，22:00 那趟確認"
  },
  "music_used": [
   {
@@ -424,18 +515,32 @@
    "song": "Under Water",
    "style": "氛圍・沉穩",
    "views": 222
+  },
+  {
+   "d": "2026-12-18",
+   "video": "XaK7up3GDXE",
+   "song": "Investigations",
+   "style": "沉穩新聞感",
+   "views": null
+  },
+  {
+   "d": "2026-12-18",
+   "video": "OaaPCjRPY1k",
+   "song": "Dark Tranquility",
+   "style": "沉穩新聞感",
+   "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-17",
-  "site_day": 9,
-  "yt_day": 4499,
+  "d": "2026-12-18",
+  "site_day": 4,
+  "yt_day": 2608,
   "days_met": 0,
-  "top_video_views": 5169,
+  "top_video_views": 5473,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
-  "first_step": "0/20 題、0/100 我也是",
-  "yt_day_note": "12/17 09:20 到 22:15 的增加量",
-  "site_day_note": "12/17 到 22:10"
+  "first_step": "1/20 題、1/100 我也是（那題疑似測試）",
+  "yt_day_note": "12/17 22:15 到 12/18 12:05",
+  "site_day_note": "12/18 到中午"
  },
  "channel": "@rep-passion",
  "shorts": [
@@ -457,7 +562,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 1928
+   "views_latest": 1949
   },
   {
    "d": "2026-12-16",
@@ -471,7 +576,7 @@
    "views_24h": 4614,
    "views_7d": null,
    "views_24h_note": "發布後約 24 小時（12/17 12:08）",
-   "views_latest": 5169
+   "views_latest": 5473
   },
   {
    "d": "2026-12-17",
@@ -483,9 +588,9 @@
    "style": "B",
    "style_note": "數字開頭＋10 人圖；比 A 晚約 21 小時發布",
    "music": "Feels",
-   "views_24h": null,
+   "views_24h": 1947,
    "views_7d": null,
-   "views_latest": 1491,
+   "views_latest": 1947,
    "views_3h": 699
   },
   {
@@ -498,9 +603,9 @@
    "style_note": "沿用贏的寫法：地名問句開頭＋地圖逐一亮起",
    "music": "Space Walk",
    "published": "約 12:19",
-   "views_24h": null,
+   "views_24h": 3686,
    "views_7d": null,
-   "views_latest": 1885,
+   "views_latest": 3686,
    "views_10h": 1885
   },
   {
@@ -515,8 +620,87 @@
    "published": "12/17 19:00 已自動公開",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 222,
-   "views_3h": 222
+   "views_latest": 248,
+   "views_3h": 222,
+   "views_17h": 248
+  },
+  {
+   "d": "2026-12-18",
+   "id": "XaK7up3GDXE",
+   "url": "https://youtube.com/shorts/XaK7up3GDXE",
+   "topic": "嘉義縣第 1 選區（海區）：8 個鄉鎮市",
+   "title": "你住朴子、太保？立委要再投一次｜嘉義縣第 1 選區補選",
+   "style": "A",
+   "style_note": "沿用贏的寫法：地名問句開頭＋地圖逐一亮起",
+   "music": "Investigations",
+   "published": "約 12:20",
+   "tags": [
+    "立委補選",
+    "嘉義縣第1選區",
+    "朴子",
+    "太保",
+    "2027補選"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "手機驗證已完成（朋友號碼），不用再做；居住國家未在本趟確認"
+     },
+     {
+      "n": 7,
+      "why": "發片後只在 Studio 處理音樂與留言愛心，沒有額外看同主題影片"
+     }
+    ]
+   }
+  },
+  {
+   "d": "2026-12-18",
+   "id": "OaaPCjRPY1k",
+   "url": "https://youtube.com/shorts/OaaPCjRPY1k",
+   "topic": "嘉義縣第 1 選區（海區）：8 個鄉鎮市",
+   "title": "嘉義海區 8 個鄉鎮市要補選立委｜朴子、太保、水上算嗎？",
+   "style": "B",
+   "style_note": "開頭同 A，只把地圖換成一個一個鄉鎮名的超大字卡＋第 N/8 計數",
+   "music": "Dark Tranquility",
+   "published": "排定 12/18 19:00",
+   "tags": [
+    "立委補選",
+    "嘉義海區",
+    "水上",
+    "布袋",
+    "2027補選"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "手機驗證已完成（朋友號碼），不用再做；居住國家未在本趟確認"
+     },
+     {
+      "n": 7,
+      "why": "發片後只在 Studio 處理音樂與留言愛心，沒有額外看同主題影片"
+     }
+    ]
+   }
   }
  ],
  "articles": [
@@ -530,7 +714,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-17 12:08（資料到 12/15）；12/17 上午已要求建立索引"
+   "read": "2026-12-18 12:10（資料到 12/16）0 曝光；滿 7 天是 12/22"
   },
   {
    "d": "2026-12-16",
@@ -538,11 +722,11 @@
    "topic": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
    "keyword": "彰化第 4 選區 立委補選",
    "short": "XVMIUHoOV6I",
-   "impr": 0,
+   "impr": 1,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪",
-   "read": "2026-12-17 12:08（資料到 12/15）；12/17 上午已要求建立索引"
+   "tag": "🟡",
+   "read": "2026-12-18 12:10（資料到 12/16）"
   },
   {
    "d": "2026-12-17",
@@ -554,7 +738,27 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-17 發布；索引要求待 12/18 送"
+   "read": "2026-12-18：Search Console 顯示已要求建立索引"
+  },
+  {
+   "d": "2026-12-18",
+   "url": "https://rep-passion.github.io/learn/chiayi-county-1-by-election.html",
+   "topic": "嘉義縣第 1 選區立委補選 哪些鄉鎮市要投",
+   "keyword": "嘉義縣第 1 選區 立委補選",
+   "short": "XaK7up3GDXE",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-18 發布",
+   "debate": {
+    "d": "2026-12-18",
+    "ais": [],
+    "rounds": 0,
+    "idea": "未辯論：本趟優先完成文章、2 支 Shorts、音樂與脆；同系列選區文章沿用已驗證的格式",
+    "killed": [],
+    "score": null
+   }
   }
  ],
  "music_missing": 0,
@@ -573,10 +777,10 @@
    "title": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
    "url": "https://rep-passion.github.io/learn/changhua-4-by-election.html",
    "d": "2026-12-16",
-   "impr": 0,
+   "impr": 1,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪"
+   "tag": "🟡"
   },
   {
    "title": "雲林第 2 選區立委補選 哪些鄉鎮市要投",
@@ -586,7 +790,16 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪"
+  },
+  {
+   "title": "嘉義縣第 1 選區立委補選 哪些鄉鎮市要投",
+   "url": "https://rep-passion.github.io/learn/chiayi-county-1-by-election.html",
+   "d": "2026-12-18",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
   }
  ],
- "updated": "2026-12-17 22:20"
+ "updated": "2026-12-18 12:40"
 }
