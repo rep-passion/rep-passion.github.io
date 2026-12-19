@@ -321,7 +321,8 @@
    "url": "https://www.threads.com/@yu__ling790/post/DhF_JPeH22D",
    "our_url": "https://www.threads.com/@rep.passion/post/DhGFBlGH_zV",
    "text": "請問警示標誌和反光條大概什麼時候會開始施工？完工後如果方便再貼一次進度，常走 151 線的人會比較好安排。",
-   "replies": null
+   "replies": 1,
+   "reply_text": "明年初施工，因為年度經費已用完也關帳了。施工期程再行公佈"
   },
   {
    "d": "2026-12-18",
@@ -337,6 +338,37 @@
    "likes": 0,
    "comments": 0,
    "note": "搜尋「議員 路燈」最新結果為日文，未互動"
+  },
+  {
+   "d": "2026-12-19",
+   "slot": "22:00（12/20 07:05）",
+   "type": "like",
+   "url": "https://www.threads.com/@yu__ling790/post/DhGGSocH0C6",
+   "who": "yu__ling790（回覆我們：明年初施工）"
+  },
+  {
+   "d": "2026-12-19",
+   "slot": "22:00（12/20 07:05）",
+   "type": "reply",
+   "to": "yu__ling790",
+   "url": "https://www.threads.com/@yu__ling790/post/DhGGSocH0C6",
+   "text": "謝謝回覆，了解是明年初。施工日期公布後，常走 151 線的人就好安排了。"
+  },
+  {
+   "d": "2026-12-19",
+   "slot": "22:00（12/20 07:05）",
+   "type": "like",
+   "url": "https://www.threads.com/@qizhouyang/post/DhIHbTDk2PJ",
+   "who": "qizhouyang（台中市議員楊啓邦）",
+   "note": "外埔大東寵物公園會勘"
+  },
+  {
+   "d": "2026-12-19",
+   "slot": "22:00（12/20 07:05）",
+   "type": "like",
+   "url": "https://www.threads.com/@vina.lovezhongli/post/DhHlycdEjqd",
+   "who": "vina.lovezhongli",
+   "note": "中壢美樂路 YouBike 站安全改善"
   }
  ],
  "collected": [
@@ -424,6 +456,14 @@
    "followers": 0,
    "limited": false,
    "note": "洞察粉絲滿 100 才開放"
+  },
+  {
+   "d": "2026-12-19",
+   "slot": "22:00",
+   "followers": 0,
+   "replies_to_us": 1,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "limited": false
   }
  ],
  "notes": [
@@ -435,6 +475,7 @@
   "12/17：第一次有服務處回我們（約 3 分鐘內回）。問「什麼時候完工、這段期間怎麼走」這種用路人會想知道的具體問題有效；12/24 左右看他們有沒有貼完工",
   "12/17 12:00：搜尋「立委補選」多是支持者口號與轉貼新聞，沒有候選人本人貼文可收錄",
   "12/17 22:00：這趟留言對象是民進黨籍議員，下一趟先找國民黨、民眾黨或無黨籍的會勘進度貼文",
-  "2026-12-18：動態頁看到 changyuhsong 對彰化貼文的互動（1 天前）；另有 iPAS 每日一題的排程發布通知與「10 小時前在 Meta 帳號建立新個人檔案」提示，貼文確認發在 @rep.passion"
+  "2026-12-18：動態頁看到 changyuhsong 對彰化貼文的互動（1 天前）；另有 iPAS 每日一題的排程發布通知與「10 小時前在 Meta 帳號建立新個人檔案」提示，貼文確認發在 @rep.passion",
+  "12/19 晚：yu__ling790（南投）第二位回我們的民代服務帳號；問「什麼時候施工」的具體問題持續有回覆。下一趟留言先找國民黨、民眾黨或無黨籍的會勘貼文"
  ]
 }

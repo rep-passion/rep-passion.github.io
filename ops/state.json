@@ -371,6 +371,43 @@
     "limited": false
    },
    "yt_from_threads": "資料不足"
+  },
+  {
+   "d": "2026-12-19",
+   "slot": "22:00（實際 12/20 07:05 觸發）",
+   "as_of": "2026-12-20 07:05（YouTube 公開頁、網站計數、後端）",
+   "site_days": {
+    "2026-12-19": 7
+   },
+   "site_visits": 7,
+   "issues": 1,
+   "me_too": 1,
+   "claimed": 0,
+   "subs": 18,
+   "yt_subs": 18,
+   "subs_change": 7,
+   "yt_videos": {
+    "SuIdshBqy0A": 753,
+    "9lrJILFqSj0": 488,
+    "OaaPCjRPY1k": 1171,
+    "XaK7up3GDXE": 4211,
+    "PEEXuSm7_O0": 256,
+    "cwjl6Xsfwj0": 6974,
+    "uSvuSMDTFY4": 2129,
+    "XVMIUHoOV6I": 5823,
+    "JJmv0hn3u94": 1979,
+    "vLlVYyzOZxg": 258
+   },
+   "yt_views_total": 24042,
+   "top_video": {
+    "id": "cwjl6Xsfwj0",
+    "views": 6974
+   },
+   "threads": {
+    "followers": 0,
+    "limited": false,
+    "replies_to_us": 1
+   }
   }
  ],
  "topics": [
@@ -599,6 +636,21 @@
    ],
    "fix": "前三名都是「你住 X、Y？立委要再投一次」（5,738／5,542／2,567），A 系列標題沿用「住北屯搬到太平，…還能投嗎？」。嘉義 B（地名大字卡）24h 約 1,000、A 2,567，地名問句＋地圖仍贏。看的人：B 標題「只做到」帶貶意，下次改中性「任期到」；文章、影片、貼文的固定句重複會像模板，脆貼文下次少用同一句。",
    "q": ""
+  },
+  {
+   "d": "2026-12-19",
+   "slot": "22:00（12/20 07:02 觸發）",
+   "done": [
+    "確認 B SuIdshBqy0A 已公開（753 次）、A 9lrJILFqSj0（488 次）",
+    "脆：yu__ling790 回覆「明年初施工、經費已關帳」，按讚並禮貌回一次；按讚 qizhouyang（台中外埔寵物公園會勘）、vina.lovezhongli（中壢 YouBike 站改善），共 4 個動作，沒有被限制",
+    "訂閱 18（中午 11）"
+   ],
+   "stuck": [],
+   "next": [
+    "12/20 12:00：A 系列新選區或新族群（文章＋Shorts）、B 照規定做 A 系列另一題；比 9lrJILFqSj0 與 SuIdshBqy0A 24 小時"
+   ],
+   "fix": "兩條線 A（9lrJILFqSj0）約 21 小時 488，遠低於「你住 X、Y？立委要再投一次」前三名（24h 1,900–4,600）；B 任期 314 天約 12 小時 753 反而較高。初判：只講一個人搬家的情境、第 0 秒兩個日期，比「你住 X」地名清單吸引的人少；下一支 A 開頭先放地名問句（你住 X、Y？），日期放第 2 秒。滿 24 小時再確認。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
@@ -608,7 +660,8 @@
   "status": "success",
   "why": "文章 taichung-move-can-i-vote 上線（SHA-256 相符）；Shorts A 9lrJILFqSj0 公開＋Statement；Shorts B SuIdshBqy0A 排定 19:00＋The Awakening，兩支都看到「編輯的影片正在處理中」",
   "missing": [],
-  "note": "B 19:00 公開待 22:00 確認"
+  "note": "B 19:00 公開待 22:00 確認",
+  "late_check": "22:00 那趟（12/20 07:02 觸發）確認 B SuIdshBqy0A 已公開、9lrJILFqSj0 公開；今天已成功，只做脆下半天"
  },
  "music_used": [
   {
@@ -616,78 +669,78 @@
    "video": "vLlVYyzOZxg",
    "song": "Event Departure",
    "style": "氛圍・沉穩",
-   "views": 257
+   "views": 258
   },
   {
    "d": "2026-12-15",
    "video": "JJmv0hn3u94",
    "song": "Away",
    "style": "氛圍・沉穩",
-   "views": 1928
+   "views": 1979
   },
   {
    "d": "2026-12-16",
    "video": "XVMIUHoOV6I",
    "song": "Strange Stuff",
    "style": "氛圍・沉穩",
-   "views": 5169
+   "views": 5823
   },
   {
    "d": "2026-12-17",
    "video": "uSvuSMDTFY4",
    "song": "Feels",
    "style": "氛圍・沉穩",
-   "views": 1491
+   "views": 2129
   },
   {
    "d": "2026-12-17",
    "video": "cwjl6Xsfwj0",
    "song": "Space Walk",
    "style": "氛圍・沉穩",
-   "views": 1885
+   "views": 6974
   },
   {
    "d": "2026-12-17",
    "video": "PEEXuSm7_O0",
    "song": "Under Water",
    "style": "氛圍・沉穩",
-   "views": 222
+   "views": 256
   },
   {
    "d": "2026-12-18",
    "video": "XaK7up3GDXE",
    "song": "Investigations",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 4211
   },
   {
    "d": "2026-12-18",
    "video": "OaaPCjRPY1k",
    "song": "Dark Tranquility",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 1171
   },
   {
    "d": "2026-12-19",
    "video": "9lrJILFqSj0",
    "song": "Statement",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 488
   },
   {
    "d": "2026-12-19",
    "video": "SuIdshBqy0A",
    "song": "The Awakening",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 753
   }
  ],
  "gate": {
   "d": "2026-12-19",
-  "site_day": 4,
+  "site_day": 7,
   "yt_day": "48 小時 13,214",
   "days_met": 0,
-  "top_video_views": 5738,
+  "top_video_views": 6974,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "1/20 題、1/100 我也是（那題疑似測試）",
   "yt_day_note": "12/17 22:15 到 12/18 12:05",
@@ -713,7 +766,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 1976
+   "views_latest": 1979
   },
   {
    "d": "2026-12-16",
@@ -727,7 +780,7 @@
    "views_24h": 4614,
    "views_7d": null,
    "views_24h_note": "發布後約 24 小時（12/17 12:08）",
-   "views_latest": 5738
+   "views_latest": 5823
   },
   {
    "d": "2026-12-17",
@@ -741,7 +794,7 @@
    "music": "Feels",
    "views_24h": 1947,
    "views_7d": null,
-   "views_latest": 2055,
+   "views_latest": 2129,
    "views_3h": 699
   },
   {
@@ -756,7 +809,7 @@
    "published": "約 12:19",
    "views_24h": 3686,
    "views_7d": null,
-   "views_latest": 5542,
+   "views_latest": 6974,
    "views_10h": 1885
   },
   {
@@ -771,7 +824,7 @@
    "published": "12/17 19:00 已自動公開",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 254,
+   "views_latest": 256,
    "views_3h": 222,
    "views_17h": 248
   },
@@ -814,7 +867,7 @@
     ]
    },
    "views_11h": 1684,
-   "views_latest": 2567
+   "views_latest": 4211
   },
   {
    "d": "2026-12-18",
@@ -833,7 +886,7 @@
     "布袋",
     "2027補選"
    ],
-   "views_24h": null,
+   "views_24h": 1082,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -855,7 +908,7 @@
     ]
    },
    "views_4h": 642,
-   "views_latest": 1008,
+   "views_latest": 1171,
    "views_24h_note": "約 14 小時 1,082"
   },
   {
@@ -895,7 +948,9 @@
       "why": "發片後只做音樂，未在平台停留看同主題影片"
      }
     ]
-   }
+   },
+   "views_latest": 488,
+   "views_21h": 488
   },
   {
    "d": "2026-12-19",
@@ -906,7 +961,7 @@
    "title": "補選當選的立委只做到 2028/1/31：能參加幾個會期？（試算）",
    "style_note": "大數字 314 天開頭＋會期兩格",
    "music": "The Awakening",
-   "published": "排定 12/19 19:00 公開",
+   "published": "12/19 19:00 已公開（12/20 07:05 確認，約 12 小時 753 次）",
    "tags": [
     "立委補選",
     "立法院",
@@ -934,7 +989,9 @@
       "why": "排定 19:00 公開，22:00 那趟再看"
      }
     ]
-   }
+   },
+   "views_latest": 753,
+   "views_12h": 753
   }
  ],
  "articles": [
@@ -1080,5 +1137,5 @@
    "tag": "⚪"
   }
  ],
- "updated": "2026-12-19 09:45"
+ "updated": "2026-12-20 07:10"
 }
