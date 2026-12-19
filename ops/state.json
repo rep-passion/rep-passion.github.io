@@ -314,6 +314,63 @@
     "followers": 0,
     "limited": false
    }
+  },
+  {
+   "d": "2026-12-19",
+   "slot": "12:00",
+   "as_of": "2026-12-19 09:10–09:40（Studio、網站計數、後端）；Search Console 資料到 12/17",
+   "site_visits": "今天中午前尚無計數",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9,
+    "2026-12-18": 4
+   },
+   "issues": 1,
+   "me_too": 1,
+   "claimed": 0,
+   "subs": 11,
+   "yt_subs": 11,
+   "subs_change": 2,
+   "yt_videos": {
+    "OaaPCjRPY1k": 1008,
+    "XaK7up3GDXE": 2567,
+    "PEEXuSm7_O0": 254,
+    "cwjl6Xsfwj0": 5542,
+    "uSvuSMDTFY4": 2055,
+    "XVMIUHoOV6I": 5738,
+    "JJmv0hn3u94": 1976,
+    "vLlVYyzOZxg": 258
+   },
+   "yt_views_total": 19398,
+   "yt_48h": 13214,
+   "yt_28d_views": "約 1.5 萬",
+   "top_video": {
+    "id": "XVMIUHoOV6I",
+    "views": 5738
+   },
+   "gsc": {
+    "impressions": 12,
+    "clicks": 0,
+    "pos": 8.5,
+    "data_to": "2026-12-17",
+    "pages": {
+     "/learn/changhua-4-by-election.html": 6,
+     "/learn/taichung-7-by-election.html": 5,
+     "/": 1
+    },
+    "queries": {
+     "陳素月": 1,
+     "立委補選": 1
+    }
+   },
+   "threads": {
+    "followers": 0,
+    "insights": "粉絲滿 100 人才開放",
+    "profile_link_clicks": "讀不到",
+    "limited": false
+   },
+   "yt_from_threads": "資料不足"
   }
  ],
  "topics": [
@@ -327,9 +384,25 @@
   {
    "d": "2026-12-18",
    "t": "嘉義縣第 1 選區（海區）8 鄉鎮市：文章＋Shorts A/B＋脆"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "A：住北屯搬到太平 兩條線（文章＋Shorts＋自我檢查工具＋脆）；B：補選任期 314 天／2 個會期（Shorts）"
   }
  ],
  "queue": [
+  {
+   "todo": "A 系列下一題：戶籍在員林、人在台北？3/13 要回去投｜彰化第 4；今年剛滿 20 歲投得到嗎；戶籍在金門人在台灣（12/29 前發完）"
+  },
+  {
+   "todo": "B 系列：立法院表決結果怎麼查（3 步驟，先在 ly.gov.tw 實測）；下次院會有表決就做那一案"
+  },
+  {
+   "todo": "網站「我能不能投」小工具放首頁：先做單機版給創辦人確認（目前只在文章頁）"
+  },
+  {
+   "todo": "Threads 海巡今天上午 0 則（搜尋結果多為日文），22:00 那趟用追蹤名單做"
+  },
   {
    "todo": "下一篇：嘉義市立委補選 哪些人要投（文章＋Shorts A/B），接著臺南第 3、高雄第 8、金門"
   },
@@ -341,12 +414,6 @@
   },
   {
    "todo": "補選收錄：候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍"
-  },
-  {
-   "todo": "12/19：比嘉義 A（XaK7up3GDXE）與 B（OaaPCjRPY1k，19:00 公開）的 24 小時觀看；彰化文章 🟡 1 曝光，看查詢字詞再改標題描述"
-  },
-  {
-   "todo": "SEO 三方 AI 辯論（RULES 第二十一節）：下一篇文章前先做，本趟未做"
   }
  ],
  "blocked_on_user": [
@@ -511,16 +578,37 @@
    ],
    "fix": "嘉義 B（鄉鎮名大字卡）4.5 小時 642，比雲林 B 同時段 222、彰化 B 699 都不差；開頭相同只換畫面，滿 24 小時再比 A。",
    "q": ""
+  },
+  {
+   "d": "2026-12-19",
+   "slot": "12:00",
+   "done": [
+    "讀 RULES V7.5 與兩條每日系列",
+    "文章 A：住北屯搬到太平（兩條線＋自我檢查工具）上線；舊 4 篇文章、首頁、追蹤頁時間軸改為 3/13 投票、12/29 選舉公告（中選會 12/18 公告）",
+    "Shorts A 9lrJILFqSj0 公開＋Statement；Shorts B SuIdshBqy0A 排定 19:00＋The Awakening",
+    "脆貼文 1（兩條線），沒有被限制",
+    "舊片 uSvuSMDTFY4 查證：2015/2/7 第 8 屆立委彰化縣第 4 選區缺額補選投票率 37.56%（中選會概況表），標題正確，不需更正"
+   ],
+   "stuck": [
+    "Threads 海巡搜尋「議員 路燈」最新結果都是日文，這趟沒有按讚留言",
+    "Chrome 一開始在別的頻道，用 channel_switcher 切到民代熱忱榜才上傳"
+   ],
+   "next": [
+    "22:00 確認 B 19:00 公開、脆海巡下半天",
+    "12/20 比 A 系列 9lrJILFqSj0 與前三名 24 小時觀看"
+   ],
+   "fix": "前三名都是「你住 X、Y？立委要再投一次」（5,738／5,542／2,567），A 系列標題沿用「住北屯搬到太平，…還能投嗎？」。嘉義 B（地名大字卡）24h 約 1,000、A 2,567，地名問句＋地圖仍贏。看的人：B 標題「只做到」帶貶意，下次改中性「任期到」；文章、影片、貼文的固定句重複會像模板，脆貼文下次少用同一句。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-18",
-  "slot": "12:00",
+  "d": "2026-12-19",
+  "slot": "12:00（09:07 提早觸發）",
   "status": "success",
-  "why": "文章嘉義縣第 1 選區上線（SHA-256 相符）；Shorts A XaK7up3GDXE 公開＋《Investigations》；Shorts B OaaPCjRPY1k 排定 19:00＋《Dark Tranquility》，兩支都看到「編輯的影片正在處理中」",
+  "why": "文章 taichung-move-can-i-vote 上線（SHA-256 相符）；Shorts A 9lrJILFqSj0 公開＋Statement；Shorts B SuIdshBqy0A 排定 19:00＋The Awakening，兩支都看到「編輯的影片正在處理中」",
   "missing": [],
-  "note": "B 19:00 已公開（22:00 確認，4.5 小時 642 次）"
+  "note": "B 19:00 公開待 22:00 確認"
  },
  "music_used": [
   {
@@ -578,14 +666,28 @@
    "song": "Dark Tranquility",
    "style": "沉穩新聞感",
    "views": null
+  },
+  {
+   "d": "2026-12-19",
+   "video": "9lrJILFqSj0",
+   "song": "Statement",
+   "style": "沉穩新聞感",
+   "views": null
+  },
+  {
+   "d": "2026-12-19",
+   "video": "SuIdshBqy0A",
+   "song": "The Awakening",
+   "style": "沉穩新聞感",
+   "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-18",
+  "d": "2026-12-19",
   "site_day": 4,
-  "yt_day": 2608,
+  "yt_day": "48 小時 13,214",
   "days_met": 0,
-  "top_video_views": 5473,
+  "top_video_views": 5738,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "1/20 題、1/100 我也是（那題疑似測試）",
   "yt_day_note": "12/17 22:15 到 12/18 12:05",
@@ -601,7 +703,7 @@
    "id": "vLlVYyzOZxg",
    "views_24h": "讀不到（當時未記）",
    "views_7d": null,
-   "views_latest": 257
+   "views_latest": 258
   },
   {
    "d": "2026-12-15",
@@ -611,7 +713,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 1949
+   "views_latest": 1976
   },
   {
    "d": "2026-12-16",
@@ -625,7 +727,7 @@
    "views_24h": 4614,
    "views_7d": null,
    "views_24h_note": "發布後約 24 小時（12/17 12:08）",
-   "views_latest": 5473
+   "views_latest": 5738
   },
   {
    "d": "2026-12-17",
@@ -639,7 +741,7 @@
    "music": "Feels",
    "views_24h": 1947,
    "views_7d": null,
-   "views_latest": 1947,
+   "views_latest": 2055,
    "views_3h": 699
   },
   {
@@ -654,7 +756,7 @@
    "published": "約 12:19",
    "views_24h": 3686,
    "views_7d": null,
-   "views_latest": 3686,
+   "views_latest": 5542,
    "views_10h": 1885
   },
   {
@@ -669,7 +771,7 @@
    "published": "12/17 19:00 已自動公開",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 248,
+   "views_latest": 254,
    "views_3h": 222,
    "views_17h": 248
   },
@@ -690,7 +792,7 @@
     "太保",
     "2027補選"
    ],
-   "views_24h": null,
+   "views_24h": 2567,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -711,7 +813,8 @@
      }
     ]
    },
-   "views_11h": 1684
+   "views_11h": 1684,
+   "views_latest": 2567
   },
   {
    "d": "2026-12-18",
@@ -751,7 +854,87 @@
      }
     ]
    },
-   "views_4h": 642
+   "views_4h": 642,
+   "views_latest": 1008,
+   "views_24h_note": "約 14 小時 1,082"
+  },
+  {
+   "d": "2026-12-19",
+   "id": "9lrJILFqSj0",
+   "url": "https://youtube.com/shorts/9lrJILFqSj0",
+   "series": "A",
+   "topic": "這票你投得到嗎？住北屯搬到太平（11/12、12/29 兩條線）",
+   "title": "住北屯搬到太平，3/13 還能投嗎？｜台中第 7 選區立委補選",
+   "style_note": "沿用前三名「你住 X」型地名問句；第 0 秒大字兩個日期＋北屯→太平示範",
+   "music": "Statement",
+   "published": "約 09:35 公開",
+   "tags": [
+    "立委補選",
+    "遷戶籍",
+    "台中第7選區",
+    "太平",
+    "2027補選"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "手機驗證已完成；居住國家本趟未確認"
+     },
+     {
+      "n": 7,
+      "why": "發片後只做音樂，未在平台停留看同主題影片"
+     }
+    ]
+   }
+  },
+  {
+   "d": "2026-12-19",
+   "id": "SuIdshBqy0A",
+   "url": "https://youtube.com/shorts/SuIdshBqy0A",
+   "series": "B",
+   "topic": "立法院表決系列第 1 支：補選當選人任期到 2028/1/31、約 314 天、趕得上 2 個會期（試算）",
+   "title": "補選當選的立委只做到 2028/1/31：能參加幾個會期？（試算）",
+   "style_note": "大數字 314 天開頭＋會期兩格",
+   "music": "The Awakening",
+   "published": "排定 12/19 19:00 公開",
+   "tags": [
+    "立委補選",
+    "立法院",
+    "院會表決",
+    "補選任期",
+    "2027補選"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "同上"
+     },
+     {
+      "n": 7,
+      "why": "排定 19:00 公開，22:00 那趟再看"
+     }
+    ]
+   }
   }
  ],
  "articles": [
@@ -761,11 +944,11 @@
    "topic": "臺中第 7 選區立委補選 哪些區要投",
    "keyword": "臺中第 7 選區 立委補選",
    "short": "JJmv0hn3u94",
-   "impr": 0,
+   "impr": 5,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪",
-   "read": "2026-12-18 12:10（資料到 12/16）0 曝光；滿 7 天是 12/22"
+   "tag": "🟡",
+   "read": "2026-12-19（資料到 12/17）；12/19 描述與第一段改為 3/13 投票"
   },
   {
    "d": "2026-12-16",
@@ -773,11 +956,11 @@
    "topic": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
    "keyword": "彰化第 4 選區 立委補選",
    "short": "XVMIUHoOV6I",
-   "impr": 1,
+   "impr": 6,
    "clicks": 0,
    "pos": null,
    "tag": "🟡",
-   "read": "2026-12-18 12:10（資料到 12/16）"
+   "read": "2026-12-19（資料到 12/17）；12/19 描述與第一段改為 3/13 投票"
   },
   {
    "d": "2026-12-17",
@@ -789,7 +972,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-18：Search Console 顯示已要求建立索引"
+   "read": "2026-12-19（資料到 12/17）0 曝光；內容改為 3/13 投票"
   },
   {
    "d": "2026-12-18",
@@ -801,7 +984,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-18 發布",
+   "read": "2026-12-19（資料到 12/17）0 曝光；內容改為 3/13 投票",
    "debate": {
     "d": "2026-12-18",
     "ais": [],
@@ -809,6 +992,42 @@
     "idea": "未辯論：本趟優先完成文章、2 支 Shorts、音樂與脆；同系列選區文章沿用已驗證的格式",
     "killed": [],
     "score": null
+   }
+  },
+  {
+   "d": "2026-12-19",
+   "url": "https://rep-passion.github.io/learn/taichung-move-can-i-vote.html",
+   "series": "A",
+   "topic": "住北屯搬到太平，3/13 還能投嗎？立委補選遷戶籍兩條線（附自我檢查）",
+   "keyword": "立委補選 戶籍／遷戶籍 投票資格",
+   "short": "9lrJILFqSj0",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-19 發布",
+   "debate": {
+    "d": "2026-12-19",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok",
+     "Claude"
+    ],
+    "rounds": 3,
+    "idea": "選罷法第 15 條第 2 項（縣市內計算）＋但書（公告前遷入）＝11/12、12/29 兩條線",
+    "killed": [
+     "民代案件處理排行：個資、無統一口徑",
+     "短任期出席率基準：樣本小、易變評論人",
+     "居住要件當 B：與 A 重疊"
+    ],
+    "score": {
+     "原創": 7.3,
+     "可查證": 9,
+     "有人搜": 9,
+     "能追蹤": 7.3
+    },
+    "src": "創辦人 2026-12-19 四方辯論 artifact 33mkczLG1jS9ztetUHwfQk"
    }
   }
  ],
@@ -819,16 +1038,16 @@
    "title": "臺中第 7 選區立委補選 哪些區要投",
    "url": "https://rep-passion.github.io/learn/taichung-7-by-election.html",
    "d": "2026-12-15",
-   "impr": 0,
+   "impr": 5,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪"
+   "tag": "🟡"
   },
   {
    "title": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
    "url": "https://rep-passion.github.io/learn/changhua-4-by-election.html",
    "d": "2026-12-16",
-   "impr": 1,
+   "impr": 6,
    "clicks": 0,
    "pos": null,
    "tag": "🟡"
@@ -850,7 +1069,16 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪"
+  },
+  {
+   "title": "住北屯搬到太平，3/13 還能投嗎？立委補選遷戶籍兩條線（附自我檢查）",
+   "url": "https://rep-passion.github.io/learn/taichung-move-can-i-vote.html",
+   "d": "2026-12-19",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
   }
  ],
- "updated": "2026-12-18 12:40"
+ "updated": "2026-12-19 09:45"
 }
