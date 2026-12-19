@@ -216,7 +216,7 @@ function pane(){let h='';
    +(w.native.length?`<details style="margin-top:8px"><summary class="grp" style="cursor:pointer">原住民選區議員（${w.native.length} 位）</summary>${w.native.map(ofRow).join('')}</details>`:'')
    +`<details style="margin-top:4px"><summary class="grp" style="cursor:pointer">不分區與原住民立委（全國）</summary>${M.OFF.filter(o=>o.k==='立'&&o.g).map(ofRow).join('')}</details>`;}
  }else if(tab==='by'){
-  h=`<div style="font-size:13px;margin:6px 0"><b style="font-size:20px;font-family:Inter;color:var(--g2)">8</b> 席區域立委 12/25 出缺，依法 3 個月內補選。<span style="color:var(--mu)">投票日：中選會尚未公告</span></div>`
+  h=`<div style="font-size:13px;margin:6px 0"><b style="font-size:20px;font-family:Inter;color:var(--g2)">8</b> 席區域立委 12/25 出缺，依法 3 個月內補選。<span style="color:var(--mu)">投票日：2027/3/13（六）</span></div>`
   +M.BY.map(b=>{const me=st.c===b.c&&(!st.t||b.towns.includes(st.t));return `<div class="of" style="${me?'background:#2a2208;border-radius:8px;padding:6px':''}"><b>${esc(b.c)}第 ${b.d} 選區</b><small>原立委 ${esc(b.was)}（${esc(M.party(b.p))}）→ ${esc(b.to)}</small><small style="width:100%">${esc(b.towns.join('、'))}</small>${b.note?`<span class="note">${esc(b.note)}</span>`:''}${me?'<span class="note">你住的地方在這個補選選區</span>':''}</div>`}).join('')
   +`<div class="grp">出處</div>${M.BYSRC.map(([t,u])=>`<div style="font-size:12px"><a href="${u}" rel="noopener">${esc(t)}</a></div>`).join('')}<a class="me" style="display:inline-flex;align-items:center;text-decoration:none;margin-top:8px" href="track.html#p6-1">看補選追蹤頁</a>`;
  }else if(tab==='hot'){
