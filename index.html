@@ -14,7 +14,7 @@
 <style>
 :root{--bg:#0a0a0c;--p:#141418;--p2:#1d1d23;--ln:#2c2c34;--tx:#f5f0e4;--mu:#a39d8e;--g:#ffc93c;--g2:#ffe08a;--red:#ff4d3d;--grn:#3ddc84;--cy:#5fe1ff;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
+html,body{height:100%}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}footer>*{flex:none}
 body{margin:0;background:radial-gradient(1000px 700px at 30% 50%,#22190a 0,transparent 60%),var(--bg);color:var(--tx);font:15px/1.5 "Noto Sans TC",Inter,sans-serif;overflow:hidden}
 a{color:inherit}button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--g2);outline-offset:2px}
@@ -72,6 +72,13 @@ h1 i{font-style:normal;display:inline-block;background:var(--red);color:#fff;pad
 #ask{display:flex;gap:6px}
 .go{background:var(--g);color:#111;border:0;border-radius:10px;min-height:42px;padding:0 16px;font-weight:900;font-size:16px;cursor:pointer}
 #to{font-size:12.5px;color:var(--mu)}
+.loc{display:flex;align-items:center;gap:8px;min-width:0}
+#to{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#to b{display:inline-flex;align-items:center;gap:4px;background:#2a2208;border:1px solid #ffc93c66;color:var(--g2);border-radius:99px;padding:2px 10px;font-size:12.5px;font-weight:900}
+#to b svg{width:11px;height:11px;flex:none}
+#qs{flex:none;display:inline-flex;align-items:center;gap:4px;background:none;border:1px solid var(--ln);color:var(--mu);border-radius:99px;min-height:28px;padding:0 10px;font-size:12px;cursor:pointer}
+#qs[aria-expanded=true]{border-color:var(--g);color:var(--g2)}
+.qh{display:none}
 .res{font-size:13.5px;max-height:180px;overflow:auto}.res button{display:flex;gap:8px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--ln);background:none;min-height:38px;align-items:center;cursor:pointer;padding:0 4px}
 .res small{color:var(--mu)}
 #rt{background:var(--p);border:1px solid var(--ln);border-radius:16px;display:flex;flex-direction:column;min-height:0;flex:1}
@@ -81,7 +88,7 @@ h1 i{font-style:normal;display:inline-block;background:var(--red);color:#fff;pad
 #pane{flex:1;overflow:auto;padding:8px 14px}
 .grp{font-size:12px;color:var(--mu);margin:10px 0 4px;font-weight:700}
 .of{display:flex;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid #22222a;font-size:14px;flex-wrap:wrap}
-.of b{font-size:15px}.of small{color:var(--mu);font-size:12px}
+.of b{font-size:15px}.of .sx{margin-left:auto;align-self:center;font-size:11.5px;font-weight:700;color:var(--mu);background:#1c1c22;border:1px solid var(--ln);border-radius:99px;padding:1px 8px;white-space:nowrap}.of .sx.on{color:var(--g2);background:#2a2208;border-color:#ffc93c66}.of small{color:var(--mu);font-size:12px}
 .pt{font-size:11.5px;border-radius:99px;padding:1px 8px;font-weight:700;color:#fff;background:#555;white-space:nowrap}
 .dz{display:flex;gap:4px;flex-wrap:wrap;padding:6px 0 2px}
 .dz button{border:1px solid var(--ln);background:var(--p2);border-radius:8px;min-height:30px;padding:0 9px;font-size:12.5px;font-weight:700;cursor:pointer}
@@ -99,13 +106,43 @@ h1 i{font-style:normal;display:inline-block;background:var(--red);color:#fff;pad
 footer{display:flex;gap:16px;font-size:12px;color:var(--mu);flex-wrap:wrap}
 footer a{text-decoration:none;border-bottom:1px solid var(--ln)}
 .toast{position:fixed;left:50%;bottom:14%;transform:translateX(-50%);background:#000;border:2px solid var(--g);color:var(--g2);padding:9px 18px;border-radius:99px;font-weight:900;z-index:9}
-@media(max-width:900px){body{overflow:auto}#w{height:auto}#mid{grid-template-columns:1fr}#mapw{height:72vh}#rt{min-height:440px}#twn{flex-wrap:nowrap;overflow-x:auto;max-height:none}#twn button{flex:none}#twn .cap{display:none}#twn .dzr{flex-wrap:nowrap;overflow-x:auto}#twn .dzr button{flex:none}}
+header a.ytb{display:inline-flex;align-items:center;gap:6px;background:var(--g);color:#111;font-weight:900;font-size:13.5px;border-radius:99px;padding:3px 12px 3px 4px;min-height:32px;white-space:nowrap;box-shadow:0 0 14px #ffc93c55}
+header a.ytb img{border-radius:50%;background:#000}
+header a.ytb:hover{background:var(--g2)}
+.steps{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--g2)}
+.steps span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.steps i{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--g);display:grid;place-items:center;color:var(--g)}
+.steps i svg{width:15px;height:15px}
+.steps b{flex:1;max-width:40px;border-top:1.5px dashed #ffc93c66}
+.pick{display:flex;flex-direction:column;gap:8px;padding:6px 0}
+.pick h3{margin:0;font-size:15px;font-weight:900}.pick h3 em{font-style:normal;color:var(--g2);font-family:Inter}
+.pick .cs{display:flex;flex-wrap:wrap;gap:6px}
+.pick .cs button{border:1px solid var(--ln);background:var(--p2);border-radius:10px;min-height:38px;padding:4px 10px;font-weight:900;font-size:13.5px;cursor:pointer;text-align:left}
+.pick .cs button small{display:block;font-weight:500;font-size:11px;color:var(--mu)}
+.pick .cs button:hover{border-color:var(--g)}
+.ytc{display:flex;align-items:center;gap:12px;background:linear-gradient(120deg,#2a1d05,#141418);border:1.5px solid var(--g);border-radius:14px;padding:10px 12px;text-decoration:none}
+.ytc img{width:64px;height:64px;border-radius:50%;background:#000;flex:none}
+.ytc b{display:block;font-size:16px;font-weight:900;color:var(--g2)}.ytc small{color:var(--mu);font-size:12.5px}
+.ytc .pl{margin-left:auto;width:38px;height:38px;border-radius:50%;background:var(--g);color:#111;display:grid;place-items:center;flex:none}
+@media(max-width:900px) and (orientation:portrait){#w{padding:8px 10px 6px;gap:6px}header b{font-size:17px}header a.trk{display:none}
+ #mid{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,34fr) auto minmax(0,46fr);gap:6px}#side{display:contents}
+ h1{font-size:22px;grid-row:1}.steps{grid-row:2;font-size:12px}.steps i{width:24px;height:24px}#mapw{grid-row:3}.box{grid-row:4;padding:6px 8px;gap:5px}#rt{grid-row:5}
+ .box input,.go{min-height:38px}.tabs button{min-height:36px;font-size:13.5px}#pane{padding:6px 10px}
+ #twn{flex-wrap:nowrap;overflow-x:auto;max-height:none;padding:4px}#twn button{flex:none}#twn .cap{display:none}#twn .dzr{flex-wrap:nowrap;overflow-x:auto}#twn .dzr button{flex:none}
+ #popc{min-width:0;padding:4px 8px}#popc b{font-size:18px}#popc small{display:none}
+ footer{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;font-size:11px;gap:12px}footer span:first-child{display:none}}
+@media(max-height:520px) and (orientation:landscape){#w{padding:6px 10px 4px;gap:4px}header b{font-size:16px}header a.trk{display:none}header a.ytb{min-height:28px;font-size:12.5px}
+ #mid{grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:10px}h1{font-size:18px}.steps{display:none}.box{padding:5px 8px;gap:4px}.box input,.go{min-height:34px}#to{font-size:11.5px}
+ .tabs button{min-height:32px;font-size:13px}#pane{padding:4px 10px}#twn{flex-wrap:nowrap;overflow-x:auto;max-height:none;padding:4px}#twn button{flex:none}#twn .cap{display:none}#twn .dzr{flex-wrap:nowrap;overflow-x:auto}#twn .dzr button{flex:none}#popc{display:none!important}
+ footer{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;font-size:10.5px;gap:10px}footer span:first-child{display:none}}
+@media(max-width:900px) and (min-height:521px) and (orientation:landscape){#mid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
 </style>
 </head>
 <body>
 <div id="w">
  <header>
-  <a class="brand" href="./" data-logo="1" aria-label="民代熱忱榜 回首頁"><img src="./brand/logo-64.png" width="32" height="32" alt="" style="border-radius:50%;display:block"><b>民代<span>熱忱榜</span></b></a><span class="sp"></span><a href="track.html#p1-1">看完整進度 →</a>
+  <a class="brand" href="./" data-logo="1" aria-label="民代熱忱榜 回首頁"><img src="./brand/logo-64.png" width="32" height="32" alt="" style="border-radius:50%;display:block"><b>民代<span>熱忱榜</span></b></a><span class="sp"></span><a class="ytb" href="https://www.youtube.com/@rep-passion/shorts" target="_blank" rel="noopener" aria-label="YouTube：8 區補選短片"><img src="./brand/logo-64.png" width="22" height="22" alt=""><span>8 區補選短片</span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 10 6 3 10.5z" fill="currentColor"/></svg></a><a class="trk" href="track.html#p1-1">看完整進度 →</a>
  </header>
  <div id="mid">
   <div id="mapw">
@@ -116,11 +153,12 @@ footer a{text-decoration:none;border-bottom:1px solid var(--ln)}
   </div>
   <section id="side">
    <h1>有事找民代，<em>一句話</em>就<i>送到</i></h1>
+   <div class="steps" aria-label="三個步驟"><span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg></i>選縣市</span><b></b><span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></i>寫一句</span><b></b><span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 21 3l-6 18-3-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></i>送出去</span></div>
    <div class="box">
-    <input id="q" placeholder="打民代名字或你住的區，例：苓雅、徐巧芯" aria-label="搜尋民代或區" autocomplete="off">
-    <div id="step"></div>
     <form id="ask"><input id="msg" maxlength="40" placeholder="你遇到什麼事？例：路口沒有紅綠燈" aria-label="你遇到什麼事"><button class="go" type="submit">送出</button></form>
-    <div id="to"></div>
+    <div class="loc"><span id="to"></span><button type="button" id="qs" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>搜民代／區</button></div>
+    <input id="q" class="qh" placeholder="打民代名字或你住的區，例：苓雅、徐巧芯" aria-label="搜尋民代或區" autocomplete="off">
+    <div id="step"></div>
    </div>
    <aside id="rt">
     <div class="tabs" role="tablist"><button data-tab="who" class="on">你的民代</button><button data-tab="by">立委補選</button><button data-tab="hot">大家在問</button><button data-tab="heat">熱忱榜</button></div>
@@ -162,11 +200,11 @@ function helix(x,y,hh,w,s,c){const N=Math.max(6,Math.round(hh/(5*s))),turns=Math
  return `<path d="M${x} ${y} L${x} ${y-hh}" stroke="#ffc93c" stroke-opacity=".35" stroke-width="${3.2*s}" stroke-linecap="round" filter="url(#gl)"/><path d="M${x} ${y} L${x} ${y-hh}" stroke="#fff6c8" stroke-opacity=".7" stroke-width="${.8*s}"/>`+[0,Math.PI].map((ph,j)=>`<path d="${mk(ph)}" fill="none" stroke="${j?'#ff7a3d':'#ffd84a'}" stroke-width="${(j?1:1.5)*s}" stroke-linecap="round" stroke-dasharray="${da}"><animate attributeName="stroke-dashoffset" values="0;${-16*s}" dur="${dur}s" repeatCount="indefinite"/></path>`).join('')}
 function draw(){const s=vb[2]/400;const cnt={};D.issues.forEach(i=>cnt[i.c]=(cnt[i.c]||0)+i.votes.length);const mx=Math.max(1,...Object.values(cnt));const byC=new Set(M.BY.map(b=>b.c));
  const show=n=>!reg&&!st.c?true:st.c?n===st.c:M.REG[reg].includes(n);
- let h=`<defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset=".55" stop-color="#ffb02e"/><stop offset="1" stop-color="#ff4d3d" stop-opacity=".1"/></linearGradient><filter id="gl" x="-200%" y="-20%" width="500%" height="140%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g transform="translate(0,40) scale(1,.82)">`;
+ let h=`<defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset=".55" stop-color="#ffb02e"/><stop offset="1" stop-color="#ff4d3d" stop-opacity=".1"/></linearGradient><linearGradient id="gc" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffc93c" stop-opacity=".55"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></linearGradient><filter id="gl" x="-200%" y="-20%" width="500%" height="140%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g transform="translate(0,40) scale(1,.82)">`;
  for(const n in TWMAP){const o=OFFS[n];h+=`<path data-c="${n}" d="${TWMAP[n].d}" transform="${o?`translate(${o[0]},${o[1]})`:''}" style="fill:${st.c===n?'#2e2c38':show(n)?'#2a2a33':'#16161b'}"><title>${n}</title></path>`}
  if(st.c&&window.TOWNGEO&&TOWNGEO[st.c]){const o=OFFS[st.c];const hl=st.d?M.cmap(st.c)[st.d]||[]:[];h+=`<g transform="${o?`translate(${o[0]},${o[1]})`:''}">`+TOWNGEO[st.c].map(([t,d])=>`<path class="tw" data-t="${t}" d="${d}" style="fill:${st.t===t?'#6b3fd6':hl.includes(t)?'#c9b6ff':'#34313f'}"><title>${t}</title></path>`).join('')+`</g>`}
  h+=`<rect x="2" y="6" width="64" height="44" rx="4" fill="none" stroke="#444" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/><rect x="2" y="58" width="64" height="46" rx="4" fill="none" stroke="#444" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/></g>`;
- for(const n in TWMAP){const [x,y]=cen(n);const hh=(cnt[n]?8+cnt[n]/mx*110:2)*s;const w=6.5*s,big=cnt[n]&&show(n);h+=`<g style="pointer-events:none;opacity:${show(n)?1:.25}"><g class="pl" style="animation-delay:${(Object.keys(TWMAP).indexOf(n)%11)*60}ms,${900+(Object.keys(TWMAP).indexOf(n)%7)*200}ms">${helix(x,y,hh,w,s,cnt[n]||0)}</g>${big?`<circle cx="${x}" cy="${y}" r="${1.3*s}" fill="#fff"><animate attributeName="cy" values="${y};${y-hh}" dur="${1.6+(cnt[n]%5)*.2}s" repeatCount="indefinite"/><animate attributeName="r" values="${1.6*s};${.4*s}" dur="${1.6+(cnt[n]%5)*.2}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="${1.6+(cnt[n]%5)*.2}s" repeatCount="indefinite"/></circle><circle class="ring" cx="${x}" cy="${y-hh}" r="${2.4*s}" fill="none" stroke="#ffe08a" stroke-width="${.8*s}"/><circle cx="${x}" cy="${y-hh}" r="${1.6*s}" fill="#fffbe6" filter="url(#gl)"/>${[0,1,2].map(k=>`<circle class="sp" style="animation-delay:${k*.7+(cnt[n]%3)*.3}s" cx="${x+(k-1)*3*s}" cy="${y-hh*.4}" r="${.9*s}" fill="#ffe08a"/>`).join('')}<ellipse cx="${x}" cy="${y}" rx="${9*s}" ry="${3*s}" fill="#ffc93c" opacity=".25" filter="url(#gl)"/>`:''}${byC.has(n)&&tab==='by'?`<circle class="by" cx="${x}" cy="${y}" r="${10*s}"/>`:''}</g>`}
+ for(const n in TWMAP){const [x,y]=cen(n);const isBy=byC.has(n)&&!st.c;const hh=(cnt[n]?8+cnt[n]/mx*110:isBy?34:2)*s;const w=6.5*s,big=(cnt[n]||isBy)&&show(n);h+=`<g style="pointer-events:none;opacity:${show(n)?1:.25}">${big?`<polygon points="${x-w*1.1},${y} ${x+w*1.1},${y} ${x+w*.35},${y-hh*1.15} ${x-w*.35},${y-hh*1.15}" fill="url(#gc)"/>`:''}<g class="pl" style="animation-delay:${(Object.keys(TWMAP).indexOf(n)%11)*60}ms,${900+(Object.keys(TWMAP).indexOf(n)%7)*200}ms">${helix(x,y,hh,w,s,cnt[n]||(isBy?1:0))}</g>${big?`<circle cx="${x}" cy="${y}" r="${1.3*s}" fill="#fff"><animate attributeName="cy" values="${y};${y-hh}" dur="${1.6+((cnt[n]||0)%5)*.2}s" repeatCount="indefinite"/><animate attributeName="r" values="${1.6*s};${.4*s}" dur="${1.6+((cnt[n]||0)%5)*.2}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="${1.6+((cnt[n]||0)%5)*.2}s" repeatCount="indefinite"/></circle><circle class="ring" cx="${x}" cy="${y-hh}" r="${2.4*s}" fill="none" stroke="#ffe08a" stroke-width="${.8*s}"/><circle cx="${x}" cy="${y-hh}" r="${1.6*s}" fill="#fffbe6" filter="url(#gl)"/>${[0,1,2].map(k=>`<circle class="sp" style="animation-delay:${k*.7+((cnt[n]||0)%3)*.3}s" cx="${x+(k-1)*3*s}" cy="${y-hh*.4}" r="${.9*s}" fill="#ffe08a"/>`).join('')}<ellipse cx="${x}" cy="${y}" rx="${9*s}" ry="${3*s}" fill="#ffc93c" opacity=".25" filter="url(#gl)"/>`:''}${byC.has(n)&&tab==='by'?`<circle class="by" cx="${x}" cy="${y}" r="${10*s}"/>`:''}</g>`}
  if(st.c&&window.TOWNGEO&&TOWNGEO[st.c]){const o=OFFS[st.c]||[0,0];h+=TOWNGEO[st.c].map(([t,d,c])=>`<text class="tl" x="${c[0]+o[0]}" y="${Y(c[1]+o[1])+2*s}" text-anchor="middle" font-size="${6.2*s}" stroke-width="${1.4*s}">${t.length>2?t.replace(/[區鄉鎮市]$/,''):t}</text>`).join('')}
  /* 縣市名（中字） */
  for(const n in TWMAP){if(!show(n)&&!st.c)continue;if(st.c)continue;let [x,y]=cen(n);const lo=LOFF[n];if(lo&&!st.c){x+=lo[0]*s;y+=lo[1]*s}h+=`<text class="ct ${st.c===n?'on':''}" stroke-width="${2.2*s}" data-c="${n}" x="${x}" y="${y+5*s}" text-anchor="middle" font-size="${(st.c?15:reg?11:9.5)*s}">${M.short(n)}${cnt[n]?`<tspan font-size="${7.5*s}" fill="#ffe08a" dx="${2*s}">${cnt[n]}</tspan>`:''}</text>`}
@@ -186,10 +224,10 @@ function step(){const q=$('#q').value.trim();
  let r=M.search(q,st.c),far='';if(st.c&&!r.p.length&&!r.t.length){r=M.search(q,'');far=`<div class="note" style="margin:2px 0 6px">${esc(st.c)}找不到，下面是其他縣市的結果</div>`}
  $('#step').innerHTML=far+`<div class="res">${r.p.map(o=>`<button data-p="${o.id}"><b>${esc(o.n)}</b><small>${esc(M.title(o))}</small>${ptag(o.p)}</button>`).join('')}${r.t.map(([c,t])=>`<button data-ct="${c}|${t}"><b>${esc(t)}</b><small>${esc(c)}</small></button>`).join('')}${!r.p.length&&!r.t.length?'<div class="empty">找不到，換個字試試</div>':''}</div>`}
 function targets(){if(sel)return [sel];if(!st.c)return [];const w=M.who(st.c,st.t,st.d);return [...w.mayor,...w.council,...w.leg]}
-function to(){const t=targets();$('#to').textContent=t.length?`會送給 ${t.length} 位：${t.slice(0,4).map(o=>o.n).join('、')}${t.length>4?' 等':''}，誰先認領會通知你`:'先選你住的地方或民代，問題才知道要送給誰'}
+function to(){const t=targets();const where=sel?sel.n:st.c?(st.t?st.t+'・'+M.short(st.c):st.c):'';$('#to').innerHTML=t.length?`<b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/></svg>已選：${esc(where)}</b> 送給 ${t.length} 位`:'還沒選地方：點地圖上你住的縣市'}
 const PC={'國':'#1f4ea8','民':'#1b8a3a','眾':'#20b2aa','時代力量':'#e8b400','新黨':'#e6c200','社會民主黨':'#e2457a','台聯黨':'#8b5a2b','親民黨':'#f08300','勞動黨':'#c0392b','無':'#6b6b75'};
 const ptag=p=>`<span class="pt" style="background:${PC[p]||'#6b6b75'};color:${['時代力量','新黨','眾'].includes(p)?'#111':'#fff'}">${esc(M.party(p))}</span>`;
-function ofRow(o){return `<div class="of"><button class="pn" data-person="${o.id}">${esc(o.n)}</button>${ptag(o.p)}<small>${esc(M.title(o))}</small>${o.note?`<span class="note">${esc(o.note)}</span>`:''}</div>`}
+function ofRow(o){const got=D.issues.filter(i=>(i.to||[]).includes(o.id)||i.owner===o.id),own=got.filter(i=>i.owner===o.id).length,done=got.filter(i=>i.owner===o.id&&i.status==='已結案').length;const tag=own?`<span class="sx on">已認領 ${own}${done?'・結案 '+done:''}</span>`:`<span class="sx">未認領・${got.length} 題</span>`;return `<div class="of"><button class="pn" data-person="${o.id}">${esc(o.n)}</button>${ptag(o.p)}<small>${esc(M.title(o))}</small>${tag}${o.note?`<span class="note">${esc(o.note)}</span>`:''}</div>`}
 function card(o){const got=D.issues.filter(i=>(i.to||[]).includes(o.id)||i.owner===o.id);const own=got.filter(i=>i.owner===o.id);const wait=got.filter(i=>!i.owner);const done=own.filter(i=>i.status==='已結案');
  const src=o.k==='立'?['立法院資料開放平台','https://data.ly.gov.tw/']:['中選會選舉資料庫','https://db.cec.gov.tw/'];
  const isBy=o.k==='立'&&M.BY.some(b=>b.was===o.n);
@@ -206,7 +244,7 @@ function pane(){let h='';
  if(person&&tab==='who'){$('#pane').innerHTML=card(person);document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));const f=$('#ask2');if(f)f.onsubmit=e=>{e.preventDefault();const q=$('#msg2').value.trim();if(!q)return;if(/09\d{8}|[A-Z][12]\d{8}/.test(q)){toast('不要寫電話或身分證字號喔');return}$('#msg2').value='';sendIssue(q,person.c||st.c,st.t,[person.id]);};return}
  if(tab==='who'){
   if(sel){h=`<div class="grp">你點的民代</div>${ofRow(sel)}<button class="me" style="margin-top:10px" data-unsel="1">看我住的地方的民代</button>`}
-  else if(!st.c){h='<div class="empty">選了縣市和區，這裡就會列出你的縣市長、議員和立委。</div>'}
+  else if(!st.c){h=`<div class="pick"><div class="empty" style="padding:2px 0">先點地圖上你住的縣市，這裡會列出你的縣市長、議員和立委。</div><h3>2027 立委補選：<em>8</em> 個選區，你家在不在裡面？</h3><div class="cs">${M.BY.map(b=>`<button data-ct="${esc(b.c)}|">${esc(M.short(b.c))} 第 ${b.d} 區<small>${esc(b.towns.slice(0,3).join('、'))}${b.towns.length>3?'…':''}</small></button>`).join('')}</div><a class="ytc" href="https://www.youtube.com/@rep-passion/shorts" target="_blank" rel="noopener"><img src="./brand/logo-64.png" alt=""><span><b>8 區補選短片</b><small>每支 15 秒，看懂你家在不在補選範圍</small></span><span class="pl"><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 10 6 3 10.5z" fill="currentColor"/></svg></span></a></div>`}
   else{const w=M.who(st.c,st.t,st.d);
    h=`<div class="grp">${esc(st.c)}長</div>${w.mayor.map(ofRow).join('')}`
    +`<div class="grp">議員・${w.cd.length?'第 '+w.cd.join('、')+' 選區':''}（${w.council.length} 位）</div>${w.council.map(ofRow).join('')}`
@@ -243,7 +281,7 @@ async function vote(id){const i=D.issues.find(x=>x.id===id);if(!i)return;if(i.vo
  i.votes.unshift({u:role,res:false,obs:false,t:Date.now()});M.save(D);all();
  const r=await M.post({type:'vote',id});if(!r.ok&&r.error!=='dup'){i.votes.shift();M.save(D);all();toast(r.msg);return}
  M.mark('v',id);toast('收到，你的聲音加上去了')}
-$('#q').oninput=()=>{step()};
+$('#q').oninput=()=>{step()};$('#qs').onclick=()=>{const q=$('#q'),open=q.classList.toggle('qh')===false;$('#qs').setAttribute('aria-expanded',open);if(open)q.focus();else{q.value='';step()}};
 $('#ask').onsubmit=e=>{e.preventDefault();const q=$('#msg').value.trim();if(!q){$('#msg').focus();return}
  if(!targets().length){toast('先在地圖上選你住的地方，或打民代名字');return}
  if(/09\d{8}|[A-Z][12]\d{8}/.test(q)){toast('不要寫電話或身分證字號喔');return}
