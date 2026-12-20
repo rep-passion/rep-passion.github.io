@@ -392,6 +392,31 @@
    "parent": "https://www.threads.com/@zhyangchc/post/DhJugr4GOPD",
    "who": "zhyangchc",
    "text": "謝謝把協調立桿同意書的過程寫出來。路口另外幾個還沒立桿的點位，接下來有預計的處理方式或時程嗎？"
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "22:00（12/21 01:35）",
+   "type": "like",
+   "url": "https://www.threads.com/@liao_zihci/post/DhK_oTOE0W8",
+   "who": "liao_zihci（新竹市議員廖子齊）",
+   "note": "香山牛埔路人行道機車騎上、車阻與無障礙"
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "22:00（12/21 01:35）",
+   "type": "like",
+   "url": "https://www.threads.com/@philipsa5/post/DhLZiGBE2Rj",
+   "who": "philipsa5（蔡余祿，台中東勢里）",
+   "note": "7 盞路燈不亮已報 1999"
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "22:00（12/21 01:35）",
+   "type": "comment",
+   "url": "https://www.threads.com/@rep.passion/post/DhLdcj4H_op",
+   "parent": "https://www.threads.com/@philipsa5/post/DhLZiGBE2Rj",
+   "who": "philipsa5",
+   "text": "7 個點位寫得很清楚，住附近的人一看就知道是哪幾盞。1999 有回覆大概幾天會派人修嗎？修好後方便的話再更新一次。"
   }
  ],
  "collected": [
@@ -495,6 +520,15 @@
    "link_clicks": "讀不到（滿 100 粉絲才開放）",
    "post_views": "讀不到",
    "limited": false
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "22:00",
+   "followers": 0,
+   "replies_to_us": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "post_views": "讀不到",
+   "limited": false
   }
  ],
  "notes": [
@@ -507,6 +541,7 @@
   "12/17 12:00：搜尋「立委補選」多是支持者口號與轉貼新聞，沒有候選人本人貼文可收錄",
   "12/17 22:00：這趟留言對象是民進黨籍議員，下一趟先找國民黨、民眾黨或無黨籍的會勘進度貼文",
   "2026-12-18：動態頁看到 changyuhsong 對彰化貼文的互動（1 天前）；另有 iPAS 每日一題的排程發布通知與「10 小時前在 Meta 帳號建立新個人檔案」提示，貼文確認發在 @rep.passion",
-  "12/19 晚：yu__ling790（南投）第二位回我們的民代服務帳號；問「什麼時候施工」的具體問題持續有回覆。下一趟留言先找國民黨、民眾黨或無黨籍的會勘貼文"
+  "12/19 晚：yu__ling790（南投）第二位回我們的民代服務帳號；問「什麼時候施工」的具體問題持續有回覆。下一趟留言先找國民黨、民眾黨或無黨籍的會勘貼文",
+  "12/20 晚：搜尋「路燈 改善 議員」最新結果有在地巡視貼文（台中東勢里蔡余祿），比「會勘 議員」（多為選後政論）好用；zhyangchc 尚未回覆"
  ]
 }
