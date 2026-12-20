@@ -90,6 +90,12 @@
    "topic": "3/13 補選兩條線：11/12 設籍縣市、12/29 公告前遷進選區（北屯→太平例）",
    "text_head": "3/13 立委補選，最近搬家的人要看兩個日期。",
    "replies_next_day": null
+  },
+  {
+   "d": "2026-12-20",
+   "url": "https://www.threads.com/@rep.passion/post/DhKCc_XH55_",
+   "topic": "戶籍在員林、人在台北工作，3/13 要回戶籍地投（沒有不在籍投票、身分證、2/21）",
+   "replies_next_day": null
   }
  ],
  "actions": [
@@ -369,6 +375,23 @@
    "url": "https://www.threads.com/@vina.lovezhongli/post/DhHlycdEjqd",
    "who": "vina.lovezhongli",
    "note": "中壢美樂路 YouBike 站安全改善"
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "12:00",
+   "type": "like",
+   "url": "https://www.threads.com/@zhyangchc/post/DhJugr4GOPD",
+   "who": "zhyangchc（彰化縣議員楊子賢）",
+   "note": "彰化市民生路／三民路增設行人號誌"
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "12:00",
+   "type": "comment",
+   "url": "https://www.threads.com/@rep.passion/post/DhKCtILnwlq",
+   "parent": "https://www.threads.com/@zhyangchc/post/DhJugr4GOPD",
+   "who": "zhyangchc",
+   "text": "謝謝把協調立桿同意書的過程寫出來。路口另外幾個還沒立桿的點位，接下來有預計的處理方式或時程嗎？"
   }
  ],
  "collected": [
@@ -463,6 +486,14 @@
    "followers": 0,
    "replies_to_us": 1,
    "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "limited": false
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "12:00",
+   "followers": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "post_views": "讀不到",
    "limited": false
   }
  ],

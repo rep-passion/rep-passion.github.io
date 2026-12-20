@@ -408,6 +408,64 @@
     "limited": false,
     "replies_to_us": 1
    }
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "12:00",
+   "as_of": "2026-12-20 12:05–12:20（Studio、網站計數、後端）；Search Console 資料到 12/18",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9,
+    "2026-12-18": 4,
+    "2026-12-19": 7
+   },
+   "site_visits": "今天中午前尚無計數",
+   "issues": 1,
+   "me_too": 1,
+   "claimed": 0,
+   "subs": 18,
+   "yt_subs": 18,
+   "subs_change": 0,
+   "yt_videos": {
+    "SuIdshBqy0A": 1022,
+    "9lrJILFqSj0": 540,
+    "OaaPCjRPY1k": 1178,
+    "XaK7up3GDXE": 4270,
+    "PEEXuSm7_O0": 256,
+    "cwjl6Xsfwj0": 7042,
+    "uSvuSMDTFY4": 2162,
+    "XVMIUHoOV6I": 5850,
+    "JJmv0hn3u94": 1979,
+    "vLlVYyzOZxg": 258
+   },
+   "yt_views_total": 24557,
+   "yt_48h": 11202,
+   "yt_28d_views": "約 2.1 萬",
+   "top_video": {
+    "id": "cwjl6Xsfwj0",
+    "views": 7042
+   },
+   "gsc": {
+    "impressions": 39,
+    "clicks": 0,
+    "pos": 7.9,
+    "data_to": "2026-12-18",
+    "pages": {
+     "/learn/taichung-7-by-election.html": 23,
+     "/learn/changhua-4-by-election.html": 15,
+     "/": 1
+    }
+   },
+   "threads": {
+    "followers": 0,
+    "limited": false,
+    "profile_link_clicks": "讀不到（滿 100 粉絲才開放）"
+   },
+   "yt_from_threads": "資料不足",
+   "avg_view_pct": {
+    "SuIdshBqy0A": "131%（17 小時）"
+   }
   }
  ],
  "topics": [
@@ -425,14 +483,21 @@
   {
    "d": "2026-12-19",
    "t": "A：住北屯搬到太平 兩條線（文章＋Shorts＋自我檢查工具＋脆）；B：補選任期 314 天／2 個會期（Shorts）"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "A：戶籍在員林、人在台北工作 回戶籍地投（文章＋Shorts＋脆）；A 第 2 支：首投族 2007/3/13 以前出生（Shorts）"
   }
  ],
  "queue": [
   {
-   "todo": "A 系列下一題：戶籍在員林、人在台北？3/13 要回去投｜彰化第 4；今年剛滿 20 歲投得到嗎；戶籍在金門人在台灣（12/29 前發完）"
+   "todo": "A 系列下一題：戶籍在金門、人在台灣（金門縣全縣一個選區）；剛搬回老家的人；12/29 前發完"
   },
   {
-   "todo": "B 系列：立法院表決結果怎麼查（3 步驟，先在 ly.gov.tw 實測）；下次院會有表決就做那一案"
+   "todo": "雲林第 2 選區文章 0 曝光滿 3 天：Search Console 網址審查、要求建立索引（嘉義縣第 1 明天同樣檢查）"
+  },
+  {
+   "todo": "#p6-3 脆收錄今天沒做（候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍）"
   },
   {
    "todo": "網站「我能不能投」小工具放首頁：先做單機版給創辦人確認（目前只在文章頁）"
@@ -651,17 +716,39 @@
    ],
    "fix": "兩條線 A（9lrJILFqSj0）約 21 小時 488，遠低於「你住 X、Y？立委要再投一次」前三名（24h 1,900–4,600）；B 任期 314 天約 12 小時 753 反而較高。初判：只講一個人搬家的情境、第 0 秒兩個日期，比「你住 X」地名清單吸引的人少；下一支 A 開頭先放地名問句（你住 X、Y？），日期放第 2 秒。滿 24 小時再確認。",
    "q": ""
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "12:00",
+   "done": [
+    "讀 RULES V7.6（第二十三節背景輪測：民代熱忱榜 B 深色地圖／C 文件證據，12/21 起交錯）",
+    "文章 A：戶籍在員林、人在台北工作（沒有不在籍投票、身分證、2/21 名冊基準日）上線；文章目錄、sitemap、llms.txt 更新",
+    "Shorts ① LfeO7YwA9LI（B 地圖）公開＋Invisible；② Is49lIXcqAM（C 文件）排定 19:00＋Brain Trust",
+    "時間軸加 12/19 民進黨策勵營、協調小組 12/23 首次開會",
+    "queue：vLlVYyzOZxg 已確認有音軌（Event Departure），音樂缺 0 支",
+    "舊片 uSvuSMDTFY4 再確認：2015/2/7 補選的確是彰化第 4 選區（投票率 37.56%）；2019 補選是彰化第 1 選區，兩者不同，舊片標題正確不用改",
+    "脆：貼文 1、按讚 1、留言 1（楊子賢 zhyangchc 彰化市路口行人號誌），沒有被限制"
+   ],
+   "stuck": [
+    "內建瀏覽器開 Studio 指定頻道網址一開始 403，先開 studio.youtube.com 首頁自動跳到正確頻道後就正常",
+    "音樂庫關鍵字搜尋沒套用，改直接在清單找歌"
+   ],
+   "next": [
+    "22:00：確認 Is49lIXcqAM 19:00 公開；脆海巡下半天",
+    "12/21 比 LfeO7YwA9LI（地名問句＋地圖）與 9lrJILFqSj0、前三名 24 小時"
+   ],
+   "fix": "9lrJILFqSj0（兩條線、第 0 秒日期）24h 540，前三名「你住 X、Y？」24h 1,900–4,600；SuIdshBqy0A（大數字 314 天）17h 1,022、平均觀看 131%。今天 ① 改回地名問句開頭＋地圖，② 用大日期＋法條證據，明天比。看的人：認為年齡應是 3/12 以前出生——不採用，中選會 2020 公告寫法（1/11 投票、89/1/11 以前出生）支持 3/13 含當天，頁面已寫以 12/29 公告為準；『點頭像』是總則固定片尾，保留；互動問句改得更具體、不要每篇同一句。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-19",
-  "slot": "12:00（09:07 提早觸發）",
+  "d": "2026-12-20",
+  "slot": "12:00",
   "status": "success",
-  "why": "文章 taichung-move-can-i-vote 上線（SHA-256 相符）；Shorts A 9lrJILFqSj0 公開＋Statement；Shorts B SuIdshBqy0A 排定 19:00＋The Awakening，兩支都看到「編輯的影片正在處理中」",
+  "why": "文章 changhua-4-work-away-vote 上線（待 SHA 比對）；Shorts ① LfeO7YwA9LI 公開＋Invisible；Shorts ② Is49lIXcqAM 排定 19:00＋Brain Trust，兩支都看到「編輯的影片正在處理中」",
   "missing": [],
-  "note": "B 19:00 公開待 22:00 確認",
-  "late_check": "22:00 那趟（12/20 07:02 觸發）確認 B SuIdshBqy0A 已公開、9lrJILFqSj0 公開；今天已成功，只做脆下半天"
+  "note": "② 19:00 公開待 22:00 確認"
  },
  "music_used": [
   {
@@ -733,18 +820,32 @@
    "song": "The Awakening",
    "style": "沉穩新聞感",
    "views": 753
+  },
+  {
+   "d": "2026-12-20",
+   "video": "LfeO7YwA9LI",
+   "song": "Invisible",
+   "style": "沉穩新聞感",
+   "views": null
+  },
+  {
+   "d": "2026-12-20",
+   "video": "Is49lIXcqAM",
+   "song": "Brain Trust",
+   "style": "沉穩新聞感",
+   "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-19",
+  "d": "2026-12-20",
   "site_day": 7,
-  "yt_day": "48 小時 13,214",
+  "yt_day": "48 小時 11,202",
   "days_met": 0,
-  "top_video_views": 6974,
+  "top_video_views": 7042,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "1/20 題、1/100 我也是（那題疑似測試）",
-  "yt_day_note": "12/17 22:15 到 12/18 12:05",
-  "site_day_note": "12/18 到中午"
+  "site_day_note": "12/19 全天",
+  "yt_day_note": "Studio 48 小時"
  },
  "channel": "@rep-passion",
  "shorts": [
@@ -780,7 +881,7 @@
    "views_24h": 4614,
    "views_7d": null,
    "views_24h_note": "發布後約 24 小時（12/17 12:08）",
-   "views_latest": 5823
+   "views_latest": 5850
   },
   {
    "d": "2026-12-17",
@@ -794,7 +895,7 @@
    "music": "Feels",
    "views_24h": 1947,
    "views_7d": null,
-   "views_latest": 2129,
+   "views_latest": 2162,
    "views_3h": 699
   },
   {
@@ -809,7 +910,7 @@
    "published": "約 12:19",
    "views_24h": 3686,
    "views_7d": null,
-   "views_latest": 6974,
+   "views_latest": 7042,
    "views_10h": 1885
   },
   {
@@ -867,7 +968,7 @@
     ]
    },
    "views_11h": 1684,
-   "views_latest": 4211
+   "views_latest": 4270
   },
   {
    "d": "2026-12-18",
@@ -908,7 +1009,7 @@
     ]
    },
    "views_4h": 642,
-   "views_latest": 1171,
+   "views_latest": 1178,
    "views_24h_note": "約 14 小時 1,082"
   },
   {
@@ -928,7 +1029,7 @@
     "太平",
     "2027補選"
    ],
-   "views_24h": null,
+   "views_24h": 540,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -949,7 +1050,7 @@
      }
     ]
    },
-   "views_latest": 488,
+   "views_latest": 540,
    "views_21h": 488
   },
   {
@@ -990,8 +1091,87 @@
      }
     ]
    },
-   "views_latest": 753,
-   "views_12h": 753
+   "views_latest": 1022,
+   "views_12h": 753,
+   "views_17h": 1022
+  },
+  {
+   "d": "2026-12-20",
+   "id": "LfeO7YwA9LI",
+   "url": "https://youtube.com/shorts/LfeO7YwA9LI",
+   "series": "A",
+   "topic": "這票你投得到嗎？戶籍在員林、人在台北工作：要回戶籍地投（沒有不在籍投票、身分證、2/21）",
+   "title": "戶籍在員林、田中，人在台北？3/13 要回彰化投｜彰化第 4 選區補選",
+   "style_note": "B 深色地圖＋亮點：第 0 秒地名問句（照前三名），7 鄉鎮逐一亮起，再接 4 張大字卡",
+   "music": "Invisible",
+   "published": "約 12:15 公開",
+   "tags": [
+    "立委補選",
+    "彰化第4選區",
+    "員林",
+    "不在籍投票",
+    "2027補選"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "手機驗證已完成；居住國家本趟未確認"
+     },
+     {
+      "n": 7,
+      "why": "發片後只做音樂與脆，未在 YouTube 停留看同主題影片"
+     }
+    ]
+   }
+  },
+  {
+   "d": "2026-12-20",
+   "id": "Is49lIXcqAM",
+   "url": "https://youtube.com/shorts/Is49lIXcqAM",
+   "series": "A（第 2 支，B 市政議題未定案前照規定做 A 另一種人）",
+   "topic": "這票你投得到嗎？首投族：2007/3/13（含）以前出生（選罷法第 4、14 條，照中選會過去公告寫法推算）",
+   "title": "2007 年生的你，3/13 立委補選投得到嗎？｜首投族看這裡",
+   "style_note": "C 文件證據：法條紙張螢光筆＋大日期紅圈＋勾選清單",
+   "music": "Brain Trust",
+   "published": "排定 12/20 19:00 公開",
+   "tags": [
+    "立委補選",
+    "首投族",
+    "投票年齡",
+    "2027補選",
+    "選罷法"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "同上"
+     },
+     {
+      "n": 7,
+      "why": "排定 19:00 公開，22:00 那趟再看"
+     }
+    ]
+   }
   }
  ],
  "articles": [
@@ -1001,11 +1181,11 @@
    "topic": "臺中第 7 選區立委補選 哪些區要投",
    "keyword": "臺中第 7 選區 立委補選",
    "short": "JJmv0hn3u94",
-   "impr": 5,
+   "impr": 23,
    "clicks": 0,
    "pos": null,
    "tag": "🟡",
-   "read": "2026-12-19（資料到 12/17）；12/19 描述與第一段改為 3/13 投票"
+   "read": "2026-12-20（資料到 12/18）"
   },
   {
    "d": "2026-12-16",
@@ -1013,11 +1193,11 @@
    "topic": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
    "keyword": "彰化第 4 選區 立委補選",
    "short": "XVMIUHoOV6I",
-   "impr": 6,
+   "impr": 15,
    "clicks": 0,
    "pos": null,
    "tag": "🟡",
-   "read": "2026-12-19（資料到 12/17）；12/19 描述與第一段改為 3/13 投票"
+   "read": "2026-12-20（資料到 12/18）"
   },
   {
    "d": "2026-12-17",
@@ -1029,7 +1209,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-19（資料到 12/17）0 曝光；內容改為 3/13 投票"
+   "read": "2026-12-20（資料到 12/18）0 曝光，第 3 天：待送出要求建立索引"
   },
   {
    "d": "2026-12-18",
@@ -1041,7 +1221,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-19（資料到 12/17）0 曝光；內容改為 3/13 投票",
+   "read": "2026-12-20（資料到 12/18）0 曝光",
    "debate": {
     "d": "2026-12-18",
     "ais": [],
@@ -1062,7 +1242,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-19 發布",
+   "read": "2026-12-20（資料到 12/18）",
    "debate": {
     "d": "2026-12-19",
     "ais": [
@@ -1086,6 +1266,27 @@
     },
     "src": "創辦人 2026-12-19 四方辯論 artifact 33mkczLG1jS9ztetUHwfQk"
    }
+  },
+  {
+   "d": "2026-12-20",
+   "url": "https://rep-passion.github.io/learn/changhua-4-work-away-vote.html",
+   "series": "A",
+   "topic": "戶籍在員林、人在台北工作，3/13 立委補選要回彰化投嗎？",
+   "keyword": "立委補選 外地工作 回戶籍地投票／不在籍投票",
+   "short": "LfeO7YwA9LI",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-20 發布",
+   "debate": {
+    "d": "2026-12-20",
+    "ais": [],
+    "rounds": 0,
+    "idea": "未辯論：沿用創辦人 12/19 四方辯論定案的 A 系列（這票你投得到嗎），本篇換一種人（外地工作）；事實只用選罷法第 17、18、19、20、47 條與中選會日程",
+    "killed": [],
+    "score": null
+   }
   }
  ],
  "music_missing": 0,
@@ -1095,7 +1296,7 @@
    "title": "臺中第 7 選區立委補選 哪些區要投",
    "url": "https://rep-passion.github.io/learn/taichung-7-by-election.html",
    "d": "2026-12-15",
-   "impr": 5,
+   "impr": 23,
    "clicks": 0,
    "pos": null,
    "tag": "🟡"
@@ -1104,7 +1305,7 @@
    "title": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
    "url": "https://rep-passion.github.io/learn/changhua-4-by-election.html",
    "d": "2026-12-16",
-   "impr": 6,
+   "impr": 15,
    "clicks": 0,
    "pos": null,
    "tag": "🟡"
@@ -1135,7 +1336,16 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪"
+  },
+  {
+   "title": "戶籍在員林、人在台北工作，3/13 立委補選要回彰化投嗎？",
+   "url": "https://rep-passion.github.io/learn/changhua-4-work-away-vote.html",
+   "d": "2026-12-20",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
   }
  ],
- "updated": "2026-12-20 07:10"
+ "updated": "2026-12-20 12:30"
 }
