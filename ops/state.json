@@ -466,6 +466,71 @@
    "avg_view_pct": {
     "SuIdshBqy0A": "131%（17 小時）"
    }
+  },
+  {
+   "d": "2026-12-21",
+   "slot": "12:00",
+   "as_of": "2026-12-21 12:05–12:20（Studio 公開清單、網站計數、後端）；Search Console 資料到 12/19",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9,
+    "2026-12-18": 4,
+    "2026-12-19": 7,
+    "2026-12-20": 1,
+    "2026-12-21": 2
+   },
+   "site_visits": "12/20 全天 1；12/21 到中午 2",
+   "issues": 2,
+   "me_too": 2,
+   "claimed": 0,
+   "new_issue": "2026-12-21 01:41 臺中市東區「進德北路 精武路的路燈不亮」（待認領）",
+   "subs": 22,
+   "yt_subs": 22,
+   "subs_change": 4,
+   "yt_videos": {
+    "Is49lIXcqAM": 282,
+    "LfeO7YwA9LI": 1806,
+    "SuIdshBqy0A": 1241,
+    "9lrJILFqSj0": 667,
+    "OaaPCjRPY1k": 1247,
+    "XaK7up3GDXE": 4658,
+    "PEEXuSm7_O0": 256,
+    "cwjl6Xsfwj0": 7609,
+    "uSvuSMDTFY4": 2297,
+    "XVMIUHoOV6I": 5923,
+    "JJmv0hn3u94": 1986,
+    "vLlVYyzOZxg": 258
+   },
+   "yt_views_total": 28230,
+   "yt_28d_views": "2.7 萬",
+   "yt_48h_top": {
+    "LfeO7YwA9LI": 1831,
+    "cwjl6Xsfwj0": 1671,
+    "XaK7up3GDXE": 1620
+   },
+   "top_video": {
+    "id": "cwjl6Xsfwj0",
+    "views": 7609
+   },
+   "gsc": {
+    "impressions": 48,
+    "clicks": 0,
+    "pos": 8.3,
+    "data_to": "2026-12-19",
+    "pages": {
+     "/learn/taichung-7-by-election.html": 27,
+     "/learn/changhua-4-by-election.html": 20,
+     "/": 1
+    }
+   },
+   "threads": {
+    "followers": 0,
+    "limited": false,
+    "replies_to_us": 0,
+    "profile_link_clicks": "讀不到（滿 100 粉絲才開放）"
+   },
+   "yt_from_threads": "未讀（Studio 外部來源頁背景載入不出來）"
   }
  ],
  "topics": [
@@ -487,14 +552,18 @@
   {
    "d": "2026-12-20",
    "t": "A：戶籍在員林、人在台北工作 回戶籍地投（文章＋Shorts＋脆）；A 第 2 支：首投族 2007/3/13 以前出生（Shorts）"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "A：戶籍在金門、人在台灣 要回金門投（文章＋Shorts B 地圖＋脆）；A 第 2 支：嘉義市東區西區（Shorts C 文件）"
   }
  ],
  "queue": [
   {
-   "todo": "【最優先】每天 3 支：C 系列（各縣市議員質詢・交通）2 支＋補選 1 支，照 state.json 的 series_c 做"
+   "todo": "【待創辦人確認】state.json 的 series_c（議員質詢・交通、一天 3 支）和排程指令「B 市政議題定案前不做、每天 2 支」衝突；排程指令更新前照排程做，不做 C 系列"
   },
   {
-   "todo": "A 系列下一題：戶籍在金門、人在台灣（金門縣全縣一個選區）；剛搬回老家的人；12/29 前發完"
+   "todo": "【最優先】每天 3 支：C 系列（各縣市議員質詢・交通）2 支＋補選 1 支，照 state.json 的 series_c 做"
   },
   {
    "todo": "雲林第 2 選區文章 0 曝光滿 3 天：Search Console 網址審查、要求建立索引（嘉義縣第 1 明天同樣檢查）"
@@ -509,9 +578,6 @@
    "todo": "Threads 海巡今天上午 0 則（搜尋結果多為日文），22:00 那趟用追蹤名單做"
   },
   {
-   "todo": "下一篇：嘉義市立委補選 哪些人要投（文章＋Shorts A/B），接著臺南第 3、高雄第 8、金門"
-  },
-  {
    "todo": "脆貼文或文章題目：立委補選選務人員怎麼報名（以公所或選委會公告查證）"
   },
   {
@@ -519,6 +585,12 @@
   },
   {
    "todo": "補選收錄：候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍"
+  },
+  {
+   "todo": "下一題 A：臺南第 3 選區、高雄第 8 選區（你住 X、Y？地名問句＋地圖）；剛搬回老家的人"
+  },
+  {
+   "todo": "22:00：確認 PZfwSdg-mNs 19:00 公開；脆海巡（追蹤名單，搜尋結果多為日文）；#p6-3 收錄"
   }
  ],
  "blocked_on_user": [
@@ -758,16 +830,38 @@
    ],
    "fix": "LfeO7YwA9LI（第 0 秒地名問句＋地圖）13 小時 1,552，遠高於 9lrJILFqSj0（日期開頭）24h 540，確認地名問句開頭比較好；Is49lIXcqAM（首投族、C 文件）6.5 小時 195，族群題比地名題弱，晚點再比 24 小時。",
    "q": ""
+  },
+  {
+   "d": "2026-12-21",
+   "slot": "12:00",
+   "done": [
+    "讀 RULES V7.10（民代熱忱榜暫不加署名，等創辦人確認）",
+    "文章 A：戶籍在金門、人在台灣（全縣一選區、2019 補選投票率 21.21%）上線；文章目錄、sitemap、llms.txt 更新；IndexNow 送 3 個網址",
+    "Shorts ① pc3sHI5U4T8（B 金門地圖）公開＋Universal；② PZfwSdg-mNs（C 文件，嘉義市）排定 19:00＋Crystal",
+    "時間軸加 12/20 臺南第 3 選區國民黨市黨部檢討會（蔡育輝建議徵召謝龍介、人選未定）",
+    "網站新問題：臺中東區進德北路精武路路燈不亮（12/21 01:41，待認領）",
+    "脆：貼文 1（金門回去投），沒有被限制；搜尋「路燈 議員」最新結果多為日文與政論，沒有適合海巡的貼文，本趟 0 按讚"
+   ],
+   "stuck": [
+    "Chrome 的 Studio 上傳網址 ?d=ud 一直顯示「糟糕」，改開 Studio 首頁後點「上傳影片」才成功；channel_switcher 第一次點錯成 SV Finds Taiwan，改用 find 的 option「民代熱忱榜 @rep-passion」",
+    "Threads 第一次按發佈沒有送出（離開頁面後草稿消失），重開後用 find 的「發佈」才成功，只發了 1 則"
+   ],
+   "next": [
+    "22:00：確認 PZfwSdg-mNs 公開；脆海巡用追蹤名單",
+    "12/22 比 pc3sHI5U4T8（地圖＋地名問句）與 PZfwSdg-mNs（文件）24 小時"
+   ],
+   "fix": "LfeO7YwA9LI（地名問句＋地圖）24h 1,806，是 9lrJILFqSj0（日期開頭）的 3.3 倍；Is49lIXcqAM（族群題、C 文件）17h 282。結論：A 系列用「戶籍在 X／你住 X、Y？」地名開頭，族群題效果差；今天兩支都用地名開頭（金門地圖、嘉義市文件）。看的人：建議補怎麼回去與投票所查詢（文章已有中選會連結；交通班次沒有官方出處不寫）、脆結尾問句改具體情境——採用（改成「前一天搭機回去，還是當天來回？」）；投票率 1/5 人形保留但用中性文字。",
+   "q": "series_c（議員質詢交通、一天 3 支）是否取代排程裡的 B 規定？排程指令更新前不做。"
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-20",
+  "d": "2026-12-21",
   "slot": "12:00",
   "status": "success",
-  "why": "文章 changhua-4-work-away-vote 上線（待 SHA 比對）；Shorts ① LfeO7YwA9LI 公開＋Invisible；Shorts ② Is49lIXcqAM 排定 19:00＋Brain Trust，兩支都看到「編輯的影片正在處理中」",
+  "why": "文章 kinmen-away-vote 上線（SHA 比對一致）；Shorts ① pc3sHI5U4T8 公開＋Universal；② PZfwSdg-mNs 排定 19:00＋Crystal，兩支都看到「編輯的影片正在處理中」",
   "missing": [],
-  "note": "② Is49lIXcqAM 19:00 已公開（195 次／約 6.5 小時），22:00 那趟確認，今天成功"
+  "note": "② 19:00 自動公開，22:00 那趟確認"
  },
  "music_used": [
   {
@@ -782,28 +876,28 @@
    "video": "JJmv0hn3u94",
    "song": "Away",
    "style": "氛圍・沉穩",
-   "views": 1979
+   "views": 1986
   },
   {
    "d": "2026-12-16",
    "video": "XVMIUHoOV6I",
    "song": "Strange Stuff",
    "style": "氛圍・沉穩",
-   "views": 5823
+   "views": 5923
   },
   {
    "d": "2026-12-17",
    "video": "uSvuSMDTFY4",
    "song": "Feels",
    "style": "氛圍・沉穩",
-   "views": 2129
+   "views": 2297
   },
   {
    "d": "2026-12-17",
    "video": "cwjl6Xsfwj0",
    "song": "Space Walk",
    "style": "氛圍・沉穩",
-   "views": 6974
+   "views": 7609
   },
   {
    "d": "2026-12-17",
@@ -817,54 +911,67 @@
    "video": "XaK7up3GDXE",
    "song": "Investigations",
    "style": "沉穩新聞感",
-   "views": 4211
+   "views": 4658
   },
   {
    "d": "2026-12-18",
    "video": "OaaPCjRPY1k",
    "song": "Dark Tranquility",
    "style": "沉穩新聞感",
-   "views": 1171
+   "views": 1247
   },
   {
    "d": "2026-12-19",
    "video": "9lrJILFqSj0",
    "song": "Statement",
    "style": "沉穩新聞感",
-   "views": 488
+   "views": 667
   },
   {
    "d": "2026-12-19",
    "video": "SuIdshBqy0A",
    "song": "The Awakening",
    "style": "沉穩新聞感",
-   "views": 753
+   "views": 1241
   },
   {
    "d": "2026-12-20",
    "video": "LfeO7YwA9LI",
    "song": "Invisible",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 1806
   },
   {
    "d": "2026-12-20",
    "video": "Is49lIXcqAM",
    "song": "Brain Trust",
    "style": "沉穩新聞感",
+   "views": 282
+  },
+  {
+   "d": "2026-12-21",
+   "video": "pc3sHI5U4T8",
+   "song": "Universal",
+   "style": "沉穩新聞感",
+   "views": null
+  },
+  {
+   "d": "2026-12-21",
+   "video": "PZfwSdg-mNs",
+   "song": "Crystal",
+   "style": "沉穩新聞感",
    "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-20",
-  "site_day": 7,
-  "yt_day": "48 小時 11,202",
+  "d": "2026-12-21",
+  "site_day": 1,
+  "site_day_note": "12/20 全天",
+  "yt_day": "28 天 2.7 萬（約每天 960）",
   "days_met": 0,
-  "top_video_views": 7042,
+  "top_video_views": 7609,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
-  "first_step": "1/20 題、1/100 我也是（那題疑似測試）",
-  "site_day_note": "12/19 全天",
-  "yt_day_note": "Studio 48 小時"
+  "first_step": "2/20 題、2/100 我也是（12/21 新增 1 題真實問題）"
  },
  "channel": "@rep-passion",
  "shorts": [
@@ -886,7 +993,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 1979
+   "views_latest": 1986
   },
   {
    "d": "2026-12-16",
@@ -900,7 +1007,7 @@
    "views_24h": 4614,
    "views_7d": null,
    "views_24h_note": "發布後約 24 小時（12/17 12:08）",
-   "views_latest": 5850
+   "views_latest": 5923
   },
   {
    "d": "2026-12-17",
@@ -914,7 +1021,7 @@
    "music": "Feels",
    "views_24h": 1947,
    "views_7d": null,
-   "views_latest": 2162,
+   "views_latest": 2297,
    "views_3h": 699
   },
   {
@@ -929,7 +1036,7 @@
    "published": "約 12:19",
    "views_24h": 3686,
    "views_7d": null,
-   "views_latest": 7042,
+   "views_latest": 7609,
    "views_10h": 1885
   },
   {
@@ -987,7 +1094,7 @@
     ]
    },
    "views_11h": 1684,
-   "views_latest": 4270
+   "views_latest": 4658
   },
   {
    "d": "2026-12-18",
@@ -1028,7 +1135,7 @@
     ]
    },
    "views_4h": 642,
-   "views_latest": 1178,
+   "views_latest": 1247,
    "views_24h_note": "約 14 小時 1,082"
   },
   {
@@ -1069,7 +1176,7 @@
      }
     ]
    },
-   "views_latest": 639,
+   "views_latest": 667,
    "views_21h": 488
   },
   {
@@ -1110,7 +1217,7 @@
      }
     ]
    },
-   "views_latest": 1230,
+   "views_latest": 1241,
    "views_12h": 753,
    "views_17h": 1022
   },
@@ -1131,7 +1238,7 @@
     "不在籍投票",
     "2027補選"
    ],
-   "views_24h": null,
+   "views_24h": 1806,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -1152,7 +1259,7 @@
      }
     ]
    },
-   "views_latest": 1552,
+   "views_latest": 1806,
    "views_13h": 1552
   },
   {
@@ -1193,8 +1300,90 @@
      }
     ]
    },
-   "views_latest": 195,
-   "views_6h": 195
+   "views_latest": 282,
+   "views_6h": 195,
+   "views_17h": 282,
+   "avg_pct_17h": "69.5%"
+  },
+  {
+   "d": "2026-12-21",
+   "id": "pc3sHI5U4T8",
+   "url": "https://youtube.com/shorts/pc3sHI5U4T8",
+   "series": "A",
+   "topic": "這票你投得到嗎？戶籍在金門、人在台灣：要回金門投（全縣一選區、2019 補選投票率 21.21%、2/21）",
+   "title": "戶籍在金門、人在台灣？3/13 要回金門投｜金門立委補選",
+   "style_note": "背景輪測 B 深色地圖：第 0 秒地名問句，金門 5 鄉鎮逐一亮起＋烏坵，再接大數字 21% 與 5 人圖、3 張卡",
+   "bg": "B",
+   "music": "Universal",
+   "published": "約 12:20 公開",
+   "tags": [
+    "立委補選",
+    "金門",
+    "不在籍投票",
+    "2027補選",
+    "金門立委"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "居住國家本趟未確認"
+     },
+     {
+      "n": 7,
+      "why": "發片後只做音樂與脆，未在 YouTube 停留看同主題影片"
+     }
+    ]
+   }
+  },
+  {
+   "d": "2026-12-21",
+   "id": "PZfwSdg-mNs",
+   "url": "https://youtube.com/shorts/PZfwSdg-mNs",
+   "series": "A（第 2 支；B 市政議題未在排程定案，照排程規定做 A 另一個選區）",
+   "topic": "這票你投得到嗎？嘉義市東區、西區（全市一選區、12/29 公告、1/4–1/8 登記、3/13 投票、11/12 設籍）",
+   "title": "你住嘉義市東區、西區？立委要再投一次｜嘉義市立委補選 3/13",
+   "style_note": "背景輪測 C 文件證據：補選日程紙本，螢光筆逐列、3/13 紅圈，再接 11/12 設籍卡",
+   "bg": "C",
+   "music": "Crystal",
+   "published": "排定 12/21 19:00 公開",
+   "tags": [
+    "立委補選",
+    "嘉義市",
+    "嘉義市立委",
+    "2027補選",
+    "嘉義東區"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "同上"
+     },
+     {
+      "n": 7,
+      "why": "排定 19:00 公開，22:00 那趟再看"
+     }
+    ]
+   }
   }
  ],
  "articles": [
@@ -1204,11 +1393,11 @@
    "topic": "臺中第 7 選區立委補選 哪些區要投",
    "keyword": "臺中第 7 選區 立委補選",
    "short": "JJmv0hn3u94",
-   "impr": 23,
+   "impr": 27,
    "clicks": 0,
    "pos": null,
    "tag": "🟡",
-   "read": "2026-12-20（資料到 12/18）"
+   "read": "2026-12-21（資料到 12/19）"
   },
   {
    "d": "2026-12-16",
@@ -1216,11 +1405,11 @@
    "topic": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
    "keyword": "彰化第 4 選區 立委補選",
    "short": "XVMIUHoOV6I",
-   "impr": 15,
+   "impr": 20,
    "clicks": 0,
    "pos": null,
    "tag": "🟡",
-   "read": "2026-12-20（資料到 12/18）"
+   "read": "2026-12-21（資料到 12/19）"
   },
   {
    "d": "2026-12-17",
@@ -1310,6 +1499,28 @@
     "killed": [],
     "score": null
    }
+  },
+  {
+   "d": "2026-12-21",
+   "url": "https://rep-passion.github.io/learn/kinmen-away-vote.html",
+   "series": "A",
+   "topic": "戶籍在金門、人在台灣，3/13 立委補選要回金門投嗎？",
+   "keyword": "金門 立委補選 回去投票／不在籍投票",
+   "short": "pc3sHI5U4T8",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-21 發布",
+   "indexnow": "2026-12-21",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [],
+    "rounds": 0,
+    "idea": "未辯論：沿用創辦人 12/19 四方辯論定案的 A 系列，本篇換金門（全縣一選區：兩條線合成 11/12 一條）；新事實只用中選會 2019 金門補選得票數一覽表與選罷法",
+    "killed": [],
+    "score": null
+   }
   }
  ],
  "music_missing": 0,
@@ -1319,7 +1530,7 @@
    "title": "臺中第 7 選區立委補選 哪些區要投",
    "url": "https://rep-passion.github.io/learn/taichung-7-by-election.html",
    "d": "2026-12-15",
-   "impr": 23,
+   "impr": 27,
    "clicks": 0,
    "pos": null,
    "tag": "🟡"
@@ -1328,7 +1539,7 @@
    "title": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
    "url": "https://rep-passion.github.io/learn/changhua-4-by-election.html",
    "d": "2026-12-16",
-   "impr": 15,
+   "impr": 20,
    "clicks": 0,
    "pos": null,
    "tag": "🟡"
@@ -1368,9 +1579,18 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪"
+  },
+  {
+   "title": "戶籍在金門、人在台灣，3/13 立委補選要回金門投嗎？",
+   "url": "https://rep-passion.github.io/learn/kinmen-away-vote.html",
+   "d": "2026-12-21",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
   }
  ],
- "updated": "2026-12-21 01:45",
+ "updated": "2026-12-21 12:40",
  "series_c": {
   "name": "C 系列：各縣市議員質詢（先講交通）",
   "set": "創辦人 2026-12-21 定，最優先（同日改：一天 3 支）",
