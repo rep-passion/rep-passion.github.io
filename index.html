@@ -130,19 +130,36 @@ header a.ytb:hover{background:var(--g2)}
  .box input,.go{min-height:38px}.tabs button{min-height:36px;font-size:13.5px}#pane{padding:6px 10px}
  #twn{flex-wrap:nowrap;overflow-x:auto;max-height:none;padding:4px}#twn button{flex:none}#twn .cap{display:none}#twn .dzr{flex-wrap:nowrap;overflow-x:auto}#twn .dzr button{flex:none}
  #popc{min-width:0;padding:4px 8px}#popc b{font-size:18px}#popc small{display:none}
- footer{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;font-size:11px;gap:12px}footer span:first-child{display:none}}
+ footer{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;font-size:11px;gap:12px}footer .src{display:none}}
 @media(max-height:520px) and (orientation:landscape){#w{padding:6px 10px 4px;gap:4px}header b{font-size:16px}header a.trk{display:none}header a.ytb{min-height:28px;font-size:12.5px}
  #mid{grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:10px}h1{font-size:18px}.steps{display:none}.box{padding:5px 8px;gap:4px}.box input,.go{min-height:34px}#to{font-size:11.5px}
  .tabs button{min-height:32px;font-size:13px}#pane{padding:4px 10px}#twn{flex-wrap:nowrap;overflow-x:auto;max-height:none;padding:4px}#twn button{flex:none}#twn .cap{display:none}#twn .dzr{flex-wrap:nowrap;overflow-x:auto}#twn .dzr button{flex:none}#popc{display:none!important}
- footer{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;font-size:10.5px;gap:10px}footer span:first-child{display:none}}
+ footer{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;font-size:10.5px;gap:10px}footer .src{display:none}}
 @media(max-width:900px) and (min-height:521px) and (orientation:landscape){#mid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 
+.steps,.tabs{display:none!important}
+.go{display:grid;place-items:center;min-width:48px}.lg em{display:inline-block;min-width:16px;height:16px;border-radius:8px;background:var(--red,#e5484d);color:#fff;font:800 10px/16px Inter;font-style:normal;text-align:center;margin-right:4px}
+@media(max-width:900px) and (orientation:portrait){#mid{grid-template-rows:auto minmax(0,58fr) auto minmax(0,30fr)!important}h1{font-size:20px!important;grid-row:1}#mapw{grid-row:2!important}.box{grid-row:3!important}#rt{grid-row:4!important}#popc{display:none!important}#qs span{display:none}#qs{padding:0 8px}footer .src{display:none!important}footer{justify-content:center}.tip{display:none}.hint{gap:6px}.hint svg{width:40px;height:40px}.pc{width:56px}.pc i{width:42px;height:42px}header a.ytb span{display:none}}
+.hint{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;height:100%;text-align:center;color:var(--mu);font-size:15px}
+.hint svg{width:54px;height:54px;color:var(--g)}
+.hint b{color:var(--tx);font-size:19px}
+.more{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.more a{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--ln);border-radius:99px;padding:6px 12px;color:var(--tx);text-decoration:none;font-size:13px;font-weight:700}
+.more svg{width:14px!important;height:14px!important;color:var(--g2)!important}
+.more a i{font-style:normal;color:var(--g2);font-family:Inter;font-weight:800}
+.pcs{display:flex;flex-wrap:wrap;gap:8px 6px;margin:4px 0 8px}
+.pc{width:62px;background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;color:var(--tx);font-size:12px;font-weight:700}
+.pc i{position:relative;width:46px;height:46px;border-radius:50%;background:#1c1c22;border:2px solid #3a3a44;display:grid;place-items:center;font-style:normal;font-size:19px;font-weight:900}
+.pc.on i{border-color:var(--g);background:#2a2208;color:var(--g2);box-shadow:0 0 10px #ffc93c66}
+.pc em{position:absolute;right:-5px;top:-5px;min-width:18px;height:18px;border-radius:9px;background:var(--red,#e5484d);color:#fff;font:800 11px/18px Inter;font-style:normal;padding:0 4px}
+.pc span{max-width:62px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lg{display:flex;gap:12px;font-size:11.5px;color:var(--mu);margin:2px 0 6px}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid #3a3a44;margin-right:4px;vertical-align:-1px}.lg i.on{border-color:var(--g);background:#2a2208}
 </style>
 </head>
 <body>
 <div id="w">
  <header>
-  <a class="brand" href="./" data-logo="1" aria-label="民代熱忱榜 回首頁"><img src="./brand/logo-64.png" width="32" height="32" alt="" style="border-radius:50%;display:block"><b>民代<span>熱忱榜</span></b></a><span class="sp"></span><a class="ytb" href="https://www.youtube.com/@rep-passion/shorts" target="_blank" rel="noopener" aria-label="YouTube：8 區補選短片"><img src="./brand/logo-64.png" width="22" height="22" alt=""><span>8 區補選短片</span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 10 6 3 10.5z" fill="currentColor"/></svg></a><a class="trk" href="track.html#p1-1">看完整進度 →</a>
+  <a class="brand" href="./" data-logo="1" aria-label="民代熱忱榜 回首頁"><img src="./brand/logo-64.png" width="32" height="32" alt="" style="border-radius:50%;display:block"><b>民代<span>熱忱榜</span></b></a><span class="sp"></span><a class="ytb" href="https://www.youtube.com/@rep-passion/shorts" target="_blank" rel="noopener" aria-label="YouTube 短片"><img src="./brand/logo-64.png" width="22" height="22" alt=""><span>看短片</span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 10 6 3 10.5z" fill="currentColor"/></svg></a><a class="trk" href="track.html#q1-2">全部問題 →</a>
  </header>
  <div id="mid">
   <div id="mapw">
@@ -155,8 +172,8 @@ header a.ytb:hover{background:var(--g2)}
    <h1>有事找民代，<em>一句話</em>就<i>送到</i></h1>
    <div class="steps" aria-label="三個步驟"><span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg></i>選縣市</span><b></b><span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></i>寫一句</span><b></b><span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 21 3l-6 18-3-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></i>送出去</span></div>
    <div class="box">
-    <form id="ask"><input id="msg" maxlength="40" placeholder="你遇到什麼事？例：路口沒有紅綠燈" aria-label="你遇到什麼事"><button class="go" type="submit">送出</button></form>
-    <div class="loc"><span id="to"></span><button type="button" id="qs" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>搜民代／區</button></div>
+    <form id="ask"><input id="msg" maxlength="40" placeholder="你遇到什麼事？" aria-label="你遇到什麼事"><button class="go" type="submit" aria-label="送出"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-7 18-3-7.5z" fill="currentColor"/></svg></button></form>
+    <div class="loc"><span id="to"></span><button type="button" id="qs" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>搜尋</span></button></div>
     <input id="q" class="qh" placeholder="打民代名字或你住的區，例：苓雅、徐巧芯" aria-label="搜尋民代或區" autocomplete="off">
     <div id="step"></div>
    </div>
@@ -166,7 +183,7 @@ header a.ytb:hover{background:var(--g2)}
    </aside>
   </section>
  </div>
- <footer><span>民代名單來源：<a href="https://db.cec.gov.tw/" rel="noopener">中選會選舉資料庫</a>、<a href="https://data.ly.gov.tw/" rel="noopener">立法院資料開放平台</a>（2026-12-14 擷取）</span><a href="track.html#p4-1">公平規則</a><a href="track.html#p5-2">沒當選也在地方服務？申請上榜</a><a href="https://www.youtube.com/@rep-passion" rel="noopener">YouTube</a><a href="learn/">常見問題文章</a><a href="privacy.html">隱私說明</a><span>全部免費・不分政黨</span></footer>
+ <footer><span class="src">名單：<a href="https://db.cec.gov.tw/" rel="noopener">中選會</a>、<a href="https://data.ly.gov.tw/" rel="noopener">立法院</a></span><a href="track.html#p4-1">規則</a><a href="track.html#q2-4">申請上榜</a><a href="learn/">文章</a><a href="privacy.html">隱私</a><span class="src">免費・不分政黨</span></footer>
 </div>
 <script src="officials.js"></script>
 <script src="mapdata.js"></script>
@@ -224,7 +241,7 @@ function step(){const q=$('#q').value.trim();
  let r=M.search(q,st.c),far='';if(st.c&&!r.p.length&&!r.t.length){r=M.search(q,'');far=`<div class="note" style="margin:2px 0 6px">${esc(st.c)}找不到，下面是其他縣市的結果</div>`}
  $('#step').innerHTML=far+`<div class="res">${r.p.map(o=>`<button data-p="${o.id}"><b>${esc(o.n)}</b><small>${esc(M.title(o))}</small>${ptag(o.p)}</button>`).join('')}${r.t.map(([c,t])=>`<button data-ct="${c}|${t}"><b>${esc(t)}</b><small>${esc(c)}</small></button>`).join('')}${!r.p.length&&!r.t.length?'<div class="empty">找不到，換個字試試</div>':''}</div>`}
 function targets(){if(sel)return [sel];if(!st.c)return [];const w=M.who(st.c,st.t,st.d);return [...w.mayor,...w.council,...w.leg]}
-function to(){const t=targets();const where=sel?sel.n:st.c?(st.t?st.t+'・'+M.short(st.c):st.c):'';$('#to').innerHTML=t.length?`<b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/></svg>已選：${esc(where)}</b> 送給 ${t.length} 位`:'還沒選地方：點地圖上你住的縣市'}
+function to(){const t=targets();const where=sel?sel.n:st.c?(st.t?st.t+'・'+M.short(st.c):st.c):'';$('#to').innerHTML=t.length?`<b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/></svg>已選：${esc(where)}</b> → ${t.length} 位`:''}
 const PC={'國':'#1f4ea8','民':'#1b8a3a','眾':'#20b2aa','時代力量':'#e8b400','新黨':'#e6c200','社會民主黨':'#e2457a','台聯黨':'#8b5a2b','親民黨':'#f08300','勞動黨':'#c0392b','無':'#6b6b75'};
 const ptag=p=>`<span class="pt" style="background:${PC[p]||'#6b6b75'};color:${['時代力量','新黨','眾'].includes(p)?'#111':'#fff'}">${esc(M.party(p))}</span>`;
 function ofRow(o){const got=D.issues.filter(i=>(i.to||[]).includes(o.id)||i.owner===o.id),own=got.filter(i=>i.owner===o.id).length,done=got.filter(i=>i.owner===o.id&&i.status==='已結案').length;const tag=own?`<span class="sx on">已認領 ${own}${done?'・結案 '+done:''}</span>`:`<span class="sx">未認領・${got.length} 題</span>`;return `<div class="of"><button class="pn" data-person="${o.id}">${esc(o.n)}</button>${ptag(o.p)}<small>${esc(M.title(o))}</small>${tag}${o.note?`<span class="note">${esc(o.note)}</span>`:''}</div>`}
@@ -240,19 +257,18 @@ function card(o){const got=D.issues.filter(i=>(i.to||[]).includes(o.id)||i.owner
  ${o.k==='立'?'<div class="grp">立法院表決紀錄</div><div style="font-size:13px;color:var(--mu)">記名表決紀錄整理中，每週更新。</div>':''}
  <div class="grp">直接跟他說</div><form id="ask2" style="display:flex;gap:6px"><input id="msg2" maxlength="40" placeholder="一句話就好" style="flex:1;background:#0b0b0e;border:1px solid var(--ln);border-radius:10px;min-height:40px;padding:0 10px;font-size:16px"><button class="go" type="submit">送出</button></form>
  <div style="display:flex;gap:10px;flex-wrap:wrap;font-size:12.5px"><a href="track.html#p3-1" style="color:var(--cy)">看完整追蹤頁 →</a><a href="${src[1]}" rel="noopener" style="color:var(--mu)">資料出處：${src[0]}</a></div></div>`}
-function pane(){let h='';
+function pane(){let h='';if(tab!=='who')tab='who';
  if(person&&tab==='who'){$('#pane').innerHTML=card(person);document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));const f=$('#ask2');if(f)f.onsubmit=e=>{e.preventDefault();const q=$('#msg2').value.trim();if(!q)return;if(/09\d{8}|[A-Z][12]\d{8}/.test(q)){toast('不要寫電話或身分證字號喔');return}$('#msg2').value='';sendIssue(q,person.c||st.c,st.t,[person.id]);};return}
  if(tab==='who'){
   if(sel){h=`<div class="grp">你點的民代</div>${ofRow(sel)}<button class="me" style="margin-top:10px" data-unsel="1">看我住的地方的民代</button>`}
-  else if(!st.c){h=`<div class="pick"><div class="empty" style="padding:2px 0">先點地圖上你住的縣市，這裡會列出你的縣市長、議員和立委。</div><h3>2027 立委補選：<em>8</em> 個選區，你家在不在裡面？</h3><div class="cs">${M.BY.map(b=>`<button data-ct="${esc(b.c)}|">${esc(M.short(b.c))} 第 ${b.d} 區<small>${esc(b.towns.slice(0,3).join('、'))}${b.towns.length>3?'…':''}</small></button>`).join('')}</div><a class="ytc" href="https://www.youtube.com/@rep-passion/shorts" target="_blank" rel="noopener"><img src="./brand/logo-64.png" alt=""><span><b>8 區補選短片</b><small>每支 15 秒，看懂你家在不在補選範圍</small></span><span class="pl"><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 10 6 3 10.5z" fill="currentColor"/></svg></span></a></div>`}
+  else if(!st.c){h=`<div class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg><b>點地圖選縣市</b><div class="more"><a href="track.html#q1-2"><i>${D.issues.length}</i>問題</a><a href="track.html#q2-3"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM4 5h3v3a3 3 0 0 1-3-3zm13 0h3a3 3 0 0 1-3 3zM10 15h4v3h3v2H7v-2h3z" fill="currentColor"/></svg>榜</a><a href="track.html#q3-1"><i>8</i>補選</a></div></div>`}
   else{const w=M.who(st.c,st.t,st.d);
-   h=`<div class="grp">${esc(st.c)}長</div>${w.mayor.map(ofRow).join('')}`
-   +`<div class="grp">議員・${w.cd.length?'第 '+w.cd.join('、')+' 選區':''}（${w.council.length} 位）</div>${w.council.map(ofRow).join('')}`
-   +`<div class="grp">區域立委・${w.ld.length?'第 '+w.ld.join('、')+' 選區':''}</div>${w.leg.map(ofRow).join('')}`
+   h=`<div class="lg"><span><i class="on"></i>已認領</span><span><i></i>還沒</span><span><em>3</em>等他回</span></div><div class="grp">${esc(st.c.slice(-1))}長・立委</div>${chips([...w.mayor,...w.leg])}`
+   +`<div class="grp">議員 ${w.council.length}</div>${chips(w.council)}`
    +(w.split?'<div class="note" style="margin-top:6px">你這一區分屬不止一個選區，正確選區要看你的里，上面兩邊的人都列出來了。</div>':'')
-   +(!st.t?'<div class="note" style="margin-top:6px">再點你住的區，名單會縮小到你的選區。</div>':'')
-   +(w.native.length?`<details style="margin-top:8px"><summary class="grp" style="cursor:pointer">原住民選區議員（${w.native.length} 位）</summary>${w.native.map(ofRow).join('')}</details>`:'')
-   +`<details style="margin-top:4px"><summary class="grp" style="cursor:pointer">不分區與原住民立委（全國）</summary>${M.OFF.filter(o=>o.k==='立'&&o.g).map(ofRow).join('')}</details>`;}
+   +(!st.t?'<div class="note tip" style="margin-top:2px">再點你住的區</div>':'')
+   +(w.native.length?`<details style="margin-top:8px"><summary class="grp" style="cursor:pointer">原住民議員 ${w.native.length}</summary>${chips(w.native)}</details>`:'')
+   +`<details style="margin-top:4px"><summary class="grp" style="cursor:pointer">不分區立委</summary>${chips(M.OFF.filter(o=>o.k==='立'&&o.g))}</details>`;}
  }else if(tab==='by'){
   h=`<div style="font-size:13px;margin:6px 0"><b style="font-size:20px;font-family:Inter;color:var(--g2)">8</b> 席區域立委 12/25 出缺，依法 3 個月內補選。<span style="color:var(--mu)">投票日：2027/3/13（六）</span></div>`
   +M.BY.map(b=>{const me=st.c===b.c&&(!st.t||b.towns.includes(st.t));return `<div class="of" style="${me?'background:#2a2208;border-radius:8px;padding:6px':''}"><b>${esc(b.c)}第 ${b.d} 選區</b><small>原立委 ${esc(b.was)}（${esc(M.party(b.p))}）→ ${esc(b.to)}</small><small style="width:100%">${esc(b.towns.join('、'))}</small>${b.note?`<span class="note">${esc(b.note)}</span>`:''}${me?'<span class="note">你住的地方在這個補選選區</span>':''}</div>`}).join('')
@@ -265,6 +281,8 @@ function pane(){let h='';
   h=`<div style="font-size:12px;color:var(--mu);margin:4px 0 8px">認領一件 +10、選民說解決 +20、回得越快加越多。只算真的做過的事，不分政黨。</div>`+(r.length?r.map((x,i)=>`<div class="of"><b>${i+1}. ${esc(x.o.n)}</b><small>${esc(M.title(x.o))}・認領 ${x.claim}・解決 ${x.done}</small><b style="margin-left:auto;font-family:Inter">${x.score}</b></div>`).join(''):`<div class="empty">還沒有民代認領問題。第一位認領的民代，會第一個出現在這裡。</div>`)+'<a class="me" style="display:inline-flex;align-items:center;text-decoration:none;margin-top:8px" href="track.html#p5-2">沒當選也在地方服務？申請上榜</a>';
  }
  $('#pane').innerHTML=h;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab))}
+function chip(o){const got=D.issues.filter(i=>(i.to||[]).includes(o.id)||i.owner===o.id),own=got.filter(i=>i.owner===o.id).length,wait=got.length-own;return `<button class="pc${own?' on':''}" data-person="${o.id}" title="${esc(M.title(o))}"><i>${esc(o.n.slice(0,1))}${wait?`<em>${wait}</em>`:''}</i><span>${esc(o.n)}</span></button>`}
+const chips=a=>`<div class="pcs">${a.map(chip).join('')}</div>`;
 function all(z){draw();nav();towns();popc();step();to();pane();if(z)zoomTo(target())}
 function login(){}
 async function refresh(){try{await M.sync(D);all()}catch(e){}}

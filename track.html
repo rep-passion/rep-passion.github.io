@@ -14,7 +14,7 @@
 <style>
 :root{--bg:#0b0b0d;--p1:#15151a;--p2:#1d1d24;--ln:#2e2e38;--tx:#f3efe6;--mu:#a8a294;--g:#e8b84a;--g2:#ffd77a;--red:#e2463a;--grn:#3ddc84;--cy:#5fe1ff;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}.loct{display:inline-flex;align-items:center;gap:4px;background:#2a2208;border:1px solid #ffc93c66;color:var(--g2);border-radius:99px;padding:2px 10px;font-size:12.5px;font-weight:900}.sx{flex:none;font-size:11.5px;font-weight:700;color:var(--mu);background:#1c1c22;border:1px solid var(--ln);border-radius:99px;padding:1px 8px;white-space:nowrap}.sx.on{color:var(--g2);background:#2a2208;border-color:#ffc93c66}.byg{display:inline-block;font-size:10.5px;font-weight:900;color:#111;background:linear-gradient(180deg,#ffe08a,#ffc93c);border-radius:99px;padding:0 7px;margin-left:4px;box-shadow:0 0 8px #ffc93caa;vertical-align:1px}
+html,body{height:100%}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}@media(max-width:900px) and (orientation:portrait){#hd p,.xm,#goal h2,#goal small{display:none!important}}.loct{display:inline-flex;align-items:center;gap:4px;background:#2a2208;border:1px solid #ffc93c66;color:var(--g2);border-radius:99px;padding:2px 10px;font-size:12.5px;font-weight:900}.sx{flex:none;font-size:11.5px;font-weight:700;color:var(--mu);background:#1c1c22;border:1px solid var(--ln);border-radius:99px;padding:1px 8px;white-space:nowrap}.sx.on{color:var(--g2);background:#2a2208;border-color:#ffc93c66}.byg{display:inline-block;font-size:10.5px;font-weight:900;color:#111;background:linear-gradient(180deg,#ffe08a,#ffc93c);border-radius:99px;padding:0 7px;margin-left:4px;box-shadow:0 0 8px #ffc93caa;vertical-align:1px}
 body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 "Noto Sans TC",Inter,sans-serif;overflow:hidden}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
@@ -43,7 +43,7 @@ mark{background:rgba(232,184,74,.28);color:var(--g2);padding:0 .2em;border-radiu
 #goal .kp{display:flex;gap:14px;margin-top:4px;font-size:11px;color:var(--mu);flex-wrap:wrap}
 #goal .kp b{display:block;font:800 clamp(15px,1.3vw,21px)/1 Inter;color:var(--tx)}
 #ring{width:clamp(54px,6vh,78px);height:clamp(54px,6vh,78px)}
-#syl{position:relative;background:var(--p1);border:1px solid var(--ln);border-radius:14px;padding:6px 8px 6px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;overflow:hidden}
+#syl{position:relative;background:var(--p1);border:1px solid var(--ln);border-radius:14px;padding:6px 8px 6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;overflow:hidden}
 #rail{position:absolute;left:14px;right:14px;top:27px;height:4px;background:repeating-linear-gradient(90deg,#3a3320 0 10px,transparent 10px 16px);border-radius:2px}
 #railfill{position:absolute;left:14px;top:27px;height:4px;background:linear-gradient(90deg,var(--g),var(--red));border-radius:2px;transition:width .6s}
 #stamp{position:absolute;top:8px;width:40px;height:40px;transition:left .6s cubic-bezier(.6,-.3,.3,1.4);z-index:3;pointer-events:none}
@@ -117,7 +117,7 @@ label{font-size:12px;color:var(--mu);display:block;margin:6px 0 2px}
   <a href="index.html" style="color:var(--mu);text-decoration:none;font-size:13px;border:1px solid var(--ln);border-radius:99px;padding:4px 10px">← 首頁</a><b>民代<span class="gold">熱忱榜</span></b><span class="tag">議員以上・全台</span>
   <span class="sp"></span>
   <span id="who" class="sm mut"></span>
-  <a href="learn/" style="color:var(--mu);text-decoration:none;font-size:13px;border:1px solid var(--ln);border-radius:99px;padding:4px 10px;margin-left:6px">文章</a><a href="https://www.youtube.com/@rep-passion/shorts" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;background:var(--g);color:#111;font-weight:900;text-decoration:none;font-size:13px;border-radius:99px;padding:2px 11px 2px 3px;margin-left:6px;white-space:nowrap"><img src="./brand/logo-64.png" width="22" height="22" alt="" style="border-radius:50%;background:#000">8 區補選短片 ▶</a>
+  <a href="learn/" style="color:var(--mu);text-decoration:none;font-size:13px;border:1px solid var(--ln);border-radius:99px;padding:4px 10px;margin-left:6px">文章</a><a href="https://www.youtube.com/@rep-passion/shorts" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;background:var(--g);color:#111;font-weight:900;text-decoration:none;font-size:13px;border-radius:99px;padding:2px 11px 2px 3px;margin-left:6px;white-space:nowrap"><img src="./brand/logo-64.png" width="22" height="22" alt="" style="border-radius:50%;background:#000">看短片 ▶</a>
  </div>
  <div id="top">
   <div id="goal" title="點開看目標">
@@ -143,13 +143,11 @@ const fmtD=t=>{const d=new Date(t);return `${d.getMonth()+1}/${d.getDate()}`};
 
 /* ---------- 結構 ---------- */
 const S=[
- {n:'總覽',subs:[['全台地圖','各縣市有多少問題、多少已經解決'],['怎麼運作','從提出問題到解決，一共七步']]},
- {n:'反映問題',subs:[['提出問題','一次回答一題，系統幫你找到負責的民代'],['問題牆','你也遇到？按「我也是」，再留一句話']]},
- {n:'民代認領',subs:[['認領進度','民代認領後更新進度，選民說解決了才算完成']]},
- {n:'公平規則',subs:[['誰可以投票','每個人一票，規則對所有人都一樣']]},
-{n:'熱忱榜',subs:[['民代熱忱榜','認領越多、回得越快、真的解決，分數越高'],['申請上榜','沒當選、長期在地方服務的人也可以申請'],['每件事的進度','每個問題一條時間軸']]},
- {n:'立委補選',subs:[['8 個補選選區','誰的席次空出來、選區包含哪些區'],['時間軸','從出缺到投票，每個日期都附出處'],['脆上怎麼說','民代在 Threads 談補選的貼文，各黨輪流收錄']]}
+ {n:'問題',subs:[['寫一句','一句話，送到民代','1-0'],['大家在問','按「我也是」','1-1'],['處理到哪','每題的進度','4-2']]},
+ {n:'民代',subs:[['我是民代','找名字，看你的問題','me'],['誰認領了','選民說解決才算','2-0'],['熱忱榜','做越多，分越高','4-0'],['申請認領','確認本人後就能認領','4-1']]},
+ {n:'補選',subs:[['8 個選區','哪 8 區要補選','5-0'],['時間軸','到投票日的日期','5-1'],['脆上怎麼說','民代貼文，各黨輪流','5-2']]}
 ];
+const POS={};S.forEach((g,i)=>g.subs.forEach((x,j)=>POS[x[2]]=[i,j]));
 
 /* ---------- 資料（共用 data.js） ---------- */
 const OFF=MY.OFF;
@@ -179,7 +177,7 @@ function kpis(){
 function syl(){
  const box=$('#syl');box.querySelectorAll('.st').forEach(e=>e.remove());
  S.forEach((s,i)=>{const d=document.createElement('div');d.className='st'+(i===cur[0]?' on':'')+(visited.has(i)?' ink':'');
-  d.innerHTML=`<button data-go="${i},0"><span class="tile">${i+1}</span><span class="nm">${s.n}</span></button><div class="subs">${s.subs.map((x,j)=>`<button data-go="${i},${j}" class="${i===cur[0]&&j===cur[1]?'on':''}">${i+1}-${j+1} ${x[0]}</button>`).join('')}</div>`;
+  d.innerHTML=`<button data-nav="${i},0"><span class="tile">${i+1}</span><span class="nm">${s.n}</span></button><div class="subs">${s.subs.map((x,j)=>`<button data-nav="${i},${j}" class="${i===cur[0]&&j===cur[1]?'on':''}">${i+1}-${j+1} ${x[0]}</button>`).join('')}</div>`;
   box.append(d)});
  requestAnimationFrame(()=>{const t=box.querySelectorAll('.tile')[cur[0]];if(!t)return;const b=box.getBoundingClientRect(),r=t.getBoundingClientRect();
   const st=$('#stamp');st.style.left=(r.left-b.left)+'px';st.style.top=(r.top-b.top)+'px';st.classList.remove('press');void st.offsetWidth;st.classList.add('press');
@@ -238,12 +236,11 @@ P['1-0']=()=>{
   <div class="mut sm">第 ${draft.step+1} 題 / ${steps.length}</div>
   <div style="font:900 clamp(22px,2.4vw,32px)/1.2 'Noto Sans TC';margin:4px 0 12px">${steps[draft.step]}</div>
   ${fields[draft.step]}
-  ${draft.step===0?`<div style="display:flex;align-items:center;gap:8px;margin-top:10px">${draft.known?`<span class="loct"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/></svg>已選：${esc(draft.t?draft.t+'・'+draft.c:draft.c)}</span><span class="sm mut">送給 ${resp.length} 位</span><button class="btn" style="min-height:28px;padding:0 10px;margin-left:auto" data-dstep="1">改地方</button>`:`<span class="sm mut">下一題選地方，系統幫你找負責的民代</span>`}</div>`:''}
+  ${draft.step===0?`<div style="display:flex;align-items:center;gap:8px;margin-top:10px">${draft.known?`<span class="loct"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/></svg>已選：${esc(draft.t?draft.t+'・'+draft.c:draft.c)}</span><span class="sm mut">送給 ${resp.length} 位</span><button class="btn" style="min-height:28px;padding:0 10px;margin-left:auto" data-dstep="1">改地方</button>`:''}</div>`:''}
   <div style="display:flex;gap:8px;margin-top:auto;padding-top:12px"><button class="btn" data-dstep="-1" ${draft.step?'':'disabled'}>← 上一題</button>${draft.step<1&&!draft.known?'<button class="btn f" data-dstep="1">下一題 →</button>':'<button class="btn f" id="submit">送出問題</button>'}</div>
  </div>
- <div class="panel"><h3>會收到你這個問題的人</h3><p class="sm mut" style="margin:0 0 4px">縣市長、區域立委；選了區，還會加上那一區的議員。</p>${resp.map(o=>`<div style="display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--ln);padding:6px 0"><b>${esc(o.n)}</b><span class="sm mut" style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(MY.title(o))}・${esc(MY.party(o.p))}</span>${sx(o)}</div>`).join('')}
-  <p class="sm mut">送出後他們都看得到這一題，誰認領，誰的名字就掛在問題上。</p>
-  <h3 style="margin-top:12px">送出前會幫你檢查</h3><ul class="sm" style="margin:0;padding-left:18px"><li>已經有人問過一樣的事，會帶你去按「我也是」</li><li>不要寫電話、身分證字號，系統會提醒你拿掉</li><li>每台裝置每天最多 3 題</li></ul></div></div>`};
+ <div class="panel"><h3>會收到的人 ${resp.length}</h3>${resp.map(o=>`<div style="display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--ln);padding:6px 0"><b>${esc(o.n)}</b><span class="sm mut" style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(MY.title(o))}・${esc(MY.party(o.p))}</span>${sx(o)}</div>`).join('')}
+  <p class="sm mut xm">不要寫電話、身分證字號。每天最多 3 題。</p></div></div>`};
 function sx(o){const got=D.issues.filter(i=>(i.to||[]).includes(o.id)||i.owner===o.id),own=got.filter(i=>i.owner===o.id).length;return own?`<span class="sx on">已認領 ${own}</span>`:`<span class="sx">未認領・${got.length} 題</span>`}
 function lock(t,s){return `<div class="panel" style="height:100%;display:grid;place-items:center;text-align:center"><div><div style="font-size:42px">🔒</div><div style="font:900 24px 'Noto Sans TC'">${t}</div><p class="mut">${s}</p></div></div>`}
 P['1-1']=()=>{
@@ -269,6 +266,25 @@ function issueView(is){
   <h3 style="margin-top:8px">意見（${is.comments.length}）</h3>
   <div style="flex:1;overflow:auto;min-height:60px">${fold.map(f=>`<div style="border-left:2px solid var(--ln);padding:3px 8px;margin:4px 0" class="sm"><span class="mut">${esc(f.c.u)}・${fmtD(f.c.t)}</span><br>${esc(f.c.text)}${f.n>1?` <span class="pill" style="color:var(--mu)">相同內容 ×${f.n} 已折疊</span>`:''}</div>`).join('')||'<p class="sm mut">還沒有意見</p>'}</div>
   <div style="display:flex;gap:6px;margin-top:6px"><input type="text" id="cm" maxlength="120" placeholder="留下你的意見（120 字內）"><button class="btn" data-cm="${is.id}" style="white-space:nowrap">送出</button></div></div>`}
+document.addEventListener('input',e=>{if(e.target.id==='rq'){sel.rq=e.target.value;const pos=e.target.selectionStart;render();const n=$('#rq');if(n){n.focus();n.setSelectionRange(pos,pos)}}});
+P['me']=()=>{
+ const o=sel.rep&&OFF.find(x=>x.id===sel.rep);
+ if(!o){const q=(sel.rq||'').trim();const hit=q?OFF.filter(x=>x.n.includes(q)).slice(0,12):[];
+  return `<div class="cols" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+  <div class="panel" style="display:flex;flex-direction:column;gap:8px"><div style="font:900 clamp(22px,2.4vw,32px)/1.2 'Noto Sans TC'">打你的名字</div><input type="text" id="rq" maxlength="10" value="${esc(sel.rq||'')}" placeholder="例：王小明" autocomplete="off">
+  <div style="flex:1;min-height:0;overflow:auto">${hit.map(x=>`<button data-rep="${x.id}" style="display:flex;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ln);padding:8px 4px;min-height:44px"><b>${esc(x.n)}</b><span class="sm mut" style="flex:1">${esc(MY.title(x))}</span>${sx(x)}</button>`).join('')||(q?'<p class="sm mut">找不到這個名字。沒當選也在地方服務？到「申請認領」。</p>':'')}</div></div>
+  <div class="panel" style="display:flex;flex-direction:column;justify-content:center;gap:14px">${[['1','找名字'],['2','看問題'],['3','認領']].map(([n,t])=>`<div style="display:flex;gap:12px;align-items:center"><span class="tile" style="width:40px;height:40px;font-size:18px;background:var(--g);color:#111">${n}</span><b style="font-size:clamp(16px,1.6vw,20px)">${t}</b></div>`).join('')}</div></div>`}
+ const got=D.issues.filter(i=>(i.to||[]).includes(o.id)||i.owner===o.id).sort((a,b)=>countV(b).all-countV(a).all),own=got.filter(i=>i.owner===o.id),done=own.filter(i=>i.status==='已結案');
+ return `<div class="cols" style="grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr)">
+ <div class="panel" style="display:flex;flex-direction:column;gap:10px">
+  <div style="display:flex;gap:12px;align-items:center"><span style="width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:900 28px 'Noto Sans TC';background:#2a2208;border:2px solid var(--g);color:var(--g2);flex:none">${esc(o.n.slice(0,1))}</span><div style="min-width:0"><div style="font:900 clamp(22px,2.4vw,30px)/1.15 'Noto Sans TC'">${esc(o.n)}</div><div class="sm mut">${esc(MY.title(o))}</div></div></div>
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center">${[[got.length-own.length,'等你回','var(--red)'],[own.length,'已認領','var(--g)'],[done.length,'已解決','var(--grn)']].map(([n,t,c])=>`<div style="background:#111116;border-radius:10px;padding:8px 4px"><div style="font:800 30px Inter;color:${c}">${n}</div><div class="sm mut">${t}</div></div>`).join('')}</div>
+  <button class="btn f" data-verify="${o.id}">我是本人，認領</button>
+  <button class="btn" data-copy="${o.id}">複製連結</button>
+  <a class="btn" style="text-decoration:none;text-align:center" href="https://www.youtube.com/@rep-passion/shorts" target="_blank" rel="noopener">看質詢短片 ▶</a>
+  <button class="btn" data-repx="1" style="margin-top:auto">← 換一位</button>
+ </div>
+ <div class="panel"><h3>選民送來的問題（${got.length}）</h3>${got.map(i=>`<button data-issue="${i.id}" data-go="1,1" style="display:flex;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ln);padding:7px 4px;min-height:44px"><b style="font:800 20px Inter;color:var(--g);width:36px">${countV(i).all}</b><span style="flex:1;min-width:0"><b>${esc(i.title)}</b><br><span class="sm mut">${esc(i.c)}${esc(i.town||'')}・${fmtD(i.created)}</span></span><span class="pill" style="color:${STC[i.status]}">${i.owner===o.id?'你已認領':i.owner?'別人已認領':'等你認領'}</span></button>`).join('')||'<p class="mut" style="padding:16px 0">還沒有問題。把這頁連結貼給選民。</p>'}</div></div>`};
 P['2-0']=()=>{
  const r=R(),me=r.off;
  return `<div style="height:100%;display:flex;flex-direction:column;gap:8px">
@@ -339,9 +355,9 @@ P['5-2']=()=>`<div class="cols" style="grid-template-columns:minmax(0,1fr) minma
 
 /* ---------- 底部追蹤列 ---------- */
 const ROWS=[
- ['資料從哪來',`<ul><li>民代名單：中選會公告的當選人（立委、縣市長、直轄市與縣市議員）</li><li>地方經營者：本人申請、確認身分後上榜</li></ul>`],
- ['常見問題',`<ul><li><b>要錢嗎？</b>不用，全部免費。</li><li><b>民代一定會回嗎？</b>不一定，但沒人認領的天數會公開顯示。</li><li><b>誰說了算解決？</b>提出的人和按過「我也是」的人。</li></ul>`],
- ['隱私與留言',`<ul><li>不用登入，不收集電話和名字</li><li>申請上榜留的聯絡方式不公開</li><li>問題裡不要寫電話、身分證字號</li><li>只談問題和進度，不針對個人；被檢舉的內容會由人工確認</li></ul>`]];
+ ['怎麼運作',`<ol>${FLOW.map(f=>`<li><b>${f[0]}</b>：${f[1]}</li>`).join('')}</ol>`],
+ ['公平規則',`<ul>${RULES.map(x=>`<li><b>${x[0]}</b>：${x[1]}</li>`).join('')}</ul>`],
+ ['資料與隱私',`<ul><li>民代名單：中選會公告的當選人（立委、縣市長、直轄市與縣市議員），共 ${TOTAL.toLocaleString()} 位</li><li>不用登入，不收集電話和名字；申請留的聯絡方式不公開</li><li>全部免費。民代不一定會回，但沒人認領的天數會公開顯示</li><li>只談問題和進度，不針對個人；被檢舉的內容會由人工確認</li></ul>`]];
 function foot(){$('#foot').innerHTML=ROWS.map((r,i)=>`<div class="row"><button data-row="${i}"><span>▸</span>${i+1}. ${r[0]}</button></div>`).join('')}
 let openRow=-1;
 function openDrop(t,h){closeDrop();const d=document.createElement('div');d.className='drop';d.id='drop';d.innerHTML=`<h4>${t}</h4>${h}<button class="btn" style="margin-top:6px" id="dropx">收起 ▾</button>`;$('#foot').append(d)}
@@ -352,10 +368,11 @@ function render(){
  const [a,b]=cur,s=S[a],sub=s.subs[b];
  $('#hd').innerHTML=`<span class="eb">${a+1}-${b+1}・${s.n}</span><h1>${sub[0]}</h1><p>${sub[1]}</p>`;
  const st=$('#stage');st.style.animation='none';void st.offsetWidth;st.style.animation='';
- st.innerHTML=P[a+'-'+b]();kpis();syl();bar();
+ st.innerHTML=P[sub[2]]();kpis();syl();bar();
 }
-function go(a,b,push=true){cur=[a,b];visited.add(a);if(push)location.hash='p'+(a+1)+'-'+(b+1);render()}
-function fromHash(){const m=location.hash.match(/^#p(\d)-(\d)$/);if(m){const a=+m[1]-1,b=+m[2]-1;if(S[a]&&S[a].subs[b]){cur=[a,b];visited.add(a)}}render()}
+function go(a,b,push=true){cur=[a,b];visited.add(a);if(push)location.hash='q'+(a+1)+'-'+(b+1);render()}
+function goKey(k){const p=POS[k];if(p){go(p[0],p[1]);return}go(0,0);if(k==='0-1')openDrop('1. 怎麼運作',ROWS[0][1]);if(k==='3-0')openDrop('2. 公平規則',ROWS[1][1])}
+function fromHash(){const h=location.hash;let m=h.match(/^#q(\d)-(\d)$/);if(m){const a=+m[1]-1,b=+m[2]-1;if(S[a]&&S[a].subs[b]){cur=[a,b];visited.add(a)}render();return}m=h.match(/^#p(\d)-(\d)$/);if(m){goKey((+m[1]-1)+'-'+(+m[2]-1));return}m=h.match(/^#rep-([\w-]+)$/);if(m&&OFF.find(o=>o.id===m[1])){sel.rep=m[1];cur=POS.me;visited.add(cur[0])}render()}
 window.addEventListener('hashchange',fromHash);
 const flat=S.flatMap((s,i)=>s.subs.map((_,j)=>[i,j]));
 document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==='Escape'){closeDrop();return}
@@ -367,7 +384,12 @@ document.addEventListener('change',e=>{if(e.target.id==='fc'){draft.c=e.target.v
 function addLog(m){sel.log=[m,...(sel.log||[])].slice(0,8)}
 document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;const d=t.dataset;
- if(d.go){const [a,b]=d.go.split(',').map(Number);go(a,b);return}
+ if(d.nav){const [a,b]=d.nav.split(',').map(Number);go(a,b);return}
+ if(d.go){if(d.issue)sel.issue=d.issue;goKey(d.go.replace(',','-'));return}
+ if(d.rep){sel.rep=d.rep;history.replaceState(null,'','#rep-'+d.rep);render();return}
+ if(d.repx){sel.rep=null;sel.rq='';history.replaceState(null,'','#q2-1');render();return}
+ if(d.copy){navigator.clipboard&&navigator.clipboard.writeText(location.origin+location.pathname+'#rep-'+d.copy).then(()=>toast('已複製你的專屬連結'));return}
+ if(d.verify){const o=OFF.find(x=>x.id===d.verify);sel.pre=o;goKey('4-1');const n=$('#ap-n'),c=$('#ap-c');if(n)n.value=o.n;if(c&&o.c&&o.c!=='*')c.value=o.c;return}
  if(d.row){const i=+d.row;if(openRow===i&&$('#drop')){closeDrop();openRow=-1;return}openRow=i;openDrop((i+1)+'. '+ROWS[i][0],ROWS[i][1]);t.querySelector('span').textContent='▾';return}
  if(t.id==='dropx'){closeDrop();openRow=-1;return}
  if(d.flow){sel.flow=+d.flow;render();return}
