@@ -560,7 +560,10 @@
  ],
  "queue": [
   {
-   "todo": "【待創辦人確認】state.json 的 series_c（議員質詢・交通、一天 3 支）和排程指令「B 市政議題定案前不做、每天 2 支」衝突；排程指令更新前照排程做，不做 C 系列"
+   "todo": "12/22 清晨已先發 2 支 C 系列（高雄、台中）：12:00 這趟只做補選 1 支；確認兩支背景音樂；發脆同題貼文。明天起照常 C 2 支＋補選 1 支，換縣市（新北、桃園、臺南、臺北）"
+  },
+  {
+   "todo": "追後續：高雄中山路×凱旋路號誌 10 月是否完工（官方來源），有結果就做後續影片"
   },
   {
    "todo": "【最優先】每天 3 支：C 系列（各縣市議員質詢・交通）2 支＋補選 1 支，照 state.json 的 series_c 做"
@@ -959,6 +962,20 @@
    "d": "2026-12-21",
    "video": "PZfwSdg-mNs",
    "song": "Crystal",
+   "style": "沉穩新聞感",
+   "views": null
+  },
+  {
+   "d": "2026-12-22",
+   "video": "wv8rW5xJY8s",
+   "song": "Subway Dreams",
+   "style": "沉穩新聞感",
+   "views": null
+  },
+  {
+   "d": "2026-12-22",
+   "video": "bHTtgORAGRY",
+   "song": "Alternate",
    "style": "沉穩新聞感",
    "views": null
   }
@@ -1384,6 +1401,46 @@
      }
     ]
    }
+  },
+  {
+   "d": "2026-12-22",
+   "id": "wv8rW5xJY8s",
+   "url": "https://youtube.com/shorts/wv8rW5xJY8s",
+   "series": "C",
+   "topic": "高雄 郭建盟（民）：中山路×凱旋路輕軌號誌連線；交通局答大概10月份一定會完成",
+   "title": "高雄中山路×凱旋路，紅燈等很久？議員 9/22 問了，交通局這樣答｜議員質詢 交通",
+   "style_note": "第 0 秒路名問句＋路口動畫，2 個週期大數字，10 月月曆",
+   "bg": "B",
+   "music": "Subway Dreams",
+   "published": "12/22 清晨公開（創辦人要求立刻補上）",
+   "source": "https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf",
+   "tags": [
+    "議員質詢",
+    "高雄",
+    "交通"
+   ],
+   "views_24h": null,
+   "views_7d": null
+  },
+  {
+   "d": "2026-12-22",
+   "id": "bHTtgORAGRY",
+   "url": "https://youtube.com/shorts/bHTtgORAGRY",
+   "series": "C",
+   "topic": "台中 林孟令（國）：龍井死亡車禍 7→9 件、農路口；交通局答研議、全面普查「好」、沒說日期",
+   "title": "你住台中龍井？死亡車禍半年 9 件，議員 8/24 問交通局怎麼改｜議員質詢 交通",
+   "style_note": "第 0 秒地名問句＋地圖放大，7→9 大數字，農路口動畫",
+   "bg": "B",
+   "music": "Alternate",
+   "published": "12/22 清晨公開（創辦人要求立刻補上）",
+   "source": "https://yishi.tccc.gov.tw/meeting-records/e06f3786-961e-4e3c-a0a4-f00ce8154e92",
+   "tags": [
+    "議員質詢",
+    "台中",
+    "交通"
+   ],
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "articles": [
@@ -1590,7 +1647,7 @@
    "tag": "⚪"
   }
  ],
- "updated": "2026-12-21 12:40",
+ "updated": "2026-12-22",
  "series_c": {
   "name": "C 系列：各縣市議員質詢（先講交通）",
   "set": "創辦人 2026-12-21 定，最優先（同日改：一天 3 支）",
@@ -1607,6 +1664,37 @@
    "臺南市",
    "高雄市"
   ],
-  "done": []
+  "done": [
+   {
+    "d": "2026-12-22",
+    "city": "高雄市",
+    "rep": "郭建盟",
+    "party": "民",
+    "id": "wv8rW5xJY8s",
+    "asked": "2026-09-22",
+    "promise": "中山路、凱旋路大概 2026 年 10 月份完成",
+    "followup": "未查證是否完工"
+   },
+   {
+    "d": "2026-12-22",
+    "city": "臺中市",
+    "rep": "林孟令",
+    "party": "國",
+    "id": "bHTtgORAGRY",
+    "asked": "2026-08-24",
+    "promise": "沒說日期",
+    "followup": "未查證"
+   }
+  ],
+  "how": {
+   "template": "ops/c_template.html（?v=1、?v=2 各一支；setT(t) 逐格截圖）",
+   "taichung": "yishi.tccc.gov.tw/api/ProceedingsBackWeb/FrontDetail?id=<proceedingsId>（參數是 id），清單 FrontList?pageNumber&pageSize=200，要放慢以免 429",
+   "kaohsiung": "cissearch.kcc.gov.tw 議事錄 PDF，用 pdf.js 讀文字",
+   "upload": "標題、說明用 innerText＋InputEvent 寫入；發布前不要用 preview_start 開別頁，會蓋掉上傳頁",
+   "backup": [
+    "高雄 陳麗珍（國）左營大路345巷／372巷行人號誌，年底完成",
+    "台中 朱暖英 南屯新生橋下停車場（2026/8/25）"
+   ]
+  }
  }
 }
