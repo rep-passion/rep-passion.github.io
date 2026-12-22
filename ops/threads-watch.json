@@ -116,6 +116,20 @@
    "series": "D",
    "topic": "圓環：支道停車路口改圓環死傷車禍 −82%（FHWA）",
    "replies_next_day": null
+  },
+  {
+   "d": "2026-12-22",
+   "url": "https://www.threads.com/@rep.passion/post/DhPeZ6On3H7",
+   "series": "C",
+   "topic": "高雄中山路×凱旋路號誌：郭建盟 9/22 質詢、交通局答 10 月完成",
+   "replies_next_day": null
+  },
+  {
+   "d": "2026-12-22",
+   "url": "https://www.threads.com/@rep.passion/post/DhPeo6lHzTD",
+   "series": "C",
+   "topic": "台中龍井死亡車禍 9 件（去年 7 件）：林孟令 8/24 質詢、交通局研議、普查答好未給日期",
+   "replies_next_day": null
   }
  ],
  "actions": [
@@ -437,6 +451,47 @@
    "parent": "https://www.threads.com/@philipsa5/post/DhLZiGBE2Rj",
    "who": "philipsa5",
    "text": "7 個點位寫得很清楚，住附近的人一看就知道是哪幾盞。1999 有回覆大概幾天會派人修嗎？修好後方便的話再更新一次。"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "15:00",
+   "type": "like",
+   "url": "https://www.threads.com/@wenchonglo/post/DhPNuchH9X9",
+   "who": "wenchonglo",
+   "note": "台北中正橋機車道會勘，局處最遲 1 月底定案"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "15:00",
+   "type": "like",
+   "url": "https://www.threads.com/@bbttou/post/DhPQSTpIStl",
+   "who": "bbttou（新北市議員蔡健棠）",
+   "note": "新莊新富三路兩路口號誌 12/25 更新、最晚 12/30"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "15:00",
+   "type": "comment",
+   "url": "https://www.threads.com/@rep.passion/post/DhPfCh_H2cK",
+   "parent": "https://www.threads.com/@bbttou/post/DhPQSTpIStl",
+   "who": "bbttou",
+   "text": "兩個路口改成什麼、什麼時候完成都寫清楚了。新樹路口改成閃黃閃紅之後，走路要過新富三路的人也能按按鈕變紅綠燈嗎？12/30 換好後方便的話再更新一次。"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "15:00",
+   "type": "like",
+   "url": "https://www.threads.com/@kunju.ya/post/DhO0iRpE6hA",
+   "who": "kunju.ya",
+   "note": "鳳山通學區車禍（原想按回覆，點到主貼文）"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "15:00",
+   "type": "like",
+   "url": "https://www.threads.com/@jhihlin127/post/DhPbCeXGI1r",
+   "who": "jhihlin127",
+   "note": "鳳山光復路×裕昌街口陳情號誌"
   }
  ],
  "collected": [
@@ -565,6 +620,15 @@
    "followers": "未讀",
    "limited": false,
    "note": "發 2 則，未海巡（留給 15:00）"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "15:00",
+   "followers": 0,
+   "replies_to_us": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "limited": false,
+   "note": "C 兩則補發；海巡 4 讚 1 留言"
   }
  ],
  "notes": [
@@ -580,6 +644,7 @@
   "12/19 晚：yu__ling790（南投）第二位回我們的民代服務帳號；問「什麼時候施工」的具體問題持續有回覆。下一趟留言先找國民黨、民眾黨或無黨籍的會勘貼文",
   "12/20 晚：搜尋「路燈 改善 議員」最新結果有在地巡視貼文（台中東勢里蔡余祿），比「會勘 議員」（多為選後政論）好用；zhyangchc 尚未回覆",
   "12/21 午：搜尋「路燈 議員」最新多為日文與政論，0 按讚；Threads 發佈要用 find 找「發佈」元素點，座標點擊第一次沒送出",
-  "12/22 午：本趟只發 A、D 兩則；C 兩支（高雄郭建盟、台中林孟令）的同題貼文還沒發，15:00 補"
+  "12/22 午：本趟只發 A、D 兩則；C 兩支（高雄郭建盟、台中林孟令）的同題貼文還沒發，15:00 補",
+  "12/22 15:00：搜尋「路口 改善 議員」最新結果有多筆議員回覆民眾的號誌進度（新北蔡健棠 12/30、台北中正橋 1 月底），好用；12/30 回看蔡健棠是否更新"
  ]
 }
