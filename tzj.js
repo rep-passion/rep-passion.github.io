@@ -26,7 +26,7 @@ window.TZJ={v:1,updated:'2026-12-22',site:'',items:[
 fixes:[
 {id:'fix-roundabout',k:'round',place:'路口改成圓環',cty:'美國',flag:'US',n:'−82%',nt:'死傷車禍',
  q:'支道停車、幹道直衝，撞上就是側撞',how:'改成圓環：每輛車都要先減速、再轉彎進去',eff:'只有支道停車的路口改成圓環，死亡與受傷車禍少 82%；紅綠燈路口改圓環少 78%',
- tw:'農路路口、車不多又常出事的路口',see:'tc-longjing-farm',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/roundabouts',yt:''},
+ tw:'農路路口、車不多又常出事的路口',see:'tc-longjing-farm',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/roundabouts',yt:'fiWnDSNQ8RA'},
 {id:'fix-lpi',k:'walk',place:'行人先走 3–7 秒',cty:'美國',flag:'US',n:'−13%',nt:'人車相撞',
  q:'行人和轉彎車同時綠燈，搶同一個地方',how:'行人先綠燈 3–7 秒，走到路中間，駕駛看得到人',eff:'路口的行人與車輛相撞少 13%',
  tw:'長輩多、右轉車多的路口',see:'kh-zuoying-345',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/leading-pedestrian-interval',yt:''},
