@@ -102,6 +102,20 @@
    "url": "https://www.threads.com/@rep.passion/post/DhMnMyZnyOf",
    "topic": "戶籍在金門、人在台灣，3/13 要回金門投（全縣一選區、2019 投票率 21.21%、2/21）",
    "replies_next_day": null
+  },
+  {
+   "d": "2026-12-22",
+   "url": "https://www.threads.com/@rep.passion/post/DhPYA3Pn4kb",
+   "series": "A",
+   "topic": "臺南第 3 選區（安南、北區、中西區）3/13、11/12 與 12/29 兩條線",
+   "replies_next_day": null
+  },
+  {
+   "d": "2026-12-22",
+   "url": "https://www.threads.com/@rep.passion/post/DhPYHCYH_uL",
+   "series": "D",
+   "topic": "圓環：支道停車路口改圓環死傷車禍 −82%（FHWA）",
+   "replies_next_day": null
   }
  ],
  "actions": [
@@ -544,6 +558,13 @@
    "link_clicks": "讀不到（滿 100 粉絲才開放）",
    "post_views": "讀不到",
    "limited": false
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "12:00",
+   "followers": "未讀",
+   "limited": false,
+   "note": "發 2 則，未海巡（留給 15:00）"
   }
  ],
  "notes": [
@@ -558,6 +579,7 @@
   "2026-12-18：動態頁看到 changyuhsong 對彰化貼文的互動（1 天前）；另有 iPAS 每日一題的排程發布通知與「10 小時前在 Meta 帳號建立新個人檔案」提示，貼文確認發在 @rep.passion",
   "12/19 晚：yu__ling790（南投）第二位回我們的民代服務帳號；問「什麼時候施工」的具體問題持續有回覆。下一趟留言先找國民黨、民眾黨或無黨籍的會勘貼文",
   "12/20 晚：搜尋「路燈 改善 議員」最新結果有在地巡視貼文（台中東勢里蔡余祿），比「會勘 議員」（多為選後政論）好用；zhyangchc 尚未回覆",
-  "12/21 午：搜尋「路燈 議員」最新多為日文與政論，0 按讚；Threads 發佈要用 find 找「發佈」元素點，座標點擊第一次沒送出"
+  "12/21 午：搜尋「路燈 議員」最新多為日文與政論，0 按讚；Threads 發佈要用 find 找「發佈」元素點，座標點擊第一次沒送出",
+  "12/22 午：本趟只發 A、D 兩則；C 兩支（高雄郭建盟、台中林孟令）的同題貼文還沒發，15:00 補"
  ]
 }

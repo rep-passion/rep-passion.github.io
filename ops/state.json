@@ -531,6 +531,60 @@
     "profile_link_clicks": "讀不到（滿 100 粉絲才開放）"
    },
    "yt_from_threads": "未讀（Studio 外部來源頁背景載入不出來）"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "12:00",
+   "as_of": "2026-12-22 14:00（Studio 內容清單、成效洞察；網站計數、後端）",
+   "site_visits": 4,
+   "site_note": "12/22 到 14:00 4；12/21 全天 3",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9,
+    "2026-12-18": 4,
+    "2026-12-19": 7,
+    "2026-12-20": 1,
+    "2026-12-21": 3,
+    "2026-12-22": 4
+   },
+   "site_7d": 40,
+   "issues": 2,
+   "me_too": 2,
+   "claimed": 0,
+   "yt_subs": 26,
+   "subs": 26,
+   "yt_28d": "3.0 萬",
+   "yt_48h": 9128,
+   "yt_videos": {
+    "bHTtgORAGRY": 1048,
+    "wv8rW5xJY8s": 502,
+    "PZfwSdg-mNs": 1728,
+    "pc3sHI5U4T8": 2369,
+    "Is49lIXcqAM": 444,
+    "LfeO7YwA9LI": 1922,
+    "SuIdshBqy0A": 1253,
+    "9lrJILFqSj0": 668,
+    "OaaPCjRPY1k": 1268,
+    "XaK7up3GDXE": 4842,
+    "PEEXuSm7_O0": 256,
+    "cwjl6Xsfwj0": 7801,
+    "uSvuSMDTFY4": 2307,
+    "XVMIUHoOV6I": 5930,
+    "JJmv0hn3u94": 1997,
+    "vLlVYyzOZxg": 259
+   },
+   "yt_views_total": 34594,
+   "top_video": {
+    "id": "cwjl6Xsfwj0",
+    "views": 7801
+   },
+   "yt_from_threads": "讀不到（流量來源資料不足）",
+   "gsc": "本趟未讀（時間優先給影片與文章）",
+   "threads": {
+    "followers": "未讀",
+    "limited": false
+   }
   }
  ],
  "topics": [
@@ -556,17 +610,13 @@
   {
    "d": "2026-12-21",
    "t": "A：戶籍在金門、人在台灣 要回金門投（文章＋Shorts B 地圖＋脆）；A 第 2 支：嘉義市東區西區（Shorts C 文件）"
-  }
+  },
+  "A 臺南第 3 選區（安南、北區、中西區）",
+  "D 美國圓環 −82%"
  ],
  "queue": [
   {
    "todo": "【最優先】每天 3 支：C 議員質詢・交通 1 支＋D 工程解法 1 支＋補選 A 1 支；發完同步更新 tzj.js（照 state.json 的 series_c、series_d、tzj 做）"
-  },
-  {
-   "todo": "12/22 當天：C 2 支清晨已發，中午只發 D 1 支＋A 1 支，不再發 C"
-  },
-  {
-   "todo": "12/22 清晨已先發 2 支 C 系列（高雄、台中）：12:00 這趟只做補選 1 支；確認兩支背景音樂；發脆同題貼文。明天起照常 C 2 支＋補選 1 支，換縣市（新北、桃園、臺南、臺北）"
   },
   {
    "todo": "追後續：高雄中山路×凱旋路號誌 10 月是否完工（官方來源），有結果就做後續影片"
@@ -596,7 +646,16 @@
    "todo": "下一題 A：臺南第 3 選區、高雄第 8 選區（你住 X、Y？地名問句＋地圖）；剛搬回老家的人"
   },
   {
-   "todo": "22:00：確認 PZfwSdg-mNs 19:00 公開；脆海巡（追蹤名單，搜尋結果多為日文）；#p6-3 收錄"
+   "todo": "15:00：脆貼 C 兩支同題（高雄郭建盟、台中林孟令，不放網址，可標記一次）；海巡"
+  },
+  {
+   "todo": "12/23 12:00：確認 fiWnDSNQ8RA 19:00 已公開、音軌在；比 A 臺南（地名＋地圖）與 D 圓環 24h"
+  },
+  {
+   "todo": "Search Console 本趟沒讀，下一趟補讀各篇曝光；雲林第 2、嘉義縣第 1 索引檢查"
+  },
+  {
+   "todo": "左營大路 345 巷行人號誌 12/31 到期：12/29 起每天查"
   }
  ],
  "blocked_on_user": [
@@ -886,16 +945,39 @@
    ],
    "fix": "",
    "q": ""
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "12:00",
+   "done": [
+    "讀 RULES（第二趟改 15:00）",
+    "量：網站 12/21 3、12/22 到 14:00 4；題數 2、我也是 2、認領 0；訂閱 26；28 天 3.0 萬；48 小時 9,128",
+    "補選：今日無新進度（民進黨協調小組 12/23 首次開會已在時間軸）",
+    "A pFvK8wfaQcg 公開＋Safety Net；D fiWnDSNQ8RA 排定 19:00＋How it Began",
+    "文章：臺南第 3 選區（安南、北區、中西區）",
+    "探逐積：fix-roundabout 加影片；4 題逐題查，無新消息",
+    "脆：貼 1 則（臺南第 3）＋D 1 則"
+   ],
+   "stuck": [
+    "Chrome 的 Studio 上傳頁一開始是別的頻道（糟糕），在 /account 點民代熱忱榜後才對",
+    "本趟比排定晚約 2 小時開始；文章未辯論；Search Console 未讀"
+   ],
+   "next": [
+    "15:00：C 兩支脆貼文、海巡",
+    "12/23：比 A/C/D 24 小時觀看"
+   ],
+   "fix": "前三名都是「你住 X、Y？立委要再投一次」（7,801／5,930／4,842），今天 A 照這個標題。C 兩支清晨發：龍井（地名問句）約 8 小時 1,048、高雄（路名問句）502 → 地名開頭仍較好；A 金門 24h 2,369、嘉義市 24h 約 1,728，地名＋地圖型穩定 1,700 以上。D 第一支用場景問句，明天看它和 A、C 比。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-21",
+  "d": "2026-12-22",
   "slot": "12:00",
   "status": "success",
-  "why": "文章 kinmen-away-vote 上線（SHA 比對一致）；Shorts ① pc3sHI5U4T8 公開＋Universal；② PZfwSdg-mNs 排定 19:00＋Crystal，兩支都看到「編輯的影片正在處理中」",
+  "why": "文章 tainan-3-by-election 上線；A pFvK8wfaQcg 公開＋Safety Net；D fiWnDSNQ8RA 排定 19:00＋How it Began（兩支都看到「編輯的影片正在處理中」）；C 2 支清晨已發；探逐積 tzj.js 更新（fix-roundabout 加影片）",
   "missing": [],
-  "note": "② 19:00 自動公開，22:00 那趟確認"
+  "note": "本趟 13:55 才開始（排程延遲）；15:00 那趟只做脆（C 兩支同題貼文還沒發）"
  },
  "music_used": [
   {
@@ -1009,17 +1091,31 @@
    "song": "Alternate",
    "style": "沉穩新聞感",
    "views": null
+  },
+  {
+   "d": "2026-12-22",
+   "video": "pFvK8wfaQcg",
+   "song": "Safety Net",
+   "style": "沉穩新聞感",
+   "views": null
+  },
+  {
+   "d": "2026-12-22",
+   "video": "fiWnDSNQ8RA",
+   "song": "How it Began",
+   "style": "沉穩新聞感",
+   "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-21",
-  "site_day": 1,
-  "site_day_note": "12/20 全天",
-  "yt_day": "28 天 2.7 萬（約每天 960）",
+  "d": "2026-12-22",
+  "site_day": 3,
+  "site_day_note": "12/21 全天",
+  "yt_day": "28 天 3.0 萬（約每天 1,070）；48 小時 9,128",
   "days_met": 0,
-  "top_video_views": 7609,
+  "top_video_views": 7801,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
-  "first_step": "2/20 題、2/100 我也是（12/21 新增 1 題真實問題）"
+  "first_step": "2/20 題、2/100 我也是"
  },
  "channel": "@rep-passion",
  "shorts": [
@@ -1031,7 +1127,7 @@
    "id": "vLlVYyzOZxg",
    "views_24h": "讀不到（當時未記）",
    "views_7d": null,
-   "views_latest": 258
+   "views_latest": 259
   },
   {
    "d": "2026-12-15",
@@ -1041,7 +1137,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 1986
+   "views_latest": 1997
   },
   {
    "d": "2026-12-16",
@@ -1055,7 +1151,7 @@
    "views_24h": 4614,
    "views_7d": null,
    "views_24h_note": "發布後約 24 小時（12/17 12:08）",
-   "views_latest": 5923
+   "views_latest": 5930
   },
   {
    "d": "2026-12-17",
@@ -1069,7 +1165,7 @@
    "music": "Feels",
    "views_24h": 1947,
    "views_7d": null,
-   "views_latest": 2297,
+   "views_latest": 2307,
    "views_3h": 699
   },
   {
@@ -1084,7 +1180,7 @@
    "published": "約 12:19",
    "views_24h": 3686,
    "views_7d": null,
-   "views_latest": 7609,
+   "views_latest": 7801,
    "views_10h": 1885
   },
   {
@@ -1142,7 +1238,7 @@
     ]
    },
    "views_11h": 1684,
-   "views_latest": 4658
+   "views_latest": 4842
   },
   {
    "d": "2026-12-18",
@@ -1183,7 +1279,7 @@
     ]
    },
    "views_4h": 642,
-   "views_latest": 1247,
+   "views_latest": 1268,
    "views_24h_note": "約 14 小時 1,082"
   },
   {
@@ -1224,7 +1320,7 @@
      }
     ]
    },
-   "views_latest": 667,
+   "views_latest": 668,
    "views_21h": 488
   },
   {
@@ -1265,7 +1361,7 @@
      }
     ]
    },
-   "views_latest": 1241,
+   "views_latest": 1253,
    "views_12h": 753,
    "views_17h": 1022
   },
@@ -1307,7 +1403,7 @@
      }
     ]
    },
-   "views_latest": 1806,
+   "views_latest": 1922,
    "views_13h": 1552
   },
   {
@@ -1348,7 +1444,7 @@
      }
     ]
    },
-   "views_latest": 282,
+   "views_latest": 444,
    "views_6h": 195,
    "views_17h": 282,
    "avg_pct_17h": "69.5%"
@@ -1371,6 +1467,131 @@
     "2027補選",
     "金門立委"
    ],
+   "views_24h": 2369,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "居住國家本趟未確認"
+     },
+     {
+      "n": 7,
+      "why": "發片後只做音樂與脆，未在 YouTube 停留看同主題影片"
+     }
+    ]
+   },
+   "views_latest": 2369
+  },
+  {
+   "d": "2026-12-21",
+   "id": "PZfwSdg-mNs",
+   "url": "https://youtube.com/shorts/PZfwSdg-mNs",
+   "series": "A（第 2 支；B 市政議題未在排程定案，照排程規定做 A 另一個選區）",
+   "topic": "這票你投得到嗎？嘉義市東區、西區（全市一選區、12/29 公告、1/4–1/8 登記、3/13 投票、11/12 設籍）",
+   "title": "你住嘉義市東區、西區？立委要再投一次｜嘉義市立委補選 3/13",
+   "style_note": "背景輪測 C 文件證據：補選日程紙本，螢光筆逐列、3/13 紅圈，再接 11/12 設籍卡",
+   "bg": "C",
+   "music": "Crystal",
+   "published": "排定 12/21 19:00 公開",
+   "tags": [
+    "立委補選",
+    "嘉義市",
+    "嘉義市立委",
+    "2027補選",
+    "嘉義東區"
+   ],
+   "views_24h": 1728,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "同上"
+     },
+     {
+      "n": 7,
+      "why": "排定 19:00 公開，22:00 那趟再看"
+     }
+    ]
+   },
+   "views_latest": 1728
+  },
+  {
+   "d": "2026-12-22",
+   "id": "wv8rW5xJY8s",
+   "url": "https://youtube.com/shorts/wv8rW5xJY8s",
+   "series": "C",
+   "topic": "高雄 郭建盟（民）：中山路×凱旋路輕軌號誌連線；交通局答大概10月份一定會完成",
+   "title": "高雄中山路×凱旋路，紅燈等很久？議員 9/22 問了，交通局這樣答｜議員質詢 交通",
+   "style_note": "第 0 秒路名問句＋路口動畫，2 個週期大數字，10 月月曆",
+   "bg": "B",
+   "music": "Subway Dreams",
+   "published": "12/22 清晨公開（創辦人要求立刻補上）",
+   "source": "https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf",
+   "tags": [
+    "議員質詢",
+    "高雄",
+    "交通"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "views_latest": 502
+  },
+  {
+   "d": "2026-12-22",
+   "id": "bHTtgORAGRY",
+   "url": "https://youtube.com/shorts/bHTtgORAGRY",
+   "series": "C",
+   "topic": "台中 林孟令（國）：龍井死亡車禍 7→9 件、農路口；交通局答研議、全面普查「好」、沒說日期",
+   "title": "你住台中龍井？死亡車禍半年 9 件，議員 8/24 問交通局怎麼改｜議員質詢 交通",
+   "style_note": "第 0 秒地名問句＋地圖放大，7→9 大數字，農路口動畫",
+   "bg": "B",
+   "music": "Alternate",
+   "published": "12/22 清晨公開（創辦人要求立刻補上）",
+   "source": "https://yishi.tccc.gov.tw/meeting-records/e06f3786-961e-4e3c-a0a4-f00ce8154e92",
+   "tags": [
+    "議員質詢",
+    "台中",
+    "交通"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "views_latest": 1048
+  },
+  {
+   "d": "2026-12-22",
+   "id": "pFvK8wfaQcg",
+   "url": "https://youtube.com/shorts/pFvK8wfaQcg",
+   "series": "A",
+   "topic": "這票你投得到嗎？臺南第 3 選區＝安南、北區、中西區；3/13；11/12、12/29 兩條線",
+   "title": "你住安南、北區、中西區？立委要再投一次｜臺南第 3 選區補選 3/13",
+   "style_note": "照前三名「你住 X、Y？立委要再投一次」標題；B 深色地圖：臺南全市縮放到 3 區逐一亮起→3/13 卡→兩條線→原因與登記日→片尾",
+   "bg": "B",
+   "music": "Safety Net",
+   "published": "約 14:00 公開",
+   "tags": [
+    "立委補選",
+    "臺南第3選區",
+    "安南區",
+    "中西區",
+    "2027補選"
+   ],
+   "article": "https://rep-passion.github.io/learn/tainan-3-by-election.html",
    "views_24h": null,
    "views_7d": null,
    "check7": {
@@ -1394,23 +1615,25 @@
    }
   },
   {
-   "d": "2026-12-21",
-   "id": "PZfwSdg-mNs",
-   "url": "https://youtube.com/shorts/PZfwSdg-mNs",
-   "series": "A（第 2 支；B 市政議題未在排程定案，照排程規定做 A 另一個選區）",
-   "topic": "這票你投得到嗎？嘉義市東區、西區（全市一選區、12/29 公告、1/4–1/8 登記、3/13 投票、11/12 設籍）",
-   "title": "你住嘉義市東區、西區？立委要再投一次｜嘉義市立委補選 3/13",
-   "style_note": "背景輪測 C 文件證據：補選日程紙本，螢光筆逐列、3/13 紅圈，再接 11/12 設籍卡",
-   "bg": "C",
-   "music": "Crystal",
-   "published": "排定 12/21 19:00 公開",
+   "d": "2026-12-22",
+   "id": "fiWnDSNQ8RA",
+   "url": "https://youtube.com/shorts/fiWnDSNQ8RA",
+   "series": "D",
+   "topic": "美國 FHWA：支道停車路口改圓環 死傷車禍 −82%（紅綠燈路口 −78%）；對上台中龍井農路口",
+   "title": "沒有紅綠燈的路口怎麼不撞？美國改成圓環，死傷車禍少 82%｜工程解法",
+   "style_note": "第 0 秒場景問句＋路口側撞動畫（改造前）→圓環繞行（改造後）→−82% 大數字→台灣哪種路口→片尾留言",
+   "bg": "G 前後對比",
+   "music": "How it Began",
+   "published": "排定 12/22 19:00 公開",
    "tags": [
-    "立委補選",
-    "嘉義市",
-    "嘉義市立委",
-    "2027補選",
-    "嘉義東區"
+    "圓環",
+    "交通安全",
+    "路口改善",
+    "道路設計",
+    "車禍"
    ],
+   "tzj": "fix-roundabout",
+   "source": "https://highways.dot.gov/safety/proven-safety-countermeasures/roundabouts",
    "views_24h": null,
    "views_7d": null,
    "check7": {
@@ -1424,54 +1647,14 @@
     "miss": [
      {
       "n": 4,
-      "why": "同上"
+      "why": "居住國家本趟未確認"
      },
      {
       "n": 7,
-      "why": "排定 19:00 公開，22:00 那趟再看"
+      "why": "排定 19:00 公開，15:00 那趟後再看"
      }
     ]
    }
-  },
-  {
-   "d": "2026-12-22",
-   "id": "wv8rW5xJY8s",
-   "url": "https://youtube.com/shorts/wv8rW5xJY8s",
-   "series": "C",
-   "topic": "高雄 郭建盟（民）：中山路×凱旋路輕軌號誌連線；交通局答大概10月份一定會完成",
-   "title": "高雄中山路×凱旋路，紅燈等很久？議員 9/22 問了，交通局這樣答｜議員質詢 交通",
-   "style_note": "第 0 秒路名問句＋路口動畫，2 個週期大數字，10 月月曆",
-   "bg": "B",
-   "music": "Subway Dreams",
-   "published": "12/22 清晨公開（創辦人要求立刻補上）",
-   "source": "https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf",
-   "tags": [
-    "議員質詢",
-    "高雄",
-    "交通"
-   ],
-   "views_24h": null,
-   "views_7d": null
-  },
-  {
-   "d": "2026-12-22",
-   "id": "bHTtgORAGRY",
-   "url": "https://youtube.com/shorts/bHTtgORAGRY",
-   "series": "C",
-   "topic": "台中 林孟令（國）：龍井死亡車禍 7→9 件、農路口；交通局答研議、全面普查「好」、沒說日期",
-   "title": "你住台中龍井？死亡車禍半年 9 件，議員 8/24 問交通局怎麼改｜議員質詢 交通",
-   "style_note": "第 0 秒地名問句＋地圖放大，7→9 大數字，農路口動畫",
-   "bg": "B",
-   "music": "Alternate",
-   "published": "12/22 清晨公開（創辦人要求立刻補上）",
-   "source": "https://yishi.tccc.gov.tw/meeting-records/e06f3786-961e-4e3c-a0a4-f00ce8154e92",
-   "tags": [
-    "議員質詢",
-    "台中",
-    "交通"
-   ],
-   "views_24h": null,
-   "views_7d": null
   }
  ],
  "articles": [
@@ -1606,6 +1789,27 @@
     "ais": [],
     "rounds": 0,
     "idea": "未辯論：沿用創辦人 12/19 四方辯論定案的 A 系列，本篇換金門（全縣一選區：兩條線合成 11/12 一條）；新事實只用中選會 2019 金門補選得票數一覽表與選罷法",
+    "killed": [],
+    "score": null
+   }
+  },
+  {
+   "d": "2026-12-22",
+   "url": "https://rep-passion.github.io/learn/tainan-3-by-election.html",
+   "series": "A",
+   "topic": "你住安南、北區、中西區？3/13 臺南第 3 選區立委補選怎麼投",
+   "keyword": "臺南第 3 選區 立委補選／安南區 補選",
+   "short": "pFvK8wfaQcg",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-22 發布",
+   "debate": {
+    "d": "2026-12-22",
+    "ais": [],
+    "rounds": 0,
+    "idea": "未辯論：本趟晚 2 小時開始，優先完成 2 支影片與文章；沿用創辦人 12/19 四方辯論定案的 A 系列格式（地名問句＋兩條線），事實只用中選會公告與選罷法",
     "killed": [],
     "score": null
    }
@@ -1748,7 +1952,18 @@
    "荷蘭自行車保護型路口（待查）",
    "凸起式行人穿越道（待查）"
   ],
-  "done": []
+  "done": [
+   {
+    "d": "2026-12-22",
+    "cty": "美國",
+    "fix": "路口改成圓環",
+    "n": "−82%（支道停車路口改圓環，死亡與受傷車禍）；紅綠燈路口 −78%",
+    "by": "FHWA（引 AASHTO HSM 2010）",
+    "id": "fiWnDSNQ8RA",
+    "tzj": "fix-roundabout",
+    "see": "tc-longjing-farm"
+   }
+  ]
  },
  "tzj": {
   "file": "tzj.js",
