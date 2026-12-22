@@ -873,6 +873,19 @@
    ],
    "fix": "",
    "q": ""
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "對話",
+   "done": [
+    "第一支長片公開 z-SefQM6syQ（自訂封面、章節、來源）"
+   ],
+   "stuck": [],
+   "next": [
+    "中午照常 D 1 支＋A 1 支"
+   ],
+   "fix": "",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
@@ -1751,8 +1764,14 @@
   "due_soon": "左營大路 12/31 到期：12/29 起每天查，到期當天做後續"
  },
  "long1": {
-  "title": "你這一票有多重？",
-  "status": "配音與音樂待創辦人選，未上架；不要代為上傳",
-  "preview": "artifact 20adf286-8142-45a0-88b8-f2368554f0d8"
+  "title": "只差 1,138 票｜你這一票有多重？3/13 立委補選",
+  "id": "z-SefQM6syQ",
+  "url": "https://youtu.be/z-SefQM6syQ",
+  "published": "2026-12-22 早上公開（創辦人確認）",
+  "length": "1:44",
+  "voice": "V01 女生自然",
+  "music": "M01 輕快吉他（音量中）",
+  "sound_library": "artifact b86d1e08-0d47-460a-b3a0-20880e2288f6（lib.json 有代號與做法）",
+  "status": "已上架，不要重複上傳；每天記觀看數與留言"
  }
 }
