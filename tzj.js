@@ -1,6 +1,11 @@
 /* 探逐積：各縣市交通題目。每題一個固定 id，之後交通網站直接讀這個檔。
    site 填上交通網站網址後，追蹤頁會自動出現連結。 */
-window.TZJ={v:1,updated:'2026-12-22',site:'',items:[
+window.TZJ={v:1,updated:'2026-12-23',site:'',items:[
+{id:'tp-shilin-crosswalk',c:'臺北市',t:'士林區',place:'西安街、東華路（捷運紅線旁）',kind:'walk',q:'沒有紅綠燈的斑馬線，車都不停',
+ rep:'c9',who:'黃瀞瑩',asked:'2026-05-11',
+ ans:'局長答可以盤點、推動路口改造；交工處長答「一個月內提計畫給議員」。',by:'交通局長 謝銘鴻、交通管制工程處長 張建華',due:'2026-06-11',dueT:'一個月內提計畫（2026/5/11 起算）',
+ log:[['5/11','議員說全市沒有號誌的行人穿越道有 157 處','https://gaz.tcc.gov.tw/pdf/gaz_viewer.html?vol=145&no=08&main=G-BCC775E2A781201E-D&sessionIndex=2']],
+ now:'還沒查到計畫或改善的公開消息',done:'',src:'https://gaz.tcc.gov.tw/pdf/gaz_viewer.html?vol=145&no=08&main=G-BCC775E2A781201E-D&sessionIndex=2',yt:'IjpPD9iiD74'},
 {id:'kh-zhongshan-kaixuan',c:'高雄市',t:'前鎮區',place:'中山三路×凱旋四路',kind:'light',q:'輕軌一過，紅綠燈的連線就亂掉',
  rep:'c337',who:'郭建盟',asked:'2026-09-22',
  ans:'「中山路、凱旋路是最頭痛的路口，我們大概 10 月份一定會完成。」',by:'交通局代理局長 張淑娟',due:'2026-10-31',dueT:'2026 年 10 月',
@@ -24,6 +29,9 @@ window.TZJ={v:1,updated:'2026-12-22',site:'',items:[
 ],
 /* 工程解法：先進國家用道路設計降低傷亡的做法，每筆都要有官方或研究出處 */
 fixes:[
+{id:'fix-refuge-island',k:'walk',place:'斑馬線中間加安全島',cty:'美國',flag:'US',n:'−56%',nt:'行人車禍',
+ q:'馬路太寬，走到一半車就來了',how:'在斑馬線中間設一座凸起的行人庇護島，一次只過一個方向的車流',eff:'設置行人庇護島，行人被撞的車禍少 56%（市區、郊區的多車道道路）',
+ tw:'超過 15 公尺、沒有庇護島的斑馬線',see:'tp-shilin-crosswalk',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/medians-and-pedestrian-refuge-islands-urban-and-suburban-areas',yt:'VO6TfheaXlk'},
 {id:'fix-roundabout',k:'round',place:'路口改成圓環',cty:'美國',flag:'US',n:'−82%',nt:'死傷車禍',
  q:'支道停車、幹道直衝，撞上就是側撞',how:'改成圓環：每輛車都要先減速、再轉彎進去',eff:'只有支道停車的路口改成圓環，死亡與受傷車禍少 82%；紅綠燈路口改圓環少 78%',
  tw:'農路路口、車不多又常出事的路口',see:'tc-longjing-farm',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/roundabouts',yt:'fiWnDSNQ8RA'},
