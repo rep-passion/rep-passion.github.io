@@ -142,6 +142,12 @@
    "url": "https://www.threads.com/@rep.passion/post/DhRx2N0H6kN",
    "topic": "D 行人庇護島 −56%",
    "series": "D"
+  },
+  {
+   "d": "2026-12-23",
+   "url": "https://www.threads.com/@rep.passion/post/DhSDQe-nzPv",
+   "series": "C",
+   "topic": "C 臺北士林北投 沒號誌斑馬線 157 處：黃瀞瑩 5/11 質詢、交工處答一個月內提計畫（未標記：Threads 搜不到本人公開帳號）"
   }
  ],
  "actions": [
@@ -511,6 +517,39 @@
    "type": "like",
    "target": "https://www.threads.com/@drannkao2021/post/DhRve-BmGcV",
    "note": "新竹市停車場整建、路口安全"
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "15:00",
+   "type": "reply",
+   "url": "https://www.threads.com/@rep.passion/post/DhSDdcFH2JX",
+   "parent": "https://www.threads.com/@bbttou/post/DhPgxZ0GvBY",
+   "who": "bbttou",
+   "text": "謝謝您回覆，行人按鈕這點說明得很清楚。12/25 之後我們再來看一次。"
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "15:00",
+   "type": "like",
+   "url": "https://www.threads.com/@jimmychen12/post/DhR5z-aH5if",
+   "who": "jimmychen12",
+   "note": "新莊 新北大道五段 左轉加直行 會勘"
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "15:00",
+   "type": "like",
+   "url": "https://www.threads.com/@pengwintaoyuan/post/DhR8RbFkavU",
+   "who": "pengwintaoyuan",
+   "note": "桃園 路口號誌條件、縮小黃網線"
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "15:00",
+   "type": "like",
+   "url": "https://www.threads.com/@melody_chen_0098/post/DhR-I84gEu3",
+   "who": "melody_chen_0098",
+   "note": "民眾：新北大道七段×雙鳳路134巷右轉塞車"
   }
  ],
  "collected": [
@@ -657,6 +696,16 @@
    "link_clicks": "讀不到（滿 100 粉絲才開放）",
    "limited": false,
    "note": "發 2 則（A、D），海巡 1 讚；C 同題留 15:00"
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "15:00",
+   "followers": 1,
+   "replies_to_us": 1,
+   "reply_from": "bbttou（新北市議員蔡健棠）回我們 12/22 留言：新富三路口行人可按鈕變紅綠燈，最快 12/25 前完成",
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "limited": false,
+   "note": "C 1 則；回覆 1；海巡 3 讚；kunju.ya 追蹤我們"
   }
  ],
  "notes": [
@@ -673,6 +722,7 @@
   "12/20 晚：搜尋「路燈 改善 議員」最新結果有在地巡視貼文（台中東勢里蔡余祿），比「會勘 議員」（多為選後政論）好用；zhyangchc 尚未回覆",
   "12/21 午：搜尋「路燈 議員」最新多為日文與政論，0 按讚；Threads 發佈要用 find 找「發佈」元素點，座標點擊第一次沒送出",
   "12/22 午：本趟只發 A、D 兩則；C 兩支（高雄郭建盟、台中林孟令）的同題貼文還沒發，15:00 補",
-  "12/22 15:00：搜尋「路口 改善 議員」最新結果有多筆議員回覆民眾的號誌進度（新北蔡健棠 12/30、台北中正橋 1 月底），好用；12/30 回看蔡健棠是否更新"
+  "12/22 15:00：搜尋「路口 改善 議員」最新結果有多筆議員回覆民眾的號誌進度（新北蔡健棠 12/30、台北中正橋 1 月底），好用；12/30 回看蔡健棠是否更新",
+  "12/23 15:00：bbttou 12/22 回覆我們（最快 12/25 前完成），12:00 那趟沒看到；動態頁 /activity 要每趟都看。12/26 回看蔡健棠新富三路是否完成"
  ]
 }
