@@ -130,6 +130,18 @@
    "series": "C",
    "topic": "台中龍井死亡車禍 9 件（去年 7 件）：林孟令 8/24 質詢、交通局研議、普查答好未給日期",
    "replies_next_day": null
+  },
+  {
+   "d": "2026-12-23",
+   "url": "https://www.threads.com/@rep.passion/post/DhRxpCwH9Lo",
+   "topic": "A 高雄第 8 選區 兩條線",
+   "series": "A"
+  },
+  {
+   "d": "2026-12-23",
+   "url": "https://www.threads.com/@rep.passion/post/DhRx2N0H6kN",
+   "topic": "D 行人庇護島 −56%",
+   "series": "D"
   }
  ],
  "actions": [
@@ -492,6 +504,13 @@
    "url": "https://www.threads.com/@jhihlin127/post/DhPbCeXGI1r",
    "who": "jhihlin127",
    "note": "鳳山光復路×裕昌街口陳情號誌"
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "12:00",
+   "type": "like",
+   "target": "https://www.threads.com/@drannkao2021/post/DhRve-BmGcV",
+   "note": "新竹市停車場整建、路口安全"
   }
  ],
  "collected": [
@@ -629,6 +648,15 @@
    "link_clicks": "讀不到（滿 100 粉絲才開放）",
    "limited": false,
    "note": "C 兩則補發；海巡 4 讚 1 留言"
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "12:00",
+   "followers": 1,
+   "replies_to_us": 0,
+   "link_clicks": "讀不到（滿 100 粉絲才開放）",
+   "limited": false,
+   "note": "發 2 則（A、D），海巡 1 讚；C 同題留 15:00"
   }
  ],
  "notes": [

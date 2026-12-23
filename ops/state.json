@@ -585,6 +585,74 @@
     "followers": "未讀",
     "limited": false
    }
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "12:00",
+   "as_of": "2026-12-23 12:20（Studio 內容清單與總覽、網站計數、後端）；Search Console 資料到 12/21",
+   "site_visits": 1,
+   "site_note": "12/23 到 12:10 1；12/22 全天 10",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9,
+    "2026-12-18": 4,
+    "2026-12-19": 7,
+    "2026-12-20": 1,
+    "2026-12-21": 3,
+    "2026-12-22": 10,
+    "2026-12-23": 1
+   },
+   "site_7d": 38,
+   "issues": 2,
+   "me_too": 2,
+   "claimed": 0,
+   "yt_subs": 27,
+   "subs": 27,
+   "subs_change": 1,
+   "yt_28d": "3.6 萬",
+   "yt_48h": 9350,
+   "yt_videos": {
+    "fiWnDSNQ8RA": 5,
+    "pFvK8wfaQcg": 1427,
+    "bHTtgORAGRY": 1210,
+    "wv8rW5xJY8s": 625,
+    "PZfwSdg-mNs": 2453,
+    "pc3sHI5U4T8": 3001,
+    "Is49lIXcqAM": 477,
+    "LfeO7YwA9LI": 1935,
+    "SuIdshBqy0A": 1256,
+    "9lrJILFqSj0": 669,
+    "OaaPCjRPY1k": 1275,
+    "XaK7up3GDXE": 4884,
+    "PEEXuSm7_O0": 258,
+    "cwjl6Xsfwj0": 7837,
+    "uSvuSMDTFY4": 2307,
+    "XVMIUHoOV6I": 5931,
+    "JJmv0hn3u94": 2186,
+    "vLlVYyzOZxg": 261
+   },
+   "yt_views_total": 37997,
+   "top_video": {
+    "id": "cwjl6Xsfwj0",
+    "views": 7837
+   },
+   "yt_from_threads": "讀不到（未開流量來源外部頁）",
+   "gsc": {
+    "impressions": 68,
+    "clicks": 0,
+    "pos": 10.1,
+    "data_to": "2026-12-21",
+    "pages": {
+     "learn/taichung-7-by-election.html": 34,
+     "learn/changhua-4-by-election.html": 33,
+     "/": 1
+    }
+   },
+   "threads": {
+    "followers": 1,
+    "limited": false
+   }
   }
  ],
  "topics": [
@@ -643,19 +711,19 @@
    "todo": "補選收錄：候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍"
   },
   {
-   "todo": "下一題 A：臺南第 3 選區、高雄第 8 選區（你住 X、Y？地名問句＋地圖）；剛搬回老家的人"
-  },
-  {
-   "todo": "15:00：脆貼 C 兩支同題（高雄郭建盟、台中林孟令，不放網址，可標記一次）；海巡"
-  },
-  {
-   "todo": "12/23 12:00：確認 fiWnDSNQ8RA 19:00 已公開、音軌在；比 A 臺南（地名＋地圖）與 D 圓環 24h"
-  },
-  {
-   "todo": "Search Console 本趟沒讀，下一趟補讀各篇曝光；雲林第 2、嘉義縣第 1 索引檢查"
-  },
-  {
    "todo": "左營大路 345 巷行人號誌 12/31 到期：12/29 起每天查"
+  },
+  {
+   "todo": "12/23 15:00：確認 IjpPD9iiD74 14:00 已公開；脆貼 C 同題（不放網址，可標記黃瀞瑩公開帳號一次）；下半天海巡"
+  },
+  {
+   "todo": "12/24 12:00：確認 VO6TfheaXlk 19:00 已公開、音軌在；D 圓環 fiWnDSNQ8RA 一天只有 5 次，看 D 第二支是否同樣沒被推"
+  },
+  {
+   "todo": "下一題 A：彰化第 4、雲林第 2 換一種人（剛搬回老家、在外地讀書的大學生）"
+  },
+  {
+   "todo": "脆收錄（#q3-3）本趟沒做，輪國民黨、民進黨、無黨籍候選人本人貼文"
   }
  ],
  "blocked_on_user": [
@@ -986,16 +1054,40 @@
    ],
    "fix": "脆搜尋「路口 改善 議員」比「會勘 議員」更容易找到有日期的進度貼文",
    "q": ""
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "12:00",
+   "done": [
+    "讀 RULES V7.31",
+    "量：網站 12/22 全天 10、12/23 到 12:10 1；題數 2、我也是 2、認領 0；訂閱 27（+1）；28 天 3.6 萬；48 小時 9,350；Search Console 曝光 68、點擊 0（到 12/21）",
+    "補選：今日無新進度（民進黨協調小組 12/23 下午首次開會，已在時間軸）",
+    "A QnBX26GkYDk 公開；C IjpPD9iiD74 14:00；D VO6TfheaXlk 19:00；三支都加音樂",
+    "文章：高雄第 8 選區（旗津、前鎮、小港）",
+    "探逐積：新增 tp-shilin-crosswalk、fix-refuge-island；5 題逐題查，無新消息",
+    "脆：A、D 各 1 則；海巡 1 讚（新竹停車場改善）"
+   ],
+   "stuck": [
+    "Chrome 與內建瀏覽器的 Studio 一開始都在別的頻道（糟糕），用 channel_switcher／account 點民代熱忱榜後才對",
+    "D 第一支 fiWnDSNQ8RA 19 小時只有 4–5 次觀看（平均看完 87%），幾乎沒被推薦",
+    "文章未辯論"
+   ],
+   "next": [
+    "15:00：C 脆貼文、海巡",
+    "12/24：比 A 高雄、C 台北、D 庇護島 24 小時"
+   ],
+   "fix": "24h：A 臺南（地名＋地圖）1,427、C 龍井（地名）1,210、C 高雄（路名）625、D 圓環（場景問句）5。地名開頭最穩；今天 C 改地名開頭（士林、北投），D 改成對上台北議員的同一題並在最後點名台北。看的人建議：C 標題地名要和數字範圍一致（157 是全市）、答覆要寫完整一句，下次照做；「點頭像」是創辦人定的片尾，不改。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-22",
+  "d": "2026-12-23",
   "slot": "12:00",
   "status": "success",
-  "why": "文章 tainan-3-by-election 上線；A pFvK8wfaQcg 公開＋Safety Net；D fiWnDSNQ8RA 排定 19:00＋How it Began（兩支都看到「編輯的影片正在處理中」）；C 2 支清晨已發；探逐積 tzj.js 更新（fix-roundabout 加影片）",
+  "why": "文章 kaohsiung-8-by-election 上線（IndexNow 已送）；A QnBX26GkYDk 公開＋Outer Space；C IjpPD9iiD74 排定 14:00＋Rain Fuse；D VO6TfheaXlk 排定 19:00＋Apprehensive at Best（三支都看到「編輯的影片正在處理中」）；探逐積 tzj.js 新增 1 題、1 筆工程解法",
   "missing": [],
-  "note": "本趟 13:55 才開始（排程延遲）；15:00 那趟只做脆（C 兩支同題貼文還沒發）"
+  "note": "15:00：確認 C 14:00 已公開、脆貼 C 同題（可標記黃瀞瑩一次）、下半天海巡"
  },
  "music_used": [
   {
@@ -1087,51 +1179,72 @@
    "video": "pc3sHI5U4T8",
    "song": "Universal",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 3001
   },
   {
    "d": "2026-12-21",
    "video": "PZfwSdg-mNs",
    "song": "Crystal",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 2453
   },
   {
    "d": "2026-12-22",
    "video": "wv8rW5xJY8s",
    "song": "Subway Dreams",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 625
   },
   {
    "d": "2026-12-22",
    "video": "bHTtgORAGRY",
    "song": "Alternate",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 1210
   },
   {
    "d": "2026-12-22",
    "video": "pFvK8wfaQcg",
    "song": "Safety Net",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 1427
   },
   {
    "d": "2026-12-22",
    "video": "fiWnDSNQ8RA",
    "song": "How it Began",
    "style": "沉穩新聞感",
+   "views": 5
+  },
+  {
+   "d": "2026-12-23",
+   "video": "QnBX26GkYDk",
+   "song": "Outer Space",
+   "style": "沉穩新聞感",
+   "views": null
+  },
+  {
+   "d": "2026-12-23",
+   "video": "IjpPD9iiD74",
+   "song": "Rain Fuse",
+   "style": "沉穩新聞感",
+   "views": null
+  },
+  {
+   "d": "2026-12-23",
+   "video": "VO6TfheaXlk",
+   "song": "Apprehensive at Best",
+   "style": "沉穩新聞感",
    "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-22",
-  "site_day": 3,
-  "site_day_note": "12/21 全天",
-  "yt_day": "28 天 3.0 萬（約每天 1,070）；48 小時 9,128",
+  "d": "2026-12-23",
+  "site_day": 10,
+  "site_day_note": "12/22 全天",
+  "yt_day": "28 天 3.6 萬（約每天 1,290）；48 小時 9,350",
   "days_met": 0,
-  "top_video_views": 7801,
+  "top_video_views": 7837,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "2/20 題、2/100 我也是"
  },
@@ -1145,7 +1258,7 @@
    "id": "vLlVYyzOZxg",
    "views_24h": "讀不到（當時未記）",
    "views_7d": null,
-   "views_latest": 259
+   "views_latest": 261
   },
   {
    "d": "2026-12-15",
@@ -1155,7 +1268,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 1997
+   "views_latest": 2186
   },
   {
    "d": "2026-12-16",
@@ -1169,7 +1282,7 @@
    "views_24h": 4614,
    "views_7d": null,
    "views_24h_note": "發布後約 24 小時（12/17 12:08）",
-   "views_latest": 5930
+   "views_latest": 5931
   },
   {
    "d": "2026-12-17",
@@ -1198,7 +1311,7 @@
    "published": "約 12:19",
    "views_24h": 3686,
    "views_7d": null,
-   "views_latest": 7801,
+   "views_latest": 7837,
    "views_10h": 1885
   },
   {
@@ -1213,7 +1326,7 @@
    "published": "12/17 19:00 已自動公開",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 256,
+   "views_latest": 258,
    "views_3h": 222,
    "views_17h": 248
   },
@@ -1256,7 +1369,7 @@
     ]
    },
    "views_11h": 1684,
-   "views_latest": 4842
+   "views_latest": 4884
   },
   {
    "d": "2026-12-18",
@@ -1297,7 +1410,7 @@
     ]
    },
    "views_4h": 642,
-   "views_latest": 1268,
+   "views_latest": 1275,
    "views_24h_note": "約 14 小時 1,082"
   },
   {
@@ -1338,7 +1451,7 @@
      }
     ]
    },
-   "views_latest": 668,
+   "views_latest": 669,
    "views_21h": 488
   },
   {
@@ -1379,7 +1492,7 @@
      }
     ]
    },
-   "views_latest": 1253,
+   "views_latest": 1256,
    "views_12h": 753,
    "views_17h": 1022
   },
@@ -1421,7 +1534,7 @@
      }
     ]
    },
-   "views_latest": 1922,
+   "views_latest": 1935,
    "views_13h": 1552
   },
   {
@@ -1462,7 +1575,7 @@
      }
     ]
    },
-   "views_latest": 444,
+   "views_latest": 477,
    "views_6h": 195,
    "views_17h": 282,
    "avg_pct_17h": "69.5%"
@@ -1506,7 +1619,7 @@
      }
     ]
    },
-   "views_latest": 2369
+   "views_latest": 3001
   },
   {
    "d": "2026-12-21",
@@ -1547,7 +1660,7 @@
      }
     ]
    },
-   "views_latest": 1728
+   "views_latest": 2453
   },
   {
    "d": "2026-12-22",
@@ -1566,9 +1679,9 @@
     "高雄",
     "交通"
    ],
-   "views_24h": null,
+   "views_24h": 625,
    "views_7d": null,
-   "views_latest": 502
+   "views_latest": 625
   },
   {
    "d": "2026-12-22",
@@ -1587,9 +1700,9 @@
     "台中",
     "交通"
    ],
-   "views_24h": null,
+   "views_24h": 1210,
    "views_7d": null,
-   "views_latest": 1048
+   "views_latest": 1210
   },
   {
    "d": "2026-12-22",
@@ -1610,7 +1723,7 @@
     "2027補選"
    ],
    "article": "https://rep-passion.github.io/learn/tainan-3-by-election.html",
-   "views_24h": null,
+   "views_24h": 1427,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -1630,7 +1743,8 @@
       "why": "發片後只做音樂與脆，未在 YouTube 停留看同主題影片"
      }
     ]
-   }
+   },
+   "views_latest": 1427
   },
   {
    "d": "2026-12-22",
@@ -1652,7 +1766,7 @@
    ],
    "tzj": "fix-roundabout",
    "source": "https://highways.dot.gov/safety/proven-safety-countermeasures/roundabouts",
-   "views_24h": null,
+   "views_24h": 5,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -1672,6 +1786,132 @@
       "why": "排定 19:00 公開，15:00 那趟後再看"
      }
     ]
+   },
+   "views_latest": 5
+  },
+  {
+   "d": "2026-12-23",
+   "id": "QnBX26GkYDk",
+   "url": "https://youtube.com/shorts/QnBX26GkYDk",
+   "series": "A",
+   "topic": "這票你投得到嗎？高雄第 8 選區＝旗津、前鎮、小港；3/13；11/12、12/29 兩條線",
+   "title": "你住前鎮、小港、旗津？立委要再投一次｜高雄第 8 選區補選 3/13",
+   "style_note": "前三名「你住 X、Y？立委要再投一次」；B 深色地圖：高雄縮放到 3 區閃爍→3/13 日曆→兩條線→原因與登記日→片尾",
+   "bg": "B",
+   "music": "Outer Space",
+   "published": "12/23 約 12:20 公開",
+   "tags": [
+    "立委補選",
+    "高雄第8選區",
+    "前鎮區",
+    "小港區",
+    "2027補選"
+   ],
+   "article": "https://rep-passion.github.io/learn/kaohsiung-8-by-election.html",
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "居住國家本趟未確認"
+     },
+     {
+      "n": 7,
+      "why": "發片後做音樂與脆，未在 YouTube 停留看同主題影片"
+     }
+    ]
+   }
+  },
+  {
+   "d": "2026-12-23",
+   "id": "IjpPD9iiD74",
+   "url": "https://youtube.com/shorts/IjpPD9iiD74",
+   "series": "C",
+   "topic": "臺北 黃瀞瑩（眾）2026/5/11：沒有號誌的行人穿越道 157 處、士林北投西安街東華路；交工處長答一個月內提計畫",
+   "title": "你住士林、北投？沒紅綠燈的斑馬線 157 處，議員 5/11 問交通局怎麼改｜議員質詢 交通",
+   "style_note": "第 0 秒地名問句＋台北地圖；157 大數字；斑馬線動畫；答覆卡＋時間卡",
+   "bg": "B",
+   "music": "Rain Fuse",
+   "published": "排定 12/23 14:00 公開",
+   "source": "https://gaz.tcc.gov.tw/pdf/gaz_viewer.html?vol=145&no=08&main=G-BCC775E2A781201E-D&sessionIndex=2",
+   "tags": [
+    "議員質詢",
+    "臺北市",
+    "士林",
+    "北投",
+    "行人安全"
+   ],
+   "tzj": "tp-shilin-crosswalk",
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "居住國家本趟未確認"
+     },
+     {
+      "n": 7,
+      "why": "排定 14:00 公開"
+     }
+    ]
+   }
+  },
+  {
+   "d": "2026-12-23",
+   "id": "VO6TfheaXlk",
+   "url": "https://youtube.com/shorts/VO6TfheaXlk",
+   "series": "D",
+   "topic": "美國 FHWA：行人庇護島 行人車禍 −56%（市區、郊區多車道道路）；對上台北士林斑馬線",
+   "title": "馬路太寬，走到一半車就來？美國中間加安全島，行人車禍少 56%｜工程解法",
+   "style_note": "第 0 秒場景問句＋6 線道斑馬線→改造前（人卡中間）→改造後（中間安全島）→−56%→台北議員也問了→片尾留言",
+   "bg": "G 前後對比",
+   "music": "Apprehensive at Best",
+   "published": "排定 12/23 19:00 公開",
+   "tags": [
+    "行人庇護島",
+    "交通安全",
+    "行人安全",
+    "道路設計",
+    "斑馬線"
+   ],
+   "tzj": "fix-refuge-island",
+   "source": "https://highways.dot.gov/safety/proven-safety-countermeasures/medians-and-pedestrian-refuge-islands-urban-and-suburban-areas",
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "居住國家本趟未確認"
+     },
+     {
+      "n": 7,
+      "why": "排定 19:00 公開"
+     }
+    ]
    }
   }
  ],
@@ -1682,11 +1922,11 @@
    "topic": "臺中第 7 選區立委補選 哪些區要投",
    "keyword": "臺中第 7 選區 立委補選",
    "short": "JJmv0hn3u94",
-   "impr": 27,
+   "impr": 34,
    "clicks": 0,
    "pos": null,
    "tag": "🟡",
-   "read": "2026-12-21（資料到 12/19）"
+   "read": "2026-12-23（資料到 12/21）"
   },
   {
    "d": "2026-12-16",
@@ -1694,11 +1934,11 @@
    "topic": "彰化第 4 選區立委補選 哪些鄉鎮市要投",
    "keyword": "彰化第 4 選區 立委補選",
    "short": "XVMIUHoOV6I",
-   "impr": 20,
+   "impr": 33,
    "clicks": 0,
    "pos": null,
    "tag": "🟡",
-   "read": "2026-12-21（資料到 12/19）"
+   "read": "2026-12-23（資料到 12/21）"
   },
   {
    "d": "2026-12-17",
@@ -1831,6 +2071,28 @@
     "killed": [],
     "score": null
    }
+  },
+  {
+   "d": "2026-12-23",
+   "url": "https://rep-passion.github.io/learn/kaohsiung-8-by-election.html",
+   "series": "A",
+   "topic": "你住前鎮、小港、旗津？3/13 高雄第 8 選區立委補選怎麼投",
+   "keyword": "高雄第 8 選區 立委補選／前鎮 小港 補選",
+   "short": "QnBX26GkYDk",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-23 發布",
+   "indexnow": "2026-12-23",
+   "debate": {
+    "d": "2026-12-23",
+    "ais": [],
+    "rounds": 0,
+    "idea": "未辯論：同系列沿用創辦人 12/19 四方辯論定案的 A 格式（地名問句＋兩條線），選區範圍只用中選會選舉公報",
+    "killed": [],
+    "score": null
+   }
   }
  ],
  "music_missing": 0,
@@ -1939,6 +2201,18 @@
     "promise": "沒說日期",
     "followup": "未查證",
     "tzj": "tc-longjing-farm"
+   },
+   {
+    "d": "2026-12-23",
+    "city": "臺北市",
+    "rep": "黃瀞瑩",
+    "party": "眾",
+    "id": "IjpPD9iiD74",
+    "asked": "2026-05-11",
+    "promise": "交工處長：一個月內提計畫給議員（西安街、東華路、捷運站周邊）",
+    "followup": "未查到公開計畫",
+    "tzj": "tp-shilin-crosswalk",
+    "src": "臺北市議會公報 145 卷 8 期 741–744 頁"
    }
   ],
   "how": {
@@ -1949,7 +2223,8 @@
    "backup": [
     "高雄 陳麗珍（國）左營大路 345、372 巷行人號誌，希望年底完成 → 已在 tzj.js，12/31 前後做最適合",
     "台中 新生橋下停車場（質詢人朱暖英未連任）→ 已在 tzj.js，不急著做影片"
-   ]
+   ],
+   "taipei": "gaz.tcc.gov.tw 公報：/gaz/index.html 各期 -detail.html 列交通部門各組，gaz_viewer.html?vol&no&main&sessionIndex=i 內層 iframe 是 pdf.js，用 PDFViewerApplication.pdfDocument.getTextContent 讀全文（不下載）"
   }
  },
  "series_d": {
@@ -1965,7 +2240,6 @@
    "2＋1 車道中央護欄（瑞典 −77%）",
    "限速 30 區＋減速丘（日本 −28.7%）",
    "四線改三線（美國 FHWA，數字待查）",
-   "行人庇護島（待查）",
    "路口淨空、不停車（待查）",
    "荷蘭自行車保護型路口（待查）",
    "凸起式行人穿越道（待查）"
@@ -1980,6 +2254,16 @@
     "id": "fiWnDSNQ8RA",
     "tzj": "fix-roundabout",
     "see": "tc-longjing-farm"
+   },
+   {
+    "d": "2026-12-23",
+    "cty": "美國",
+    "fix": "斑馬線中間加行人庇護島",
+    "n": "−56%（行人車禍；市區、郊區多車道道路）",
+    "by": "FHWA Proven Safety Countermeasures（引 FHWA-SA-08-011 表 11）",
+    "id": "VO6TfheaXlk",
+    "tzj": "fix-refuge-island",
+    "see": "tp-shilin-crosswalk"
    }
   ]
  },
