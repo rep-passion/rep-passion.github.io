@@ -653,6 +653,82 @@
     "followers": 1,
     "limited": false
    }
+  },
+  {
+   "d": "2026-12-24",
+   "slot": "12:00",
+   "as_of": "2026-12-24 12:30（Studio 內容清單與總覽、網站計數、後端）；Search Console 資料到 12/22",
+   "site_visits": 0,
+   "site_note": "12/24 到 12:10 0；12/23 全天 10",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9,
+    "2026-12-18": 4,
+    "2026-12-19": 7,
+    "2026-12-20": 1,
+    "2026-12-21": 3,
+    "2026-12-22": 10,
+    "2026-12-23": 10,
+    "2026-12-24": 0
+   },
+   "site_7d": 44,
+   "site_prev7d": 16,
+   "issues": 2,
+   "me_too": 2,
+   "claimed": 0,
+   "yt_subs": 28,
+   "subs": 28,
+   "subs_change": 1,
+   "yt_28d": "4.0 萬",
+   "yt_48h": 7859,
+   "yt_videos": {
+    "VO6TfheaXlk": 1169,
+    "IjpPD9iiD74": 956,
+    "QnBX26GkYDk": 1391,
+    "fiWnDSNQ8RA": 7,
+    "pFvK8wfaQcg": 1436,
+    "bHTtgORAGRY": 1216,
+    "wv8rW5xJY8s": 762,
+    "PZfwSdg-mNs": 2685,
+    "pc3sHI5U4T8": 3219,
+    "Is49lIXcqAM": 479,
+    "LfeO7YwA9LI": 1942,
+    "SuIdshBqy0A": 1256,
+    "9lrJILFqSj0": 669,
+    "OaaPCjRPY1k": 1309,
+    "XaK7up3GDXE": 4899,
+    "PEEXuSm7_O0": 258,
+    "cwjl6Xsfwj0": 7942,
+    "uSvuSMDTFY4": 2308,
+    "XVMIUHoOV6I": 5931,
+    "JJmv0hn3u94": 2205,
+    "vLlVYyzOZxg": 264
+   },
+   "yt_views_total": 42303,
+   "top_video": {
+    "id": "cwjl6Xsfwj0",
+    "views": 7942
+   },
+   "yt_from_threads": "未讀",
+   "gsc": {
+    "impressions": 74,
+    "clicks": 0,
+    "pos": 10,
+    "data_to": "2026-12-22",
+    "pages": {
+     "learn/changhua-4-by-election.html": 37,
+     "learn/taichung-7-by-election.html": 36,
+     "/": 1
+    },
+    "indexed": 3,
+    "not_indexed": 0,
+    "index_asof": "2026-12-21"
+   },
+   "threads": {
+    "followers": 1,
+    "limited": false
+   }
   }
  ],
  "topics": [
@@ -684,49 +760,34 @@
  ],
  "queue": [
   {
-   "todo": "【最優先】每天 3 支：C 議員質詢・交通 1 支＋D 工程解法 1 支＋補選 A 1 支；發完同步更新 tzj.js（照 state.json 的 series_c、series_d、tzj 做）"
+   "todo": "每天 1 支：照 C → D → A 輪流。明天 12/25 輪到 C（換縣市、換黨：12/23 臺北眾，候選新北、桃園、臺南；不同黨）"
   },
   {
-   "todo": "追後續：高雄中山路×凱旋路號誌 10 月是否完工（官方來源），有結果就做後續影片"
+   "todo": "左營大路 345 巷行人號誌 12/31 到期：12/29 起每天查；12/31 剛好輪到 C，可做後續"
   },
   {
-   "todo": "雲林第 2 選區文章 0 曝光滿 3 天：Search Console 網址審查、要求建立索引（嘉義縣第 1 明天同樣檢查）"
+   "todo": "12/26：新北蔡健棠（bbttou）12/24 回覆新樹路與新富三街口已改成閃紅＋行人按鈕；新富三路、慈惠街口紅燈秒數調好會再通知——可做 C 後續或加進探逐積（需議會官方出處才算 C）"
   },
   {
-   "todo": "#p6-3 脆收錄今天沒做（候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍）"
+   "todo": "Search Console：只有 3 頁已建立索引（12/21），其他文章 Google 還沒發現；第四十節㗊品 4 頁送完前不按要求建立索引，之後每天送 2 頁：yunlin-2、chiayi-county-1、kinmen-away-vote、tainan-3、kaohsiung-8、taichung-move-can-i-vote、changhua-4-work-away-vote"
+  },
+  {
+   "todo": "IndexNow：tainan-3-by-election.html（12/24 更正）上線後送"
   },
   {
    "todo": "網站「我能不能投」小工具放首頁：先做單機版給創辦人確認（目前只在文章頁）"
   },
   {
-   "todo": "Threads 海巡今天上午 0 則（搜尋結果多為日文），22:00 那趟用追蹤名單做"
+   "todo": "脆收錄（#q3-3）：候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍"
   },
   {
-   "todo": "脆貼文或文章題目：立委補選選務人員怎麼報名（以公所或選委會公告查證）"
+   "todo": "A 下一題（12/27）：彰化第 4 換一種人（剛搬回老家）；字更少、一畫面一句（看的人建議）"
   },
   {
-   "todo": "文章「怎麼跟議員反映問題」往前排：1999、里長、議員服務處各處理什麼"
+   "todo": "其他選區範圍再用中選會第 11 屆選舉公報核對一次（臺南第 3 已發現舊資料錯誤）"
   },
   {
-   "todo": "補選收錄：候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍"
-  },
-  {
-   "todo": "左營大路 345 巷行人號誌 12/31 到期：12/29 起每天查"
-  },
-  {
-   "todo": "12/23 15:00：確認 IjpPD9iiD74 14:00 已公開；脆貼 C 同題（不放網址，可標記黃瀞瑩公開帳號一次）；下半天海巡"
-  },
-  {
-   "todo": "12/24 12:00：確認 VO6TfheaXlk 19:00 已公開、音軌在；D 圓環 fiWnDSNQ8RA 一天只有 5 次，看 D 第二支是否同樣沒被推"
-  },
-  {
-   "todo": "下一題 A：彰化第 4、雲林第 2 換一種人（剛搬回老家、在外地讀書的大學生）"
-  },
-  {
-   "todo": "脆收錄（#q3-3）本趟沒做，輪國民黨、民進黨、無黨籍候選人本人貼文"
-  },
-  {
-   "todo": "12/26：回看新北蔡健棠新富三路口（閃黃閃紅＋行人按鈕，最快 12/25 前）是否完成；有官方或本人更新可做 C 後續"
+   "todo": "本週（12/21–27）已寫 3 篇，SEO 不再寫新文章；下週一起有新事實才寫"
   }
  ],
  "blocked_on_user": [
@@ -1097,16 +1158,39 @@
    ],
    "fix": "議員會在脆回我們的提問並給日期；每趟先看 /activity 再海巡",
    "q": ""
+  },
+  {
+   "d": "2026-12-24",
+   "slot": "12:00",
+   "done": [
+    "讀 RULES（每天 1 支、SEO 第三十八節、第四十節）",
+    "量：網站 12/23 全天 10、12/24 到 12:10 0；題數 2、我也是 2、認領 0；訂閱 28（+1）；28 天 4.0 萬；48 小時 7,859；GSC 曝光 74、點擊 0、排名 10（到 12/22）；已索引 3 頁",
+    "補選：今日無新進度（48 小時內無正式提名；民進黨協調小組 12/23 會議無公開結論）",
+    "發現並更正：臺南第 3 選區＝安南區、北區（中選會第 11 屆選舉公報），舊文與 pFvK8wfaQcg 寫成含中西區；文章、learn/index、首頁、llms.txt、影片標題與說明已改",
+    "A yxoCWhUSc9Y 公開＋Traversing",
+    "探逐積 5 題查無新消息",
+    "脆：A 1 則 DhUUlesn6mg；海巡 0（搜尋結果是警車車禍爭論，不適合）"
+   ],
+   "stuck": [
+    "/activity 看到 1–2 小時前 @rep.passion 與 bbttou、yuencheng1986 的往來，不是這個排程做的（可能是創辦人或其他排程）",
+    "Studio 兩個瀏覽器一開始都在別的頻道（糟糕），用 /account 點民代熱忱榜才對"
+   ],
+   "next": [
+    "12/25 C",
+    "15:00 海巡"
+   ],
+   "fix": "24h：D 庇護島 1,169（D 第一支圓環只有 7，D 對上台灣議員質詢的路口後被推了）、A 高雄 1,391、C 台北 956。A 仍最高；今天 A 用最高的雲林選區＋金門「戶籍在、人在」句型。看的人建議：18 秒字太多，下一支 A 一畫面一句；片尾是創辦人定的不改。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-23",
+  "d": "2026-12-24",
   "slot": "12:00",
   "status": "success",
-  "why": "文章 kaohsiung-8-by-election 上線（IndexNow 已送）；A QnBX26GkYDk 公開＋Outer Space；C IjpPD9iiD74 排定 14:00＋Rain Fuse；D VO6TfheaXlk 排定 19:00＋Apprehensive at Best（三支都看到「編輯的影片正在處理中」）；探逐積 tzj.js 新增 1 題、1 筆工程解法",
+  "why": "A yxoCWhUSc9Y 公開＋Traversing（看到「編輯的影片正在處理中」）；探逐積 5 題逐題查、無新消息，updated 改 12/24；SEO A 類本週已 3 篇不寫，改做事實更正（臺南第 3 選區範圍）",
   "missing": [],
-  "note": "15:00：確認 C 14:00 已公開、脆貼 C 同題（可標記黃瀞瑩一次）、下半天海巡"
+  "note": "15:00：下半天海巡、脆收錄；確認 yxoCWhUSc9Y 音軌"
  },
  "music_used": [
   {
@@ -1114,156 +1198,163 @@
    "video": "vLlVYyzOZxg",
    "song": "Event Departure",
    "style": "氛圍・沉穩",
-   "views": 258
+   "views": 264
   },
   {
    "d": "2026-12-15",
    "video": "JJmv0hn3u94",
    "song": "Away",
    "style": "氛圍・沉穩",
-   "views": 1986
+   "views": 2205
   },
   {
    "d": "2026-12-16",
    "video": "XVMIUHoOV6I",
    "song": "Strange Stuff",
    "style": "氛圍・沉穩",
-   "views": 5923
+   "views": 5931
   },
   {
    "d": "2026-12-17",
    "video": "uSvuSMDTFY4",
    "song": "Feels",
    "style": "氛圍・沉穩",
-   "views": 2297
+   "views": 2308
   },
   {
    "d": "2026-12-17",
    "video": "cwjl6Xsfwj0",
    "song": "Space Walk",
    "style": "氛圍・沉穩",
-   "views": 7609
+   "views": 7942
   },
   {
    "d": "2026-12-17",
    "video": "PEEXuSm7_O0",
    "song": "Under Water",
    "style": "氛圍・沉穩",
-   "views": 256
+   "views": 258
   },
   {
    "d": "2026-12-18",
    "video": "XaK7up3GDXE",
    "song": "Investigations",
    "style": "沉穩新聞感",
-   "views": 4658
+   "views": 4899
   },
   {
    "d": "2026-12-18",
    "video": "OaaPCjRPY1k",
    "song": "Dark Tranquility",
    "style": "沉穩新聞感",
-   "views": 1247
+   "views": 1309
   },
   {
    "d": "2026-12-19",
    "video": "9lrJILFqSj0",
    "song": "Statement",
    "style": "沉穩新聞感",
-   "views": 667
+   "views": 669
   },
   {
    "d": "2026-12-19",
    "video": "SuIdshBqy0A",
    "song": "The Awakening",
    "style": "沉穩新聞感",
-   "views": 1241
+   "views": 1256
   },
   {
    "d": "2026-12-20",
    "video": "LfeO7YwA9LI",
    "song": "Invisible",
    "style": "沉穩新聞感",
-   "views": 1806
+   "views": 1942
   },
   {
    "d": "2026-12-20",
    "video": "Is49lIXcqAM",
    "song": "Brain Trust",
    "style": "沉穩新聞感",
-   "views": 282
+   "views": 479
   },
   {
    "d": "2026-12-21",
    "video": "pc3sHI5U4T8",
    "song": "Universal",
    "style": "沉穩新聞感",
-   "views": 3001
+   "views": 3219
   },
   {
    "d": "2026-12-21",
    "video": "PZfwSdg-mNs",
    "song": "Crystal",
    "style": "沉穩新聞感",
-   "views": 2453
+   "views": 2685
   },
   {
    "d": "2026-12-22",
    "video": "wv8rW5xJY8s",
    "song": "Subway Dreams",
    "style": "沉穩新聞感",
-   "views": 625
+   "views": 762
   },
   {
    "d": "2026-12-22",
    "video": "bHTtgORAGRY",
    "song": "Alternate",
    "style": "沉穩新聞感",
-   "views": 1210
+   "views": 1216
   },
   {
    "d": "2026-12-22",
    "video": "pFvK8wfaQcg",
    "song": "Safety Net",
    "style": "沉穩新聞感",
-   "views": 1427
+   "views": 1436
   },
   {
    "d": "2026-12-22",
    "video": "fiWnDSNQ8RA",
    "song": "How it Began",
    "style": "沉穩新聞感",
-   "views": 5
+   "views": 7
   },
   {
    "d": "2026-12-23",
    "video": "QnBX26GkYDk",
    "song": "Outer Space",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 1391
   },
   {
    "d": "2026-12-23",
    "video": "IjpPD9iiD74",
    "song": "Rain Fuse",
    "style": "沉穩新聞感",
-   "views": null
+   "views": 956
   },
   {
    "d": "2026-12-23",
    "video": "VO6TfheaXlk",
    "song": "Apprehensive at Best",
    "style": "沉穩新聞感",
+   "views": 1169
+  },
+  {
+   "d": "2026-12-24",
+   "video": "yxoCWhUSc9Y",
+   "song": "Traversing",
+   "style": "沉穩新聞感",
    "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-23",
+  "d": "2026-12-24",
   "site_day": 10,
-  "site_day_note": "12/22 全天",
-  "yt_day": "28 天 3.6 萬（約每天 1,290）；48 小時 9,350",
+  "site_day_note": "12/23 全天",
+  "yt_day": "28 天 4.0 萬（約每天 1,430）；48 小時 7,859",
   "days_met": 0,
-  "top_video_views": 7837,
+  "top_video_views": 7942,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "2/20 題、2/100 我也是"
  },
@@ -1700,7 +1791,8 @@
    ],
    "views_24h": 625,
    "views_7d": null,
-   "views_latest": 625
+   "views_latest": 625,
+   "views_48h": 762
   },
   {
    "d": "2026-12-22",
@@ -1721,7 +1813,8 @@
    ],
    "views_24h": 1210,
    "views_7d": null,
-   "views_latest": 1210
+   "views_latest": 1210,
+   "views_48h": 1216
   },
   {
    "d": "2026-12-22",
@@ -1729,7 +1822,7 @@
    "url": "https://youtube.com/shorts/pFvK8wfaQcg",
    "series": "A",
    "topic": "這票你投得到嗎？臺南第 3 選區＝安南、北區、中西區；3/13；11/12、12/29 兩條線",
-   "title": "你住安南、北區、中西區？立委要再投一次｜臺南第 3 選區補選 3/13",
+   "title": "你住安南、北區？立委要再投一次｜臺南第 3 選區補選 3/13",
    "style_note": "照前三名「你住 X、Y？立委要再投一次」標題；B 深色地圖：臺南全市縮放到 3 區逐一亮起→3/13 卡→兩條線→原因與登記日→片尾",
    "bg": "B",
    "music": "Safety Net",
@@ -1763,7 +1856,9 @@
      }
     ]
    },
-   "views_latest": 1427
+   "views_latest": 1427,
+   "views_48h": 1436,
+   "fix_note": "12/24 更正：第 11 屆臺南第 3 選區只有安南區、北區（中西區屬第 5 選區）；標題、說明已改並加更正說明，畫面無法改（不刪片重傳）"
   },
   {
    "d": "2026-12-22",
@@ -1806,7 +1901,8 @@
      }
     ]
    },
-   "views_latest": 5
+   "views_latest": 5,
+   "views_48h": 7
   },
   {
    "d": "2026-12-23",
@@ -1827,7 +1923,7 @@
     "2027補選"
    ],
    "article": "https://rep-passion.github.io/learn/kaohsiung-8-by-election.html",
-   "views_24h": null,
+   "views_24h": 1391,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -1869,7 +1965,7 @@
     "行人安全"
    ],
    "tzj": "tp-shilin-crosswalk",
-   "views_24h": null,
+   "views_24h": 956,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -1911,7 +2007,7 @@
    ],
    "tzj": "fix-refuge-island",
    "source": "https://highways.dot.gov/safety/proven-safety-countermeasures/medians-and-pedestrian-refuge-islands-urban-and-suburban-areas",
-   "views_24h": null,
+   "views_24h": 1169,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -1932,6 +2028,43 @@
      }
     ]
    }
+  },
+  {
+   "d": "2026-12-24",
+   "id": "yxoCWhUSc9Y",
+   "url": "https://youtube.com/shorts/yxoCWhUSc9Y",
+   "series": "A",
+   "topic": "這票你投得到嗎？戶籍在雲林第 2 選區、人在外地讀大學：回戶籍地投（沒有不在籍投票）、20 歲約 2007/3/13 前出生、帶身分證、2/21 前別遷走戶籍",
+   "title": "戶籍在斗六、斗南，人在外地讀大學？3/13 要回雲林投｜雲林第 2 選區補選",
+   "style_note": "前三名（雲林 7,942）同選區＋金門「戶籍在、人在」句型；B 深色地圖：9 鄉鎮市依序亮黃→3/13 日曆→20 歲大數字→兩件事卡→片尾",
+   "bg": "B",
+   "music": "Traversing",
+   "published": "12/24 約 12:25 公開",
+   "tags": [
+    "立委補選",
+    "雲林第2選區",
+    "斗六",
+    "大學生",
+    "回家投票"
+   ],
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後未在平台停留互動 10 分鐘（時間給更正臺南選區錯誤）"
+     }
+    ]
+   },
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "articles": [
@@ -2089,7 +2222,9 @@
     "idea": "未辯論：本趟晚 2 小時開始，優先完成 2 支影片與文章；沿用創辦人 12/19 四方辯論定案的 A 系列格式（地名問句＋兩條線），事實只用中選會公告與選罷法",
     "killed": [],
     "score": null
-   }
+   },
+   "updated": "2026-12-24",
+   "title": "你住安南、北區？3/13 臺南第 3 選區立委補選怎麼投"
   },
   {
    "d": "2026-12-23",
@@ -2181,11 +2316,11 @@
    "tag": "⚪"
   }
  ],
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "series_c": {
   "name": "C 系列：各縣市議員質詢（先講交通）",
   "set": "創辦人 2026-12-21 定；2026-12-22 改：一天 3 支＝C 議員質詢・交通 1 支＋D 工程解法 1 支＋A 補選 1 支（取代「C 2 支」）",
-  "rule": "每天 C 1 支（各縣市議員質詢・交通）。22 縣市輪流（六都先、補選縣市穿插），連續 2 天不同黨。題目只選交通：路口、號誌、人行道、停車、公車、捷運、道路施工。看到「已達每日上傳數量上限」就停，不重試。",
+  "rule": "每天只做 1 支 Short，照 C → D → A 輪流（2026-12-24 起）；輪到 C 的那天做 1 支各縣市議員質詢・交通。22 縣市輪流（六都先、補選縣市穿插），連續 2 支 C 不同縣市、不同黨。題目只選交通。看到「已達每日上傳數量上限」就停，不重試。",
   "source": "只用該縣市議會官方的質詢影片（議會直播／隨選視訊）或議事錄、公報；標題與說明附議會出處與質詢日期。找不到官方出處就換縣市，不用新聞轉述當唯一來源。",
   "neutral": "只講「誰、哪一天、問了哪個路口或哪件事、市府怎麼答、答應什麼時候做」；不評論好壞、不下立場形容詞；各黨輪流，連續 2 天不同黨；不剪接成斷章取義，引用用字幕原話。",
   "format": "開頭用地名問句（例：你常走○○路口？），中間 1 個大數字或 1 張路口位置圖，結尾「這件事後來呢？點頭像，首頁可以追」。每支對應到網站該縣市，之後追市府答應的日期有沒有做到。",
@@ -2244,7 +2379,8 @@
     "台中 新生橋下停車場（質詢人朱暖英未連任）→ 已在 tzj.js，不急著做影片"
    ],
    "taipei": "gaz.tcc.gov.tw 公報：/gaz/index.html 各期 -detail.html 列交通部門各組，gaz_viewer.html?vol&no&main&sessionIndex=i 內層 iframe 是 pdf.js，用 PDFViewerApplication.pdfDocument.getTextContent 讀全文（不下載）"
-  }
+  },
+  "set2": "2026-12-24 創辦人：每天只做 1 支，C → D → A 輪流（取代每天 3 支）"
  },
  "series_d": {
   "name": "D 系列：先進國家用工程解決交通問題",
@@ -2309,5 +2445,14 @@
   "music": "M01 輕快吉他（音量中）",
   "sound_library": "artifact b86d1e08-0d47-460a-b3a0-20880e2288f6（lib.json 有代號與做法）",
   "status": "已上架，不要重複上傳；每天記觀看數與留言"
- }
+ },
+ "seo_edits": [
+  {
+   "d": "2026-12-24",
+   "url": "https://rep-passion.github.io/learn/tainan-3-by-election.html",
+   "w": "事實更正（不受 14 天限制）：臺南第 3 選區＝安南區、北區（中西區屬第 5 選區），標題、描述、答案、結構化資料、來源改用中選會第 11 屆選舉公報",
+   "b": "0 曝光／0 點擊／無排名",
+   "due": "2027-01-07"
+  }
+ ]
 }
