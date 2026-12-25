@@ -729,6 +729,88 @@
     "followers": 1,
     "limited": false
    }
+  },
+  {
+   "d": "2026-12-25",
+   "slot": "12:00",
+   "as_of": "2026-12-25 12:30（Studio 內容清單與總覽，idforbin 帳號；網站計數；後端）；Search Console 讀官方試算表，資料到 12/22",
+   "site_visits": 2,
+   "site_note": "12/25 到 12:15 2；12/24 全天 3",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9,
+    "2026-12-18": 4,
+    "2026-12-19": 7,
+    "2026-12-20": 1,
+    "2026-12-21": 3,
+    "2026-12-22": 10,
+    "2026-12-23": 10,
+    "2026-12-24": 3,
+    "2026-12-25": 2
+   },
+   "site_7d": 38,
+   "site_prev7d": 25,
+   "site_7d_note": "12/18–12/24 對 12/11–12/17（計數 12/15 起才有）",
+   "issues": 2,
+   "me_too": 2,
+   "claimed": 0,
+   "yt_subs": 29,
+   "subs": 29,
+   "subs_change": 1,
+   "yt_28d": "4.4 萬",
+   "yt_48h": "讀不到單一總數（熱門 48h：高雄 1,426、雲林大學生 1,287、庇護島 1,272）",
+   "yt_videos": {
+    "8ZndSwrTSyc": 0,
+    "yxoCWhUSc9Y": 1259,
+    "VO6TfheaXlk": 1267,
+    "IjpPD9iiD74": 1000,
+    "QnBX26GkYDk": 1702,
+    "fiWnDSNQ8RA": 9,
+    "pFvK8wfaQcg": 1454,
+    "bHTtgORAGRY": 1218,
+    "wv8rW5xJY8s": 762,
+    "PZfwSdg-mNs": 2739,
+    "pc3sHI5U4T8": 3272,
+    "Is49lIXcqAM": 479,
+    "LfeO7YwA9LI": 1943,
+    "SuIdshBqy0A": 1256,
+    "9lrJILFqSj0": 669,
+    "OaaPCjRPY1k": 1374,
+    "XaK7up3GDXE": 4899,
+    "PEEXuSm7_O0": 259,
+    "cwjl6Xsfwj0": 7981,
+    "uSvuSMDTFY4": 2308,
+    "XVMIUHoOV6I": 5931,
+    "JJmv0hn3u94": 2207,
+    "vLlVYyzOZxg": 264
+   },
+   "yt_views_total": 44252,
+   "top_video": {
+    "id": "cwjl6Xsfwj0",
+    "views": 7981
+   },
+   "yt_from_threads": "未讀",
+   "gsc": {
+    "impressions": 74,
+    "clicks": 0,
+    "pos": 10,
+    "data_to": "2026-12-22",
+    "src": "SEO 官方資料試算表",
+    "indexed": 3,
+    "sitemap": "等待中，上次讀取：從未",
+    "not_known": 11,
+    "pages": {
+     "learn/changhua-4-by-election.html": 37,
+     "learn/taichung-7-by-election.html": 36,
+     "/": 1
+    }
+   },
+   "threads": {
+    "followers": 1,
+    "recent_views": 1198,
+    "limited": false
+   }
   }
  ],
  "topics": [
@@ -760,7 +842,7 @@
  ],
  "queue": [
   {
-   "todo": "每天 1 支：照 C → D → A 輪流。明天 12/25 輪到 C（換縣市、換黨：12/23 臺北眾，候選新北、桃園、臺南；不同黨）"
+   "todo": "12/26 輪到 D（工程解法）。依第四十三節，12/26 起照創辦人確認過的那一支做法（5 件事、主角阿嬤、hero/reppassion_hero.js.txt）；上傳用 idforbin（內建瀏覽器 authuser=1，/account 點民代熱忱榜，#entity-name 要對）"
   },
   {
    "todo": "左營大路 345 巷行人號誌 12/31 到期：12/29 起每天查；12/31 剛好輪到 C，可做後續"
@@ -769,10 +851,7 @@
    "todo": "12/26：新北蔡健棠（bbttou）12/24 回覆新樹路與新富三街口已改成閃紅＋行人按鈕；新富三路、慈惠街口紅燈秒數調好會再通知——可做 C 後續或加進探逐積（需議會官方出處才算 C）"
   },
   {
-   "todo": "Search Console：只有 3 頁已建立索引（12/21），其他文章 Google 還沒發現；第四十節㗊品 4 頁送完前不按要求建立索引，之後每天送 2 頁：yunlin-2、chiayi-county-1、kinmen-away-vote、tainan-3、kaohsiung-8、taichung-move-can-i-vote、changhua-4-work-away-vote"
-  },
-  {
-   "todo": "IndexNow：tainan-3-by-election.html（12/24 更正）上線後送"
+   "todo": "Search Console：sitemap 顯示「等待中、從未讀取」，11 頁 Google 還不知道（官方試算表 12/25）。每天送 2 頁：12/25 已送 yunlin-2、kaohsiung-8；12/26 送 tainan-3、chiayi-county-1；之後 kinmen-away-vote、taichung-move-can-i-vote、changhua-4-work-away-vote、track.html"
   },
   {
    "todo": "網站「我能不能投」小工具放首頁：先做單機版給創辦人確認（目前只在文章頁）"
@@ -1201,16 +1280,37 @@
    ],
    "fix": "脆海巡用「路口 改善 會勘」最近排序最好找",
    "q": ""
+  },
+  {
+   "d": "2026-12-25",
+   "slot": "12:00",
+   "done": [
+    "讀 RULES（四十三、四十二、四十五節：今天的 C 由對話做好排 20:00；新片用 idforbin 帳號）",
+    "量：網站 12/24 全天 3、12/25 到 12:15 2；題數 2、我也是 2、認領 0；訂閱 29（+1）；28 天 4.4 萬；GSC（官方試算表）曝光 74、點擊 0、排名 10（到 12/22），已索引 3，sitemap 從未讀取",
+    "確認 yxoCWhUSc9Y 音軌 Traversing 在；8ZndSwrTSyc 已排定、音軌在",
+    "補選：新增 12/23 民進黨協調小組首次開會、12/30 中執會正式提名（聯合報）；12/25 就職標成完成；llms.txt 更正臺南第 3 選區標題與「2 區」",
+    "探逐積 5 題查無新消息；kh-zuoying-345 填 yt；updated 12/25",
+    "GSC 要求建立索引 2 頁：yunlin-2、kaohsiung-8",
+    "脆：C 同題 DhW5RgeHzP1（未標記）；海巡 2 讚（jt.tangkh 會勘進度、sjyango 路口反映）；未被限制"
+   ],
+   "stuck": [],
+   "next": [
+    "12/26 D",
+    "12/29 起每天查左營大路",
+    "12/26 回看蔡健棠新富三路"
+   ],
+   "fix": "24h：A 雲林大學生 1,287（看完比例 111.5%，前 10 支第 5）、D 庇護島 1,267、C 台北 1,000；三類差距縮小到 30% 內，C/D 對上具體路口後不輸 A。｜看的人：脆不要用倒數（「剩 6 天」）催，改問「進度如何」；改寫的話不放引號、只有原話才加引號（採用）。片尾「點頭像，首頁可以追」是創辦人定的，不改。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-24",
+  "d": "2026-12-25",
   "slot": "12:00",
   "status": "success",
-  "why": "A yxoCWhUSc9Y 公開＋Traversing（看到「編輯的影片正在處理中」）；探逐積 5 題逐題查、無新消息，updated 改 12/24；SEO A 類本週已 3 篇不寫，改做事實更正（臺南第 3 選區範圍）",
+  "why": "C 8ZndSwrTSyc（創辦人 12/25 對話做、排定 20:00 公開、編輯器看到音訊軌 News Room News）算今天的 1 支；探逐積 5 題逐題查無新消息，kh-zuoying-345 填 yt、updated 12/25；SEO A 類本週已 3 篇不寫，改要求建立索引 2 頁（雲林第 2、高雄第 8）",
   "missing": [],
-  "note": "15:00：下半天海巡、脆收錄；確認 yxoCWhUSc9Y 音軌｜15:00 完成：海巡 4 讚、收錄 0、音軌待確認"
+  "note": "15:00：下半天海巡、收錄；20:00 後確認 8ZndSwrTSyc 已公開（隔天 12:00 開頭）"
  },
  "music_used": [
   {
@@ -1366,15 +1466,22 @@
    "song": "Traversing",
    "style": "沉穩新聞感",
    "views": null
+  },
+  {
+   "d": "2026-12-25",
+   "video": "8ZndSwrTSyc",
+   "song": "News Room News",
+   "style": "沉穩新聞感",
+   "views": 0
   }
  ],
  "gate": {
-  "d": "2026-12-24",
-  "site_day": 10,
-  "site_day_note": "12/23 全天",
-  "yt_day": "28 天 4.0 萬（約每天 1,430）；48 小時 7,859",
+  "d": "2026-12-25",
+  "site_day": 3,
+  "site_day_note": "12/24 全天",
+  "yt_day": "28 天 4.4 萬（約每天 1,570）",
   "days_met": 0,
-  "top_video_views": 7942,
+  "top_video_views": 7981,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "2/20 題、2/100 我也是"
  },
@@ -1388,7 +1495,7 @@
    "id": "vLlVYyzOZxg",
    "views_24h": "讀不到（當時未記）",
    "views_7d": null,
-   "views_latest": 261
+   "views_latest": 264
   },
   {
    "d": "2026-12-15",
@@ -1398,7 +1505,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 2186
+   "views_latest": 2207
   },
   {
    "d": "2026-12-16",
@@ -1426,7 +1533,7 @@
    "music": "Feels",
    "views_24h": 1947,
    "views_7d": null,
-   "views_latest": 2307,
+   "views_latest": 2308,
    "views_3h": 699
   },
   {
@@ -1441,7 +1548,7 @@
    "published": "約 12:19",
    "views_24h": 3686,
    "views_7d": null,
-   "views_latest": 7837,
+   "views_latest": 7981,
    "views_10h": 1885
   },
   {
@@ -1456,7 +1563,7 @@
    "published": "12/17 19:00 已自動公開",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 258,
+   "views_latest": 259,
    "views_3h": 222,
    "views_17h": 248
   },
@@ -1499,7 +1606,7 @@
     ]
    },
    "views_11h": 1684,
-   "views_latest": 4884
+   "views_latest": 4899
   },
   {
    "d": "2026-12-18",
@@ -1540,7 +1647,7 @@
     ]
    },
    "views_4h": 642,
-   "views_latest": 1275,
+   "views_latest": 1374,
    "views_24h_note": "約 14 小時 1,082"
   },
   {
@@ -1664,7 +1771,7 @@
      }
     ]
    },
-   "views_latest": 1935,
+   "views_latest": 1943,
    "views_13h": 1552
   },
   {
@@ -1705,7 +1812,7 @@
      }
     ]
    },
-   "views_latest": 477,
+   "views_latest": 479,
    "views_6h": 195,
    "views_17h": 282,
    "avg_pct_17h": "69.5%"
@@ -1749,7 +1856,7 @@
      }
     ]
    },
-   "views_latest": 3001
+   "views_latest": 3272
   },
   {
    "d": "2026-12-21",
@@ -1790,7 +1897,7 @@
      }
     ]
    },
-   "views_latest": 2453
+   "views_latest": 2739
   },
   {
    "d": "2026-12-22",
@@ -1811,7 +1918,7 @@
    ],
    "views_24h": 625,
    "views_7d": null,
-   "views_latest": 625,
+   "views_latest": 762,
    "views_48h": 762
   },
   {
@@ -1833,7 +1940,7 @@
    ],
    "views_24h": 1210,
    "views_7d": null,
-   "views_latest": 1210,
+   "views_latest": 1218,
    "views_48h": 1216
   },
   {
@@ -1876,7 +1983,7 @@
      }
     ]
    },
-   "views_latest": 1427,
+   "views_latest": 1454,
    "views_48h": 1436,
    "fix_note": "12/24 更正：第 11 屆臺南第 3 選區只有安南區、北區（中西區屬第 5 選區）；標題、說明已改並加更正說明，畫面無法改（不刪片重傳）"
   },
@@ -1921,7 +2028,7 @@
      }
     ]
    },
-   "views_latest": 5,
+   "views_latest": 9,
    "views_48h": 7
   },
   {
@@ -1963,7 +2070,8 @@
       "why": "發片後做音樂與脆，未在 YouTube 停留看同主題影片"
      }
     ]
-   }
+   },
+   "views_latest": 1702
   },
   {
    "d": "2026-12-23",
@@ -2005,7 +2113,8 @@
       "why": "排定 14:00 公開"
      }
     ]
-   }
+   },
+   "views_latest": 1000
   },
   {
    "d": "2026-12-23",
@@ -2047,7 +2156,8 @@
       "why": "排定 19:00 公開"
      }
     ]
-   }
+   },
+   "views_latest": 1267
   },
   {
    "d": "2026-12-24",
@@ -2083,8 +2193,28 @@
      }
     ]
    },
+   "views_24h": 1287,
+   "views_7d": null,
+   "music_confirmed": "2026-12-25 編輯器看到音訊軌（Traversing）",
+   "views_latest": 1259
+  },
+  {
+   "d": "2026-12-25",
+   "id": "8ZndSwrTSyc",
+   "url": "https://youtube.com/shorts/8ZndSwrTSyc",
+   "series": "C",
+   "topic": "高雄 陳麗珍（國）2026/9/22：左營大路 345、372 巷口行人號誌，西北角還缺一桿，交通局代理局長答取得桿位後儘速、希望年底完成",
+   "title": "你常走左營大路？斑馬線、號誌都有，長輩還缺什麼｜議員質詢 交通",
+   "style_note": "創辦人 12/25 對話做（第四十二節 5 件事、主角阿嬤）；排程只記錄",
+   "by": "對話（創辦人確認）",
+   "music": "News Room News（停在 8.9 秒）",
+   "published": "排定 2026-12-25 20:00 公開",
+   "s5": true,
+   "tzj": "kh-zuoying-345",
+   "hero": "hero/reppassion_hero.js.txt",
    "views_24h": null,
-   "views_7d": null
+   "views_7d": null,
+   "views_latest": 0
   }
  ],
  "articles": [
@@ -2336,7 +2466,7 @@
    "tag": "⚪"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "series_c": {
   "name": "C 系列：各縣市議員質詢（先講交通）",
   "set": "創辦人 2026-12-21 定；2026-12-22 改：一天 3 支＝C 議員質詢・交通 1 支＋D 工程解法 1 支＋A 補選 1 支（取代「C 2 支」）",
@@ -2387,6 +2517,18 @@
     "followup": "未查到公開計畫",
     "tzj": "tp-shilin-crosswalk",
     "src": "臺北市議會公報 145 卷 8 期 741–744 頁"
+   },
+   {
+    "d": "2026-12-25",
+    "city": "高雄市",
+    "rep": "陳麗珍",
+    "party": "國",
+    "id": "8ZndSwrTSyc",
+    "asked": "2026-09-22",
+    "promise": "取得桿位後儘速，希望年底能夠完成",
+    "followup": "12/29 起每天查",
+    "tzj": "kh-zuoying-345",
+    "by": "對話做"
    }
   ],
   "how": {
