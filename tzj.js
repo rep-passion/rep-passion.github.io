@@ -1,6 +1,6 @@
 /* 探逐積：各縣市交通題目。每題一個固定 id，之後交通網站直接讀這個檔。
    site 填上交通網站網址後，追蹤頁會自動出現連結。 */
-window.TZJ={v:1,updated:'2026-12-24',site:'',items:[
+window.TZJ={v:1,updated:'2026-12-25',site:'',items:[
 {id:'tp-shilin-crosswalk',c:'臺北市',t:'士林區',place:'西安街、東華路（捷運紅線旁）',kind:'walk',q:'沒有紅綠燈的斑馬線，車都不停',
  rep:'c9',who:'黃瀞瑩',asked:'2026-05-11',
  ans:'局長答可以盤點、推動路口改造；交工處長答「一個月內提計畫給議員」。',by:'交通局長 謝銘鴻、交通管制工程處長 張建華',due:'2026-06-11',dueT:'一個月內提計畫（2026/5/11 起算）',
@@ -15,7 +15,7 @@ window.TZJ={v:1,updated:'2026-12-24',site:'',items:[
  rep:'c314',who:'陳麗珍',asked:'2026-09-22',
  ans:'「如果取得桿位之後會儘速，希望年底能夠完成。」',by:'交通局代理局長 張淑娟',due:'2026-12-31',dueT:'2026 年底',
  log:[['9/22','行人號誌還缺西北角一支桿子','']],
- now:'還沒查到完工消息',done:'',src:'https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf',yt:''},
+ now:'還沒查到完工消息',done:'',src:'https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf',yt:'8ZndSwrTSyc'},
 {id:'tc-longjing-farm',c:'臺中市',t:'龍井區',place:'龍井的農路路口',kind:'crash',q:'半年 9 件死亡車禍，多在農路路口',
  rep:'c187',who:'林孟令',asked:'2026-08-24',
  ans:'可以用紅綠燈以外的交通設施協助，「這我們來研議」。',by:'交通局長 葉昭甫',due:'',dueT:'',
