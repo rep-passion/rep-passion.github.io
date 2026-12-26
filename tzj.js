@@ -1,6 +1,6 @@
 /* 探逐積：各縣市交通題目。每題一個固定 id，之後交通網站直接讀這個檔。
    site 填上交通網站網址後，追蹤頁會自動出現連結。 */
-window.TZJ={v:1,updated:'2026-12-25',site:'',items:[
+window.TZJ={v:1,updated:'2026-12-26',site:'',items:[
 {id:'tp-shilin-crosswalk',c:'臺北市',t:'士林區',place:'西安街、東華路（捷運紅線旁）',kind:'walk',q:'沒有紅綠燈的斑馬線，車都不停',
  rep:'c9',who:'黃瀞瑩',asked:'2026-05-11',
  ans:'局長答可以盤點、推動路口改造；交工處長答「一個月內提計畫給議員」。',by:'交通局長 謝銘鴻、交通管制工程處長 張建華',due:'2026-06-11',dueT:'一個月內提計畫（2026/5/11 起算）',
@@ -29,15 +29,15 @@ window.TZJ={v:1,updated:'2026-12-25',site:'',items:[
 ],
 /* 工程解法：先進國家用道路設計降低傷亡的做法，每筆都要有官方或研究出處 */
 fixes:[
+{id:'fix-lpi',k:'walk',place:'行人先走 3–7 秒',cty:'美國',flag:'US',n:'−13%',nt:'人車相撞',
+ q:'行人和轉彎車同時綠燈，搶同一個地方',how:'行人先綠燈 3–7 秒，走到路中間，駕駛看得到人',eff:'號誌路口的行人與車輛相撞少 13%；只要調整號誌時間時，費用非常低',
+ tw:'長輩多、右轉車多的路口',see:'kh-zuoying-345',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/leading-pedestrian-interval',yt:'_6B9PC91yMA'},
 {id:'fix-refuge-island',k:'walk',place:'斑馬線中間加安全島',cty:'美國',flag:'US',n:'−56%',nt:'行人車禍',
  q:'馬路太寬，走到一半車就來了',how:'在斑馬線中間設一座凸起的行人庇護島，一次只過一個方向的車流',eff:'設置行人庇護島，行人被撞的車禍少 56%（市區、郊區的多車道道路）',
  tw:'超過 15 公尺、沒有庇護島的斑馬線',see:'tp-shilin-crosswalk',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/medians-and-pedestrian-refuge-islands-urban-and-suburban-areas',yt:'VO6TfheaXlk'},
 {id:'fix-roundabout',k:'round',place:'路口改成圓環',cty:'美國',flag:'US',n:'−82%',nt:'死傷車禍',
  q:'支道停車、幹道直衝，撞上就是側撞',how:'改成圓環：每輛車都要先減速、再轉彎進去',eff:'只有支道停車的路口改成圓環，死亡與受傷車禍少 82%；紅綠燈路口改圓環少 78%',
  tw:'農路路口、車不多又常出事的路口',see:'tc-longjing-farm',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/roundabouts',yt:'fiWnDSNQ8RA'},
-{id:'fix-lpi',k:'walk',place:'行人先走 3–7 秒',cty:'美國',flag:'US',n:'−13%',nt:'人車相撞',
- q:'行人和轉彎車同時綠燈，搶同一個地方',how:'行人先綠燈 3–7 秒，走到路中間，駕駛看得到人',eff:'路口的行人與車輛相撞少 13%',
- tw:'長輩多、右轉車多的路口',see:'kh-zuoying-345',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/leading-pedestrian-interval',yt:''},
 {id:'fix-2plus1',k:'rail',place:'中間加一道護欄',cty:'瑞典',flag:'SE',n:'−77%',nt:'死亡人數',
  q:'雙向道超車、跨過中線，正面對撞',how:'2＋1 車道：中間加鋼索護欄，兩邊輪流有超車道',eff:'改成 2＋1 車道的路段，死亡人數少 77%（2009 年評估）',
  tw:'車速快、沒有分隔的省道',see:'',by:'瑞典國家道路與運輸研究院 VTI',src:'https://bransch.trafikverket.se/contentassets/6af107d0cbe94281af73a57b9761c189/16_safety_benefits_vadeby.pdf',yt:''},
