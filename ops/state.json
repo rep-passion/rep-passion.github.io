@@ -811,6 +811,70 @@
     "recent_views": 1198,
     "limited": false
    }
+  },
+  {
+   "d": "2026-12-26",
+   "slot": "12:00",
+   "as_of": "2026-12-26 13:25（Studio 內容清單 idforbin、網站計數、後端）",
+   "site_visits": 5,
+   "site_note": "12/26 到 13:20 5；12/25 全天 9",
+   "site_days": {
+    "2026-12-15": 12,
+    "2026-12-16": 4,
+    "2026-12-17": 9,
+    "2026-12-18": 4,
+    "2026-12-19": 7,
+    "2026-12-20": 1,
+    "2026-12-21": 3,
+    "2026-12-22": 10,
+    "2026-12-23": 10,
+    "2026-12-24": 3,
+    "2026-12-25": 9,
+    "2026-12-26": 5
+   },
+   "site_7d": 43,
+   "site_prev7d": 29,
+   "site_7d_note": "12/19–12/25 對 12/12–12/18（計數 12/15 起）",
+   "issues": 2,
+   "me_too": 2,
+   "claimed": 0,
+   "yt_subs": "未讀",
+   "yt_videos": {
+    "_6B9PC91yMA": 6,
+    "8ZndSwrTSyc": 1259,
+    "yxoCWhUSc9Y": 1429,
+    "VO6TfheaXlk": 1303,
+    "IjpPD9iiD74": 1022,
+    "QnBX26GkYDk": 1846,
+    "fiWnDSNQ8RA": 9,
+    "pFvK8wfaQcg": 1458,
+    "bHTtgORAGRY": 1219,
+    "wv8rW5xJY8s": 764,
+    "PZfwSdg-mNs": 2771,
+    "pc3sHI5U4T8": 3295,
+    "Is49lIXcqAM": 479,
+    "LfeO7YwA9LI": 1946,
+    "SuIdshBqy0A": 1256,
+    "9lrJILFqSj0": 669,
+    "OaaPCjRPY1k": 1619,
+    "XaK7up3GDXE": 4899,
+    "PEEXuSm7_O0": 260,
+    "cwjl6Xsfwj0": 8039,
+    "uSvuSMDTFY4": 2308,
+    "XVMIUHoOV6I": 5931,
+    "JJmv0hn3u94": 2208,
+    "vLlVYyzOZxg": 264
+   },
+   "yt_views_total": 46259,
+   "top_video": {
+    "id": "cwjl6Xsfwj0",
+    "views": 8039
+   },
+   "yt_from_threads": "未讀",
+   "gsc": "本趟未讀（官方試算表 15:30 更新）",
+   "threads": {
+    "followers": 1
+   }
   }
  ],
  "topics": [
@@ -842,7 +906,7 @@
  ],
  "queue": [
   {
-   "todo": "12/26 輪到 D（工程解法）。依第四十三節，12/26 起照創辦人確認過的那一支做法（5 件事、主角阿嬤、hero/reppassion_hero.js.txt）；上傳用 idforbin（內建瀏覽器 authuser=1，/account 點民代熱忱榜，#entity-name 要對）"
+   "todo": "12/27 輪到 A（補選）：彰化第 4 換一種人（剛搬回老家）；字更少、一畫面一句；照第四十二節 5 件事＋阿嬤，idforbin 上傳（Studio 要從頭像選單『切換帳戶』選民代熱忱榜，youtube.com/account 切換不會帶到 Studio）"
   },
   {
    "todo": "左營大路 345 巷行人號誌 12/31 到期：12/29 起每天查；12/31 剛好輪到 C，可做後續"
@@ -860,13 +924,13 @@
    "todo": "脆收錄（#q3-3）：候選人本人談補選的貼文，輪到國民黨、民進黨、無黨籍"
   },
   {
-   "todo": "A 下一題（12/27）：彰化第 4 換一種人（剛搬回老家）；字更少、一畫面一句（看的人建議）"
-  },
-  {
    "todo": "其他選區範圍再用中選會第 11 屆選舉公報核對一次（臺南第 3 已發現舊資料錯誤）"
   },
   {
    "todo": "本週（12/21–27）已寫 3 篇，SEO 不再寫新文章；下週一起有新事實才寫"
+  },
+  {
+   "todo": "_6B9PC91yMA 音樂 Retro 已存（編輯器處理中），15:00 或 12/27 開頭確認音軌在"
   }
  ],
  "blocked_on_user": [
@@ -1318,16 +1382,36 @@
    ],
    "fix": "三重後竹圍街民眾貼文主張「工程配置而非告示牌加取締」，和 D 主軸一致，可當 D 開頭場景參考",
    "q": ""
+  },
+  {
+   "d": "2026-12-26",
+   "slot": "12:00",
+   "done": [
+    "讀 RULES（四十三：民代已確認，12/26 起每天 1 支照 5 件事；四十四：60 分鐘）",
+    "量：網站 12/25 全天 9、12/26 到 13:20 5；7 天 43 對前 7 天 29；題數 2、我也是 2、認領 0；8ZndSwrTSyc 約 17 小時 1,259",
+    "D：行人先走 3–7 秒（FHWA −13%）_6B9PC91yMA，idforbin 上傳、公開、加 Retro 停在約 8.6 秒",
+    "探逐積：fix-lpi 填 yt、移到工程解法第一筆、eff 補『費用非常低』；5 題查無新消息；updated 12/26",
+    "補選：今日無新進度（12/23 協調小組、12/30 中執會已在時間軸）",
+    "脆：DhZlTUTHwlD（D 同題、問句、無網址）"
+   ],
+   "stuck": [],
+   "next": [
+    "12/27 A 彰化第 4 剛搬回老家",
+    "12/29 起每天查左營大路",
+    "15:00 海巡＋收錄＋GSC 送 2 頁"
+   ],
+   "fix": "新風格 C（8ZndSwrTSyc，5 件事＋阿嬤）17 小時 1,259，已接近舊片 48 小時水準；D 今天照同版型做，第 0 秒改成兩個綠燈的矛盾。上傳踩到：youtube.com/account 切到民代熱忱榜後 Studio 仍停在 Bin Chang，要用 Studio 頭像選單『切換帳戶』。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-25",
+  "d": "2026-12-26",
   "slot": "12:00",
   "status": "success",
-  "why": "C 8ZndSwrTSyc（創辦人 12/25 對話做、排定 20:00 公開、編輯器看到音訊軌 News Room News）算今天的 1 支；探逐積 5 題逐題查無新消息，kh-zuoying-345 填 yt、updated 12/25；SEO A 類本週已 3 篇不寫，改要求建立索引 2 頁（雲林第 2、高雄第 8）",
+  "why": "D _6B9PC91yMA 已公開、加音樂 Retro（處理中）；探逐積 fix-lpi 填 yt、updated 12/26、5 題查無新消息；SEO A 類本週已 3 篇，週六不寫；脆發 1 則",
   "missing": [],
-  "note": "15:00：下半天海巡、收錄；20:00 後確認 8ZndSwrTSyc 已公開（隔天 12:00 開頭）｜15:00 已做：海巡 3 讚、收錄 0"
+  "note": "15:00：海巡、收錄、確認音軌、Search Console 送 tainan-3、chiayi-county-1"
  },
  "music_used": [
   {
@@ -1490,15 +1574,22 @@
    "song": "News Room News",
    "style": "沉穩新聞感",
    "views": 0
+  },
+  {
+   "d": "2026-12-26",
+   "video": "_6B9PC91yMA",
+   "song": "Retro",
+   "style": "沉穩",
+   "views": 6
   }
  ],
  "gate": {
-  "d": "2026-12-25",
-  "site_day": 3,
-  "site_day_note": "12/24 全天",
-  "yt_day": "28 天 4.4 萬（約每天 1,570）",
+  "d": "2026-12-26",
+  "site_day": 9,
+  "site_day_note": "12/25 全天",
+  "yt_day": "未讀單日；各支累計 46259",
   "days_met": 0,
-  "top_video_views": 7981,
+  "top_video_views": 8039,
   "target": "網站與 YT 每天各 1,000 連續 7 天，或單片 10,000",
   "first_step": "2/20 題、2/100 我也是"
  },
@@ -1522,7 +1613,7 @@
    "id": "JJmv0hn3u94",
    "views_24h": 1775,
    "views_7d": null,
-   "views_latest": 2207
+   "views_latest": 2208
   },
   {
    "d": "2026-12-16",
@@ -1565,7 +1656,7 @@
    "published": "約 12:19",
    "views_24h": 3686,
    "views_7d": null,
-   "views_latest": 7981,
+   "views_latest": 8039,
    "views_10h": 1885
   },
   {
@@ -1580,7 +1671,7 @@
    "published": "12/17 19:00 已自動公開",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 259,
+   "views_latest": 260,
    "views_3h": 222,
    "views_17h": 248
   },
@@ -1664,7 +1755,7 @@
     ]
    },
    "views_4h": 642,
-   "views_latest": 1374,
+   "views_latest": 1619,
    "views_24h_note": "約 14 小時 1,082"
   },
   {
@@ -1788,7 +1879,7 @@
      }
     ]
    },
-   "views_latest": 1943,
+   "views_latest": 1946,
    "views_13h": 1552
   },
   {
@@ -1873,7 +1964,7 @@
      }
     ]
    },
-   "views_latest": 3272
+   "views_latest": 3295
   },
   {
    "d": "2026-12-21",
@@ -1914,7 +2005,7 @@
      }
     ]
    },
-   "views_latest": 2739
+   "views_latest": 2771
   },
   {
    "d": "2026-12-22",
@@ -1935,7 +2026,7 @@
    ],
    "views_24h": 625,
    "views_7d": null,
-   "views_latest": 762,
+   "views_latest": 764,
    "views_48h": 762
   },
   {
@@ -1957,7 +2048,7 @@
    ],
    "views_24h": 1210,
    "views_7d": null,
-   "views_latest": 1218,
+   "views_latest": 1219,
    "views_48h": 1216
   },
   {
@@ -2000,7 +2091,7 @@
      }
     ]
    },
-   "views_latest": 1454,
+   "views_latest": 1458,
    "views_48h": 1436,
    "fix_note": "12/24 更正：第 11 屆臺南第 3 選區只有安南區、北區（中西區屬第 5 選區）；標題、說明已改並加更正說明，畫面無法改（不刪片重傳）"
   },
@@ -2088,7 +2179,7 @@
      }
     ]
    },
-   "views_latest": 1702
+   "views_latest": 1846
   },
   {
    "d": "2026-12-23",
@@ -2131,7 +2222,7 @@
      }
     ]
    },
-   "views_latest": 1000
+   "views_latest": 1022
   },
   {
    "d": "2026-12-23",
@@ -2174,7 +2265,7 @@
      }
     ]
    },
-   "views_latest": 1267
+   "views_latest": 1303
   },
   {
    "d": "2026-12-24",
@@ -2213,7 +2304,7 @@
    "views_24h": 1287,
    "views_7d": null,
    "music_confirmed": "2026-12-25 編輯器看到音訊軌（Traversing）",
-   "views_latest": 1259
+   "views_latest": 1429
   },
   {
    "d": "2026-12-25",
@@ -2225,13 +2316,47 @@
    "style_note": "創辦人 12/25 對話做（第四十二節 5 件事、主角阿嬤）；排程只記錄",
    "by": "對話（創辦人確認）",
    "music": "News Room News（停在 8.9 秒）",
-   "published": "排定 2026-12-25 20:00 公開",
+   "published": "2026-12-25 15:35 前公開",
    "s5": true,
    "tzj": "kh-zuoying-345",
    "hero": "hero/reppassion_hero.js.txt",
+   "views_24h": 1259,
+   "views_7d": null,
+   "views_latest": 1259
+  },
+  {
+   "d": "2026-12-26",
+   "id": "_6B9PC91yMA",
+   "url": "https://youtube.com/shorts/_6B9PC91yMA",
+   "series": "D",
+   "topic": "美國 FHWA：行人先走 3–7 秒（LPI），號誌路口人車相撞 −13%；只調號誌時間費用非常低；對上左營大路 345 巷",
+   "title": "綠燈過馬路，轉彎車也綠燈？美國讓行人先走幾秒，人車相撞少 13%｜工程解法",
+   "style_note": "第四十二節 5 件事、主角阿嬤（rp9 版型改）：0 秒反差『行人綠燈／轉彎車也綠燈？』→美國行人先走 3–7 秒→−13%→第二個答案『不用挖，只改號誌秒數（FHWA：費用非常低）』→留言＋點頭像",
+   "music": "Retro（音樂庫，停在約 8.6 秒）",
+   "published": "2026-12-26 約 13:12 公開（idforbin 上傳）",
+   "tags": [
+    "行人先走",
+    "交通安全",
+    "行人安全",
+    "號誌",
+    "路口改善"
+   ],
+   "tzj": "fix-lpi",
+   "source": "https://highways.dot.gov/safety/proven-safety-countermeasures/leading-pedestrian-interval",
+   "s5": true,
+   "five": {
+    "hero": "阿嬤 rphero",
+    "a1": "−13% 人車相撞",
+    "a2": "不用挖馬路，只改號誌秒數，費用非常低",
+    "end": 2.4,
+    "hook": "行人綠燈、轉彎車也綠燈？",
+    "music_stop": "Studio 編輯器拖到約 8.6 秒，揭曉在 9.0 秒"
+   },
+   "hero": "hero/reppassion_hero.js.txt",
+   "file": "ops/reppassion_D3_lpi.mp4",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 0
+   "views_latest": 6
   }
  ],
  "articles": [
@@ -2483,7 +2608,7 @@
    "tag": "⚪"
   }
  ],
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "series_c": {
   "name": "C 系列：各縣市議員質詢（先講交通）",
   "set": "創辦人 2026-12-21 定；2026-12-22 改：一天 3 支＝C 議員質詢・交通 1 支＋D 工程解法 1 支＋A 補選 1 支（取代「C 2 支」）",
@@ -2598,6 +2723,16 @@
     "id": "VO6TfheaXlk",
     "tzj": "fix-refuge-island",
     "see": "tp-shilin-crosswalk"
+   },
+   {
+    "d": "2026-12-26",
+    "cty": "美國",
+    "fix": "行人先走 3–7 秒（Leading Pedestrian Interval）",
+    "n": "−13%（號誌路口的行人與車輛相撞）",
+    "by": "FHWA Proven Safety Countermeasures（引 FHWA-HRT-18-044）",
+    "id": "_6B9PC91yMA",
+    "tzj": "fix-lpi",
+    "see": "kh-zuoying-345"
    }
   ]
  },
