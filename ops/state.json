@@ -915,7 +915,7 @@
    "todo": "12/26：新北蔡健棠（bbttou）12/24 回覆新樹路與新富三街口已改成閃紅＋行人按鈕；新富三路、慈惠街口紅燈秒數調好會再通知——可做 C 後續或加進探逐積（需議會官方出處才算 C）"
   },
   {
-   "todo": "Search Console：sitemap 顯示「等待中、從未讀取」，11 頁 Google 還不知道（官方試算表 12/25）。每天送 2 頁：12/25 已送 yunlin-2、kaohsiung-8；12/26 送 tainan-3、chiayi-county-1；之後 kinmen-away-vote、taichung-move-can-i-vote、changhua-4-work-away-vote、track.html"
+   "todo": "Search Console：sitemap 顯示「等待中、從未讀取」，11 頁 Google 還不知道（官方試算表 12/25）。每天送 2 頁：12/25 已送 yunlin-2、kaohsiung-8；12/26 送 tainan-3 碰到「超過配額」未成功 → 12/27 中午最先送 tainan-3、chiayi-county-1；之後 kinmen-away-vote、taichung-move-can-i-vote、changhua-4-work-away-vote、track.html"
   },
   {
    "todo": "網站「我能不能投」小工具放首頁：先做單機版給創辦人確認（目前只在文章頁）"
@@ -1402,6 +1402,27 @@
    ],
    "fix": "新風格 C（8ZndSwrTSyc，5 件事＋阿嬤）17 小時 1,259，已接近舊片 48 小時水準；D 今天照同版型做，第 0 秒改成兩個綠燈的矛盾。上傳踩到：youtube.com/account 切到民代熱忱榜後 Studio 仍停在 Bin Chang，要用 Studio 頭像選單『切換帳戶』。",
    "q": ""
+  },
+  {
+   "d": "2026-12-26",
+   "slot": "15:00",
+   "done": [
+    "今天 12:00 已成功（D _6B9PC91yMA），不補跑",
+    "/activity 無新回覆",
+    "海巡 1 讚（臺南柳營出軌後平交道柵欄改手動操作，議員服務處更新）；kuntse_lee 捷運黃線會勘貼文帶競選口號，未按",
+    "收錄 0（『立委補選』最新只有支持者口號、選舉爭議文，無候選人本人談補選）",
+    "脆：粉絲 1、最近瀏覽 1,269；未被限制"
+   ],
+   "stuck": [
+    "Search Console 要求建立索引：tainan-3 顯示『超過配額』（bin@ 當日配額已被其他項目用完），chiayi-county-1 未送"
+   ],
+   "next": [
+    "12/27 A 彰化第 4 剛搬回老家",
+    "12/27 Search Console 先送 tainan-3、chiayi-county-1（中午開工就送，避開配額）",
+    "確認 _6B9PC91yMA 音軌 Retro"
+   ],
+   "fix": "Search Console 配額 bin@ 各項目共用、晚上已用完：送索引排在 12:00 那趟最前面做。『路口 改善 會勘』今天最近排序被警車車禍爭論洗版，『會勘 交通局 議員』比較好用",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
@@ -1411,7 +1432,7 @@
   "status": "success",
   "why": "D _6B9PC91yMA 已公開、加音樂 Retro（處理中）；探逐積 fix-lpi 填 yt、updated 12/26、5 題查無新消息；SEO A 類本週已 3 篇，週六不寫；脆發 1 則",
   "missing": [],
-  "note": "15:00：海巡、收錄、確認音軌、Search Console 送 tainan-3、chiayi-county-1"
+  "note": "15:00：海巡、收錄、確認音軌、Search Console 送 tainan-3、chiayi-county-1｜15:00 已跑：海巡 1 讚、收錄 0、GSC 配額滿未送"
  },
  "music_used": [
   {
