@@ -965,9 +965,6 @@
   },
   {
    "todo": "Search Console 每天 2 頁：12/27 已送 tainan-3、chiayi-county-1；下次 kinmen-away-vote、taichung-move-can-i-vote，再來 changhua-4-work-away-vote、track.html"
-  },
-  {
-   "todo": "sRXUO2euV2g 音樂 Corporate Mellow Groove 已存（處理中），15:00 確認音軌"
   }
  ],
  "blocked_on_user": [
@@ -1481,6 +1478,22 @@
    ],
    "fix": "成效：D _6B9PC91yMA 23 小時 1,683，是新風格 3 支裡最高（C 1,308、A 1,473），第 0 秒用『兩個綠燈』矛盾有效；檢討說要點兩個行政區，今天 A 照做（員林、田中）。下一支 C 改：標題點兩個行政區＋第 0 秒放市府答應的日期。看的人建議：截止日（12/29）放進前 3 秒、一畫面少放日期，下一支 A 照做。",
    "q": ""
+  },
+  {
+   "d": "2026-12-27",
+   "slot": "15:00",
+   "done": [
+    "脆：/activity 無新回覆；海巡 2 讚（樹林佳園路人行道修補完成、六張犁圍籬）；收錄 0；今天的貼文 126 次瀏覽",
+    "sRXUO2euV2g 音樂確認已合進影片；公開約 3 小時 337 次"
+   ],
+   "stuck": [],
+   "next": [
+    "12/28 C（換縣市、換黨）",
+    "12/29 起每天查左營大路；看黃永昌 12/29 會勘結果",
+    "12/30 看新富三路×慈惠街口秒數"
+   ],
+   "fix": "A 剛搬回老家 3 小時 337 次，24 小時數字明天中午再比 A、C、D；下一支 C 標題點兩個行政區、第 0 秒放市府答應的日期。脆：六張犁圍籬貼文只看主文會誤以為是道路施工，看留言才知道是大樓外牆掉落；留言前一定先讀完整串。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
@@ -1490,7 +1503,13 @@
   "status": "success",
   "why": "A sRXUO2euV2g 已公開、加音樂 Corporate Mellow Groove（處理中）；探逐積 updated 已是 12/27、7 題查無新消息；SEO A 類本週已 3 篇，週日不寫，改送 GSC 2 頁；補選時間軸補 12/24 臺南民眾黨；脆發 1 則",
   "missing": [],
-  "note": "15:00：海巡、收錄、確認音軌"
+  "note": "15:00 已做完",
+  "night": {
+   "d": "2026-12-27",
+   "slot": "15:00",
+   "status": "success",
+   "why": "中午已成功；這趟做脆下半天（2 讚、收錄 0）與確認音軌"
+  }
  },
  "music_used": [
   {
@@ -2390,7 +2409,7 @@
    "views_24h": 1287,
    "views_7d": null,
    "music_confirmed": "2026-12-25 編輯器看到音訊軌（Traversing）",
-   "views_latest": 1473
+   "views_latest": 1477
   },
   {
    "d": "2026-12-25",
@@ -2408,7 +2427,7 @@
    "hero": "hero/reppassion_hero.js.txt",
    "views_24h": 1259,
    "views_7d": null,
-   "views_latest": 1308
+   "views_latest": 1313
   },
   {
    "d": "2026-12-26",
@@ -2442,7 +2461,7 @@
    "file": "ops/reppassion_D3_lpi.mp4",
    "views_24h": 1683,
    "views_7d": null,
-   "views_latest": 1683,
+   "views_latest": 1714,
    "music_confirmed": "2026-12-27 內容清單正常"
   },
   {
@@ -2476,7 +2495,8 @@
    "file": "ops/reppassion_A10_ch4_moveback.mp4",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 0
+   "views_latest": 337,
+   "music_confirmed": "2026-12-27 15:45 編輯器確認：音樂已合進影片，約 9.4 秒停、接揭曉音"
   }
  ],
  "articles": [

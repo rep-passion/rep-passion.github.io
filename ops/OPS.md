@@ -1,4 +1,4 @@
-# 民代熱忱榜 每日營運（12:00、22:00；先讀總則 RULES.md）
+# 民代熱忱榜 每日營運（12:00、15:00；先讀總則 RULES.md）
 
 1. 量：GET api 數 issues／votes；Sheet Dashboard 燈號；Search Console；YouTube 觀看。讀不到記「讀不到」。
 2. 改一件事：離流量關最近的一件，先記原數字。
