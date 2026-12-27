@@ -1,6 +1,21 @@
 /* 探逐積：各縣市交通題目。每題一個固定 id，之後交通網站直接讀這個檔。
    site 填上交通網站網址後，追蹤頁會自動出現連結。 */
-window.TZJ={v:1,updated:'2026-12-26',site:'',items:[
+window.TZJ={v:1,updated:'2026-12-27',site:'',items:[
+{id:'ntpc-xinfu3-xinshu',c:'新北市',t:'新莊區',place:'新富三路×新樹路口',kind:'light',via:'th',q:'沒有車要出來，還是一直等紅燈',
+ rep:'c72',who:'蔡健棠',asked:'2026-12-22',
+ ans:'改成閃黃閃紅，再加裝按鈕，行人和工區車要過才變燈。',by:'蔡健棠議員 轉述局處回應',due:'2026-12-25',dueT:'12/25，最晚 12/30',
+ log:[['12/22','議員說局處預計 12/25 完成，最晚 12/30','https://www.threads.com/@bbttou/post/DhUCHNRAYQL'],['12/23','議員回報已改完，按鈕也裝好','https://www.threads.com/@bbttou/post/DhSFhvTCZRh']],
+ now:'',done:'改好了：閃紅＋行人按鈕（議員回報）',src:'https://www.threads.com/@bbttou/post/DhSFhvTCZRh',yt:''},
+{id:'ntpc-xinfu3-cihui',c:'新北市',t:'新莊區',place:'新富三路×慈惠街口',kind:'light',via:'th',q:'紅燈秒數太長，常常空等',
+ rep:'c72',who:'蔡健棠',asked:'2026-12-22',
+ ans:'號誌要留著，會減少等紅燈的秒數。',by:'蔡健棠議員 轉述局處回應',due:'2026-12-30',dueT:'最晚 12/30',
+ log:[['12/22','議員說最晚 12/30 前完成','https://www.threads.com/@bbttou/post/DhUCHNRAYQL'],['12/24','議員說處理完成會再通知','https://www.threads.com/@bbttou/post/DhUCHNRAYQL']],
+ now:'還沒收到完成通知',done:'',src:'https://www.threads.com/@bbttou/post/DhUCHNRAYQL',yt:''},
+{id:'ntpc-minquan-187',c:'新北市',t:'淡水區',place:'民權路、187 巷口',kind:'walk',via:'th',q:'人行道沒有連起來，行人和車擠在一起',
+ rep:'c61',who:'鄭宇恩',asked:'2026-12-17',
+ ans:'把標線型人行道串起來；187 巷口朝行人和車輛分開時間通行規劃。',by:'鄭宇恩議員 會勘後說明',due:'',dueT:'',
+ log:[['12/17','議員和里長找相關單位到現場會勘','https://www.threads.com/@yuencheng1986/post/DhUNiXdBARv'],['12/24','議員說還在追公路局新年度排程，秒數由交通局規劃中','https://www.threads.com/@yuencheng1986/post/DhUNiXdBARv']],
+ now:'還在等公路局的新年度排程',done:'',src:'https://www.threads.com/@yuencheng1986/post/DhUNiXdBARv',yt:''},
 {id:'tp-shilin-crosswalk',c:'臺北市',t:'士林區',place:'西安街、東華路（捷運紅線旁）',kind:'walk',q:'沒有紅綠燈的斑馬線，車都不停',
  rep:'c9',who:'黃瀞瑩',asked:'2026-05-11',
  ans:'局長答可以盤點、推動路口改造；交工處長答「一個月內提計畫給議員」。',by:'交通局長 謝銘鴻、交通管制工程處長 張建華',due:'2026-06-11',dueT:'一個月內提計畫（2026/5/11 起算）',
