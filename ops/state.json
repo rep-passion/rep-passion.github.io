@@ -875,6 +875,42 @@
    "threads": {
     "followers": 1
    }
+  },
+  {
+   "d": "2026-12-27",
+   "slot": "12:00",
+   "as_of": "2026-12-27 約 12:50（Studio 內容清單 idforbin、網站計數、後端）",
+   "site_visits": 1,
+   "site_days": {
+    "2026-12-20": 1,
+    "2026-12-21": 3,
+    "2026-12-22": 10,
+    "2026-12-23": 10,
+    "2026-12-24": 3,
+    "2026-12-25": 9,
+    "2026-12-26": 7,
+    "2026-12-27": 1
+   },
+   "site_7d": 43,
+   "site_prev7d": 36,
+   "site_7d_note": "12/20–12/26 對 12/13–12/19（計數 12/15 起）",
+   "issues": 2,
+   "me_too": 2,
+   "claimed": 0,
+   "yt_subs": 30,
+   "yt_videos": {
+    "_6B9PC91yMA": 1683,
+    "8ZndSwrTSyc": 1308,
+    "yxoCWhUSc9Y": 1473,
+    "VO6TfheaXlk": 1325,
+    "IjpPD9iiD74": 1021,
+    "QnBX26GkYDk": 1911
+   },
+   "yt_from_threads": "未讀",
+   "gsc": "送出索引 tainan-3、chiayi-county-1（12:5x 成功，未超過配額）",
+   "threads": {
+    "followers": 1
+   }
   }
  ],
  "topics": [
@@ -902,20 +938,18 @@
    "t": "A：戶籍在金門、人在台灣 要回金門投（文章＋Shorts B 地圖＋脆）；A 第 2 支：嘉義市東區西區（Shorts C 文件）"
   },
   "A 臺南第 3 選區（安南、北區、中西區）",
-  "D 美國圓環 −82%"
+  "D 美國圓環 −82%",
+  "A 彰化第 4 剛搬回老家（員林、田中）"
  ],
  "queue": [
   {
-   "todo": "12/27 輪到 A（補選）：彰化第 4 換一種人（剛搬回老家）；字更少、一畫面一句；照第四十二節 5 件事＋阿嬤，idforbin 上傳（Studio 要從頭像選單『切換帳戶』選民代熱忱榜，youtube.com/account 切換不會帶到 Studio）"
+   "todo": "12/28 輪到 C（不同縣市、不同黨；上一支 C 高雄國民黨、再上一支臺北民眾黨）；12/29 起每天查左營大路 345；12/31 若到期可做 C 後續"
   },
   {
    "todo": "左營大路 345 巷行人號誌 12/31 到期：12/29 起每天查；12/31 剛好輪到 C，可做後續"
   },
   {
    "todo": "12/26：新北蔡健棠（bbttou）12/24 回覆新樹路與新富三街口已改成閃紅＋行人按鈕；新富三路、慈惠街口紅燈秒數調好會再通知——可做 C 後續或加進探逐積（需議會官方出處才算 C）"
-  },
-  {
-   "todo": "Search Console：sitemap 顯示「等待中、從未讀取」，11 頁 Google 還不知道（官方試算表 12/25）。每天送 2 頁：12/25 已送 yunlin-2、kaohsiung-8；12/26 送 tainan-3 碰到「超過配額」未成功 → 12/27 中午最先送 tainan-3、chiayi-county-1；之後 kinmen-away-vote、taichung-move-can-i-vote、changhua-4-work-away-vote、track.html"
   },
   {
    "todo": "網站「我能不能投」小工具放首頁：先做單機版給創辦人確認（目前只在文章頁）"
@@ -930,7 +964,10 @@
    "todo": "本週（12/21–27）已寫 3 篇，SEO 不再寫新文章；下週一起有新事實才寫"
   },
   {
-   "todo": "_6B9PC91yMA 音樂 Retro 已存（編輯器處理中），15:00 或 12/27 開頭確認音軌在"
+   "todo": "Search Console 每天 2 頁：12/27 已送 tainan-3、chiayi-county-1；下次 kinmen-away-vote、taichung-move-can-i-vote，再來 changhua-4-work-away-vote、track.html"
+  },
+  {
+   "todo": "sRXUO2euV2g 音樂 Corporate Mellow Groove 已存（處理中），15:00 確認音軌"
   }
  ],
  "blocked_on_user": [
@@ -1423,16 +1460,37 @@
    ],
    "fix": "Search Console 配額 bin@ 各項目共用、晚上已用完：送索引排在 12:00 那趟最前面做。『路口 改善 會勘』今天最近排序被警車車禍爭論洗版，『會勘 交通局 議員』比較好用",
    "q": ""
+  },
+  {
+   "d": "2026-12-27",
+   "slot": "12:00",
+   "done": [
+    "讀 RULES（四十八：先讀 loop.json；四十九：多寫有沒有人或智能體找來）；loop.json reppassion 12/27 rev next＝標題和第 0 秒都點兩個行政區",
+    "量：網站 7 天 43 對前 7 天 36；12/26 全天 7；題數 2、我也是 2、認領 0；訂閱 30；_6B9PC91yMA 約 23 小時 1,683",
+    "A：剛搬回員林、田中老家 sRXUO2euV2g，idforbin 上傳、公開、加 Corporate Mellow Groove 停在約 9.2 秒（Business As Usual 中段有空段，捨棄改用）",
+    "探逐積：updated 已是 12/27（創辦人 08:38 加新北 3 題）；7 題未完成逐題查，無新消息",
+    "補選：時間軸補 12/24 臺南第 3 民眾黨楊家宜表態（中央社）；12/29 選舉公告、12/30 民進黨中執會已在時間軸",
+    "SEO：本週已 3 篇不寫；GSC 送 tainan-3、chiayi-county-1 成功",
+    "脆：DhcHOgLnxzn（A 同題、問句、無網址）"
+   ],
+   "stuck": [],
+   "next": [
+    "12/28 C（換縣市、換黨）",
+    "15:00 海巡＋收錄＋確認音軌",
+    "12/29 起每天查左營大路"
+   ],
+   "fix": "成效：D _6B9PC91yMA 23 小時 1,683，是新風格 3 支裡最高（C 1,308、A 1,473），第 0 秒用『兩個綠燈』矛盾有效；檢討說要點兩個行政區，今天 A 照做（員林、田中）。下一支 C 改：標題點兩個行政區＋第 0 秒放市府答應的日期。看的人建議：截止日（12/29）放進前 3 秒、一畫面少放日期，下一支 A 照做。",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-26",
+  "d": "2026-12-27",
   "slot": "12:00",
   "status": "success",
-  "why": "D _6B9PC91yMA 已公開、加音樂 Retro（處理中）；探逐積 fix-lpi 填 yt、updated 12/26、5 題查無新消息；SEO A 類本週已 3 篇，週六不寫；脆發 1 則",
+  "why": "A sRXUO2euV2g 已公開、加音樂 Corporate Mellow Groove（處理中）；探逐積 updated 已是 12/27、7 題查無新消息；SEO A 類本週已 3 篇，週日不寫，改送 GSC 2 頁；補選時間軸補 12/24 臺南民眾黨；脆發 1 則",
   "missing": [],
-  "note": "15:00：海巡、收錄、確認音軌、Search Console 送 tainan-3、chiayi-county-1｜15:00 已跑：海巡 1 讚、收錄 0、GSC 配額滿未送"
+  "note": "15:00：海巡、收錄、確認音軌"
  },
  "music_used": [
   {
@@ -1601,13 +1659,20 @@
    "video": "_6B9PC91yMA",
    "song": "Retro",
    "style": "沉穩",
-   "views": 6
+   "views": 1683
+  },
+  {
+   "d": "2026-12-27",
+   "video": "sRXUO2euV2g",
+   "song": "Corporate Mellow Groove",
+   "style": "沉穩",
+   "views": null
   }
  ],
  "gate": {
-  "d": "2026-12-26",
-  "site_day": 9,
-  "site_day_note": "12/25 全天",
+  "d": "2026-12-27",
+  "site_day": 7,
+  "site_day_note": "12/26 全天",
   "yt_day": "未讀單日；各支累計 46259",
   "days_met": 0,
   "top_video_views": 8039,
@@ -2200,7 +2265,7 @@
      }
     ]
    },
-   "views_latest": 1846
+   "views_latest": 1911
   },
   {
    "d": "2026-12-23",
@@ -2243,7 +2308,7 @@
      }
     ]
    },
-   "views_latest": 1022
+   "views_latest": 1021
   },
   {
    "d": "2026-12-23",
@@ -2286,7 +2351,7 @@
      }
     ]
    },
-   "views_latest": 1303
+   "views_latest": 1325
   },
   {
    "d": "2026-12-24",
@@ -2325,7 +2390,7 @@
    "views_24h": 1287,
    "views_7d": null,
    "music_confirmed": "2026-12-25 編輯器看到音訊軌（Traversing）",
-   "views_latest": 1429
+   "views_latest": 1473
   },
   {
    "d": "2026-12-25",
@@ -2343,7 +2408,7 @@
    "hero": "hero/reppassion_hero.js.txt",
    "views_24h": 1259,
    "views_7d": null,
-   "views_latest": 1259
+   "views_latest": 1308
   },
   {
    "d": "2026-12-26",
@@ -2375,9 +2440,43 @@
    },
    "hero": "hero/reppassion_hero.js.txt",
    "file": "ops/reppassion_D3_lpi.mp4",
+   "views_24h": 1683,
+   "views_7d": null,
+   "views_latest": 1683,
+   "music_confirmed": "2026-12-27 內容清單正常"
+  },
+  {
+   "d": "2026-12-27",
+   "id": "sRXUO2euV2g",
+   "url": "https://youtube.com/shorts/sRXUO2euV2g",
+   "series": "A",
+   "topic": "這票你投得到嗎？剛搬回彰化第 4 選區老家：外縣市遷回要 11/12 前設籍彰化縣（4 個月算到 3/12）；彰化縣內其他鄉鎮遷回用全縣算，但要 12/29 選舉公告前遷進選區",
+   "title": "剛搬回員林、田中老家，3/13 能投嗎？｜彰化第 4 選區補選",
+   "style_note": "照 12/27 檢討：標題與第 0 秒都點兩個行政區（員林、田中）；第四十二節 5 件事＋阿嬤；0 秒反差『人都住回來了／3/13 卻不能投？』→ 11/12 日曆 → 第二個答案『從彰化市、鹿港搬回用全縣算，能投；但 12/29 前遷進選區』→點頭像",
+   "music": "Corporate Mellow Groove（音樂庫，停在約 9.2 秒，揭曉 9.5 秒）",
+   "published": "2026-12-27 約 12:47 公開（idforbin 上傳）",
+   "tags": [
+    "立委補選",
+    "彰化第4選區",
+    "員林",
+    "田中",
+    "遷戶籍"
+   ],
+   "source": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010",
+   "s5": true,
+   "five": {
+    "hero": "阿嬤 rphero",
+    "a1": "外縣市遷回：11/12 前設籍彰化縣才滿 4 個月",
+    "a2": "彰化縣內遷回用全縣算、能投，但 12/29 選舉公告前要遷進選區",
+    "end": 2.4,
+    "hook": "搬回員林、田中老家，3/13 卻不能投？",
+    "music_stop": "Studio 編輯器拖到約 9.2 秒"
+   },
+   "hero": "hero/reppassion_hero.js.txt",
+   "file": "ops/reppassion_A10_ch4_moveback.mp4",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": 6
+   "views_latest": 0
   }
  ],
  "articles": [
@@ -2629,7 +2728,7 @@
    "tag": "⚪"
   }
  ],
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "series_c": {
   "name": "C 系列：各縣市議員質詢（先講交通）",
   "set": "創辦人 2026-12-21 定；2026-12-22 改：一天 3 支＝C 議員質詢・交通 1 支＋D 工程解法 1 支＋A 補選 1 支（取代「C 2 支」）",
