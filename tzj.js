@@ -1,6 +1,6 @@
 /* 探逐積：各縣市交通題目。每題一個固定 id，之後交通網站直接讀這個檔。
    site 填上交通網站網址後，追蹤頁會自動出現連結。 */
-window.TZJ={v:1,updated:'2026-12-27',site:'',items:[
+window.TZJ={v:1,updated:'2026-12-28',site:'',items:[
 {id:'ntpc-xinfu3-xinshu',c:'新北市',t:'新莊區',place:'新富三路×新樹路口',kind:'light',via:'th',q:'沒有車要出來，還是一直等紅燈',
  rep:'c72',who:'蔡健棠',asked:'2026-12-22',
  ans:'改成閃黃閃紅，再加裝按鈕，行人和工區車要過才變燈。',by:'蔡健棠議員 轉述局處回應',due:'2026-12-25',dueT:'12/25，最晚 12/30',
@@ -31,6 +31,11 @@ window.TZJ={v:1,updated:'2026-12-27',site:'',items:[
  ans:'「如果取得桿位之後會儘速，希望年底能夠完成。」',by:'交通局代理局長 張淑娟',due:'2026-12-31',dueT:'2026 年底',
  log:[['9/22','行人號誌還缺西北角一支桿子','']],
  now:'還沒查到完工消息',done:'',src:'https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf',yt:'8ZndSwrTSyc'},
+{id:'tc-ambulance-sound',c:'臺中市',t:'北區、西屯區',place:'中國醫、臺中榮總周邊路口',kind:'light',q:'救護車來了，前面還是紅燈',
+ rep:'c181',who:'施志昌',asked:'2026-08-25',
+ ans:'「測試完相關的可靠度上來之後，我們當然期待能夠擴大這件事。」',by:'交通局長 葉昭甫',due:'',dueT:'',
+ log:[['7/23','第一階段上線：五權路、中清路、中國醫附設醫院周邊等 33 處路口，聽到警笛聲就讓救護車先過','https://www.rdec.taichung.gov.tw/media/1450261/1150728第726次市政會議紀錄-定稿.pdf'],['8/25','議員要求中山醫、臺中榮總也儘快納入','']],
+ now:'還沒查到擴大到中山醫、臺中榮總的消息',done:'',src:'https://yishi.tccc.gov.tw/meeting-records/56865f23-b2a5-4f0f-8726-c02a6442aa2c',yt:'vqx-MTQKxbc'},
 {id:'tc-longjing-farm',c:'臺中市',t:'龍井區',place:'龍井的農路路口',kind:'crash',q:'半年 9 件死亡車禍，多在農路路口',
  rep:'c187',who:'林孟令',asked:'2026-08-24',
  ans:'可以用紅綠燈以外的交通設施協助，「這我們來研議」。',by:'交通局長 葉昭甫',due:'',dueT:'',
@@ -44,6 +49,9 @@ window.TZJ={v:1,updated:'2026-12-27',site:'',items:[
 ],
 /* 工程解法：先進國家用道路設計降低傷亡的做法，每筆都要有官方或研究出處 */
 fixes:[
+{id:'fix-road-diet',k:'crash',place:'四線道改成三線',cty:'美國',flag:'US',n:'−19～47%',nt:'全部車禍',
+ q:'停在內線等左轉，後面的車急煞、追撞',how:'兩邊各一線直行，中間一線只給左轉，空出來的寬度可做安全島或自行車道',eff:'美國 45 個改造路段：加州與華盛頓州少 19%、愛荷華州少 47%，三州合計少 29%；通常用在每天 2.5 萬輛以下的路',
+ tw:'沒有中央分隔、常有人停下來等左轉的四線道',see:'',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/road-diets-roadway-configuration',yt:'r8ihbbDnRvw'},
 {id:'fix-lpi',k:'walk',place:'行人先走 3–7 秒',cty:'美國',flag:'US',n:'−13%',nt:'人車相撞',
  q:'行人和轉彎車同時綠燈，搶同一個地方',how:'行人先綠燈 3–7 秒，走到路中間，駕駛看得到人',eff:'號誌路口的行人與車輛相撞少 13%；只要調整號誌時間時，費用非常低',
  tw:'長輩多、右轉車多的路口',see:'kh-zuoying-345',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/leading-pedestrian-interval',yt:'_6B9PC91yMA'},
