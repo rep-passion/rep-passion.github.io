@@ -1,6 +1,6 @@
 /* 探逐積：各縣市交通題目。每題一個固定 id，之後交通網站直接讀這個檔。
    site 填上交通網站網址後，追蹤頁會自動出現連結。 */
-window.TZJ={v:1,updated:'2026-12-29',site:'',items:[
+window.TZJ={v:1,updated:'2026-12-30',site:'',items:[
 {id:'ntpc-xinfu3-xinshu',c:'新北市',t:'新莊區',place:'新富三路×新樹路口',kind:'light',via:'th',q:'沒有車要出來，還是一直等紅燈',
  rep:'c72',who:'蔡健棠',asked:'2026-12-22',
  ans:'改成閃黃閃紅，再加裝按鈕，行人和工區車要過才變燈。',by:'蔡健棠議員 轉述局處回應',due:'2026-12-25',dueT:'12/25，最晚 12/30',
@@ -10,7 +10,7 @@ window.TZJ={v:1,updated:'2026-12-29',site:'',items:[
  rep:'c72',who:'蔡健棠',asked:'2026-12-22',
  ans:'號誌要留著，會減少等紅燈的秒數。',by:'蔡健棠議員 轉述局處回應',due:'2026-12-30',dueT:'最晚 12/30',
  log:[['12/22','議員說最晚 12/30 前完成','https://www.threads.com/@bbttou/post/DhUCHNRAYQL'],['12/24','議員說處理完成會再通知','https://www.threads.com/@bbttou/post/DhUCHNRAYQL']],
- now:'還沒收到完成通知',done:'',src:'https://www.threads.com/@bbttou/post/DhUCHNRAYQL',yt:''},
+ now:'12/30 中午還沒看到完成通知',done:'',src:'https://www.threads.com/@bbttou/post/DhUCHNRAYQL',yt:''},
 {id:'ntpc-minquan-187',c:'新北市',t:'淡水區',place:'民權路、187 巷口',kind:'walk',via:'th',q:'人行道沒有連起來，行人和車擠在一起',
  rep:'c61',who:'鄭宇恩',asked:'2026-12-17',
  ans:'把標線型人行道串起來；187 巷口朝行人和車輛分開時間通行規劃。',by:'鄭宇恩議員 會勘後說明',due:'',dueT:'',
@@ -21,6 +21,11 @@ window.TZJ={v:1,updated:'2026-12-29',site:'',items:[
  ans:'局長答可以盤點、推動路口改造；交工處長答「一個月內提計畫給議員」。',by:'交通局長 謝銘鴻、交通管制工程處長 張建華',due:'2026-06-11',dueT:'一個月內提計畫（2026/5/11 起算）',
  log:[['5/11','議員說全市沒有號誌的行人穿越道有 157 處','https://gaz.tcc.gov.tw/pdf/gaz_viewer.html?vol=145&no=08&main=G-BCC775E2A781201E-D&sessionIndex=2']],
  now:'還沒查到計畫或改善的公開消息',done:'',src:'https://gaz.tcc.gov.tw/pdf/gaz_viewer.html?vol=145&no=08&main=G-BCC775E2A781201E-D&sessionIndex=2',yt:'IjpPD9iiD74'},
+{id:'tp-zhongxiao-moto',c:'臺北市',t:'中正區',place:'忠孝西路（重慶北路－中山北路）',kind:'crash',q:'機車只有晚上 11 點到早上 6 點能騎',
+ rep:'c19',who:'李明賢',asked:'2026-05-11',
+ ans:'白天公車多，和機車交織有危險；等台北雙子星開發完成、車流穩定後，再做整體評估。',by:'交通局長 謝銘鴻、交通管制工程處長 張建華',due:'',dueT:'',
+ log:[['5/11','議員統計 2022 年 12 月夜間開放前後，同時段機車事故都是 5 件；處長答應把忠孝西路納入評估','https://gaz.tcc.gov.tw/pdf/gaz_viewer.html?vol=145&no=08&main=G-BCC775E2A781201E-D&sessionIndex=1'],['5/12','報導：雙子星預計 2027 年底完工','https://news.ltn.com.tw/news/Taipei/paper/1754433']],
+ now:'還沒查到增加時段的消息',done:'',src:'https://gaz.tcc.gov.tw/pdf/gaz_viewer.html?vol=145&no=08&main=G-BCC775E2A781201E-D&sessionIndex=1',yt:'zU6Uf2C6CJs'},
 {id:'kh-zhongshan-kaixuan',c:'高雄市',t:'前鎮區',place:'中山三路×凱旋四路',kind:'light',q:'輕軌一過，紅綠燈的連線就亂掉',
  rep:'c337',who:'郭建盟',asked:'2026-09-22',
  ans:'「中山路、凱旋路是最頭痛的路口，我們大概 10 月份一定會完成。」',by:'交通局代理局長 張淑娟',due:'2026-10-31',dueT:'2026 年 10 月',
