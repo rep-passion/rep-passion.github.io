@@ -985,6 +985,23 @@
    },
    "issues": 2,
    "gsc": null
+  },
+  {
+   "d": "2026-12-31",
+   "slot": "12:05",
+   "as_of": "2026-12-31 約 13:23（Studio 內容清單）",
+   "yt_subs": 32,
+   "yt_videos": {
+    "zU6Uf2C6CJs": 8,
+    "F-C5MpiX1nk": 52,
+    "vqx-MTQKxbc": 864,
+    "r8ihbbDnRvw": 1342,
+    "sRXUO2euV2g": 1031,
+    "_6B9PC91yMA": 1898,
+    "8ZndSwrTSyc": 1326
+   },
+   "issues": 2,
+   "gsc": null
   }
  ],
  "topics": [
@@ -1018,7 +1035,8 @@
   "A 臺南第 3 選區（安南、北區、中西區）",
   "D 美國圓環 −82%",
   "A 彰化第 4 剛搬回老家（員林、田中）",
-  "A 嘉義縣第 1（水上、布袋）：公告後遷戶籍投不到"
+  "A 嘉義縣第 1（水上、布袋）：公告後遷戶籍投不到",
+  "D 美國把斑馬線墊高 −45%"
  ],
  "queue": [
   {
@@ -1040,9 +1058,6 @@
    "todo": "Search Console 每天 2 頁：12/27 已送 tainan-3、chiayi-county-1；下次 kinmen-away-vote、taichung-move-can-i-vote，再來 changhua-4-work-away-vote、track.html"
   },
   {
-   "todo": "D 下一支照 12/29 檢討：挑走路的人每天遇到的場景，標題只放一個百分比"
-  },
-  {
    "todo": "12/30 晚上後查：文山木柵路×辛亥路口 12/30 會勘結果（Threads firechc119），可做探逐積或 C（要議會官方出處）"
   },
   {
@@ -1050,6 +1065,15 @@
   },
   {
    "todo": "D 題材：12/31 起小型車路考加考無號誌路口，可接『無號誌路口誰先走』"
+  },
+  {
+   "todo": "下一支輪到 A 補選（1/2）：換還沒做過的鄉鎮或角度，標題點兩個地名；1/8 登記截止後才做各黨人選"
+  },
+  {
+   "todo": "新莊中環路／新泰路／坡雅路三角分隔島：蔡健棠 12/30 會勘，請地政局評估（https://www.threads.com/@bbttou/post/DhmVti2IePO），等結果可加探逐積"
+  },
+  {
+   "todo": "D 備選：日本墊高的斑馬線（36 個都道府縣實測，肯停或減速的車 74%→89%；警察廳 2026-07-09 資料）"
   }
  ],
  "blocked_on_user": [
@@ -1680,12 +1704,32 @@
    ],
    "fix": "這趟沒有做新片，沿用中午那筆。中午被擋的是 git 推送；規定的做法本來就是 Chrome 上傳頁，下次直接用。",
    "q": ""
+  },
+  {
+   "d": "2026-12-31",
+   "slot": "12:05",
+   "done": [
+    "1/1 的片做好並排定 9nusENeb_mo（D 美國墊高的斑馬線）",
+    "探逐積：加 1 個工程解法；慈惠街口過了 12/30 沒看到完成通知；左營大路今天到期，沒查到完工",
+    "補選：中選會 12/31 公告候選人登記事項，1/4–1/8 登記；時間軸加 2 筆、雲林第 2 那篇更新",
+    "脆發忠孝西路同題 1 則"
+   ],
+   "stuck": [
+    "Search Console 未檢查",
+    "中選會公告 PDF 內文沒讀到，保證金金額沒寫"
+   ],
+   "next": [
+    "左營大路 345 巷到期後續",
+    "1/4 起查登記名單"
+   ],
+   "fix": "照 12/29 工程解法檢討：挑走路的人每天遇到的場景（斑馬線旁等車），標題只放一個百分比",
+   "q": ""
   }
  ],
  "counter_site": "reppassion",
  "run": {
-  "d": "2026-12-30",
-  "slot": "15:05",
+  "d": "2026-12-31",
+  "slot": "12:05",
   "status": "ok",
   "missing": [
    "Search Console 未檢查"
@@ -1892,6 +1936,13 @@
    "d": "2026-12-31",
    "video": "zU6Uf2C6CJs",
    "song": "Beat Your Competition",
+   "style": "沉穩",
+   "views": null
+  },
+  {
+   "d": "2027-01-01",
+   "video": "9nusENeb_mo",
+   "song": "Eyes of Glory",
    "style": "沉穩",
    "views": null
   }
@@ -2746,7 +2797,7 @@
    "source": "https://yishi.tccc.gov.tw/meeting-records/56865f23-b2a5-4f0f-8726-c02a6442aa2c",
    "s5": true,
    "file": "hero/film/reppassion_ambulance_1229.mp4",
-   "views_latest": 433
+   "views_latest": 864
   },
   {
    "d": "2026-12-30",
@@ -2813,6 +2864,50 @@
     ]
    },
    "file": "hero/film/reppassion_zhongxiao_1231.mp4（盤點頁）"
+  },
+  {
+   "d": "2027-01-01",
+   "id": "9nusENeb_mo",
+   "url": "https://youtube.com/shorts/9nusENeb_mo",
+   "series": "D",
+   "topic": "美國把斑馬線墊高（raised crosswalk）：行人車禍 −45%；大馬路、救護車路線不適合",
+   "title": "站在斑馬線旁，車都不停？美國把斑馬線墊高，行人車禍少 45%｜工程解法 #斑馬線 #行人 #shorts",
+   "music": "Eyes of Glory（音樂庫，停在約 9.0 秒）",
+   "published": "已排定 2027-01-01 12:00（idforbin）",
+   "tags": [
+    "斑馬線",
+    "行人安全",
+    "凸起式行人穿越道",
+    "車不讓行人",
+    "工程解法"
+   ],
+   "source": "https://highways.dot.gov/media/11856",
+   "s5": true,
+   "five": {
+    "hero": "阿嬤",
+    "hook": "站在斑馬線旁車都不停；路卻故意弄凸",
+    "a1": "斑馬線墊高：車先慢下來、駕駛更容易看到人，行人車禍可少 45%",
+    "a2": "大馬路、救護車路線反而不適合，只適合限速約 48 公里以下的小路",
+    "end": 3.0,
+    "music_stop": 9.0
+   },
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "排定明天公開，還沒到"
+     }
+    ]
+   },
+   "file": "hero/film/reppassion_raised_crosswalk_0101.mp4（盤點頁）"
   }
  ],
  "articles": [
@@ -3064,7 +3159,7 @@
    "tag": "⚪"
   }
  ],
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "series_c": {
   "name": "C 系列：各縣市議員質詢（先講交通）",
   "set": "創辦人 2026-12-21 定；2026-12-22 改：一天 3 支＝C 議員質詢・交通 1 支＋D 工程解法 1 支＋A 補選 1 支（取代「C 2 支」）",
@@ -3222,6 +3317,16 @@
     "id": "r8ihbbDnRvw",
     "tzj": "fix-road-diet",
     "see": ""
+   },
+   {
+    "d": "2027-01-01",
+    "cty": "美國",
+    "fix": "把斑馬線墊高（Raised Crosswalk）",
+    "n": "−45%（行人車禍）",
+    "by": "FHWA-SA-18-063",
+    "id": "9nusENeb_mo",
+    "tzj": "fix-raised-crosswalk",
+    "see": "tp-shilin-crosswalk"
    }
   ]
  },
@@ -3264,6 +3369,13 @@
    "b": "未檢查（Search Console 這趟沒讀）",
    "due": "2027-01-12",
    "indexnow": "2026-12-29"
+  },
+  {
+   "d": "2026-12-31",
+   "url": "https://rep-passion.github.io/learn/yunlin-2-by-election.html",
+   "w": "事實更新：登記日期改附中選會 12/31 公告、國民黨人選現況、12/29 公告後才遷入不能投；標題沒改",
+   "b": "未檢查（Search Console 這趟沒讀）",
+   "due": "2027-01-14"
   }
  ],
  "byelection_material": [
