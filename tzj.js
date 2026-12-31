@@ -1,6 +1,6 @@
 /* 探逐積：各縣市交通題目。每題一個固定 id，之後交通網站直接讀這個檔。
    site 填上交通網站網址後，追蹤頁會自動出現連結。 */
-window.TZJ={v:1,updated:'2026-12-30',site:'',items:[
+window.TZJ={v:1,updated:'2026-12-31',site:'',items:[
 {id:'ntpc-xinfu3-xinshu',c:'新北市',t:'新莊區',place:'新富三路×新樹路口',kind:'light',via:'th',q:'沒有車要出來，還是一直等紅燈',
  rep:'c72',who:'蔡健棠',asked:'2026-12-22',
  ans:'改成閃黃閃紅，再加裝按鈕，行人和工區車要過才變燈。',by:'蔡健棠議員 轉述局處回應',due:'2026-12-25',dueT:'12/25，最晚 12/30',
@@ -10,7 +10,7 @@ window.TZJ={v:1,updated:'2026-12-30',site:'',items:[
  rep:'c72',who:'蔡健棠',asked:'2026-12-22',
  ans:'號誌要留著，會減少等紅燈的秒數。',by:'蔡健棠議員 轉述局處回應',due:'2026-12-30',dueT:'最晚 12/30',
  log:[['12/22','議員說最晚 12/30 前完成','https://www.threads.com/@bbttou/post/DhUCHNRAYQL'],['12/24','議員說處理完成會再通知','https://www.threads.com/@bbttou/post/DhUCHNRAYQL']],
- now:'12/30 中午還沒看到完成通知',done:'',src:'https://www.threads.com/@bbttou/post/DhUCHNRAYQL',yt:''},
+ now:'已過 12/30，到 12/31 下午還沒看到完成通知',done:'',src:'https://www.threads.com/@bbttou/post/DhUCHNRAYQL',yt:''},
 {id:'ntpc-minquan-187',c:'新北市',t:'淡水區',place:'民權路、187 巷口',kind:'walk',via:'th',q:'人行道沒有連起來，行人和車擠在一起',
  rep:'c61',who:'鄭宇恩',asked:'2026-12-17',
  ans:'把標線型人行道串起來；187 巷口朝行人和車輛分開時間通行規劃。',by:'鄭宇恩議員 會勘後說明',due:'',dueT:'',
@@ -35,7 +35,7 @@ window.TZJ={v:1,updated:'2026-12-30',site:'',items:[
  rep:'c314',who:'陳麗珍',asked:'2026-09-22',
  ans:'「如果取得桿位之後會儘速，希望年底能夠完成。」',by:'交通局代理局長 張淑娟',due:'2026-12-31',dueT:'2026 年底',
  log:[['9/22','行人號誌還缺西北角一支桿子','']],
- now:'還沒查到完工消息',done:'',src:'https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf',yt:'8ZndSwrTSyc'},
+ now:'今天（12/31）到期，還沒查到完工消息',done:'',src:'https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf',yt:'8ZndSwrTSyc'},
 {id:'tc-ambulance-sound',c:'臺中市',t:'北區、西屯區',place:'中國醫、臺中榮總周邊路口',kind:'light',q:'救護車來了，前面還是紅燈',
  rep:'c181',who:'施志昌',asked:'2026-08-25',
  ans:'「測試完相關的可靠度上來之後，我們當然期待能夠擴大這件事。」',by:'交通局長 葉昭甫',due:'',dueT:'',
@@ -54,6 +54,9 @@ window.TZJ={v:1,updated:'2026-12-30',site:'',items:[
 ],
 /* 工程解法：先進國家用道路設計降低傷亡的做法，每筆都要有官方或研究出處 */
 fixes:[
+{id:'fix-raised-crosswalk',k:'hump',place:'把斑馬線墊高',cty:'美國',flag:'US',n:'−45%',nt:'行人車禍',
+ q:'站在斑馬線旁，車子不減速、不停',how:'斑馬線做成一塊平台，墊到跟人行道一樣高；車子要先慢下來才開得上去，駕駛也更容易看到行人',eff:'墊高的斑馬線可減少行人車禍 45%；建議用在限速 30 英里（約 48 公里）以下、2～3 車道、每天約 9,000 輛以下的路，大馬路和救護車路線一般要避開',
+ tw:'學校、市場旁邊，車速不快的小路',see:'tp-shilin-crosswalk',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/media/11856',yt:'9nusENeb_mo'},
 {id:'fix-road-diet',k:'crash',place:'四線道改成三線',cty:'美國',flag:'US',n:'−19～47%',nt:'全部車禍',
  q:'停在內線等左轉，後面的車急煞、追撞',how:'兩邊各一線直行，中間一線只給左轉，空出來的寬度可做安全島或自行車道',eff:'美國 45 個改造路段：加州與華盛頓州少 19%、愛荷華州少 47%，三州合計少 29%；通常用在每天 2.5 萬輛以下的路',
  tw:'沒有中央分隔、常有人停下來等左轉的四線道',see:'',by:'美國聯邦公路總署 FHWA',src:'https://highways.dot.gov/safety/proven-safety-countermeasures/road-diets-roadway-configuration',yt:'r8ihbbDnRvw'},
