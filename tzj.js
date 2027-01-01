@@ -1,6 +1,6 @@
 /* 探逐積：各縣市交通題目。每題一個固定 id，之後交通網站直接讀這個檔。
    site 填上交通網站網址後，追蹤頁會自動出現連結。 */
-window.TZJ={v:1,updated:'2026-12-31',site:'',items:[
+window.TZJ={v:1,updated:'2027-01-01',site:'',items:[
 {id:'ntpc-xinfu3-xinshu',c:'新北市',t:'新莊區',place:'新富三路×新樹路口',kind:'light',via:'th',q:'沒有車要出來，還是一直等紅燈',
  rep:'c72',who:'蔡健棠',asked:'2026-12-22',
  ans:'改成閃黃閃紅，再加裝按鈕，行人和工區車要過才變燈。',by:'蔡健棠議員 轉述局處回應',due:'2026-12-25',dueT:'12/25，最晚 12/30',
@@ -10,7 +10,7 @@ window.TZJ={v:1,updated:'2026-12-31',site:'',items:[
  rep:'c72',who:'蔡健棠',asked:'2026-12-22',
  ans:'號誌要留著，會減少等紅燈的秒數。',by:'蔡健棠議員 轉述局處回應',due:'2026-12-30',dueT:'最晚 12/30',
  log:[['12/22','議員說最晚 12/30 前完成','https://www.threads.com/@bbttou/post/DhUCHNRAYQL'],['12/24','議員說處理完成會再通知','https://www.threads.com/@bbttou/post/DhUCHNRAYQL']],
- now:'已過 12/30，到 12/31 下午還沒看到完成通知',done:'',src:'https://www.threads.com/@bbttou/post/DhUCHNRAYQL',yt:''},
+ now:'已過 12/30，到 1/1 中午還沒看到完成通知',done:'',src:'https://www.threads.com/@bbttou/post/DhUCHNRAYQL',yt:''},
 {id:'ntpc-minquan-187',c:'新北市',t:'淡水區',place:'民權路、187 巷口',kind:'walk',via:'th',q:'人行道沒有連起來，行人和車擠在一起',
  rep:'c61',who:'鄭宇恩',asked:'2026-12-17',
  ans:'把標線型人行道串起來；187 巷口朝行人和車輛分開時間通行規劃。',by:'鄭宇恩議員 會勘後說明',due:'',dueT:'',
@@ -35,7 +35,7 @@ window.TZJ={v:1,updated:'2026-12-31',site:'',items:[
  rep:'c314',who:'陳麗珍',asked:'2026-09-22',
  ans:'「如果取得桿位之後會儘速，希望年底能夠完成。」',by:'交通局代理局長 張淑娟',due:'2026-12-31',dueT:'2026 年底',
  log:[['9/22','行人號誌還缺西北角一支桿子','']],
- now:'今天（12/31）到期，還沒查到完工消息',done:'',src:'https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf',yt:'8ZndSwrTSyc'},
+ now:'已過 12/31，到 1/1 還沒查到完工消息',done:'',src:'https://cissearch.kcc.gov.tw/Upload/Attachment/BulletinDraft/7940/b11ba72e-2ef1-4e6c-bc59-d6ff4bc646d2.pdf',yt:'8ZndSwrTSyc'},
 {id:'tc-ambulance-sound',c:'臺中市',t:'北區、西屯區',place:'中國醫、臺中榮總周邊路口',kind:'light',q:'救護車來了，前面還是紅燈',
  rep:'c181',who:'施志昌',asked:'2026-08-25',
  ans:'「測試完相關的可靠度上來之後，我們當然期待能夠擴大這件事。」',by:'交通局長 葉昭甫',due:'',dueT:'',
